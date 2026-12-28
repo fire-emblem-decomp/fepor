@@ -1,0 +1,58 @@
+# IDE folders
+.idea/
+.vs/
+.vscode/
+
+# Caches
+__pycache__
+.mypy_cache
+.cache/
+
+# Original files
+orig/*/*
+!orig/*/.gitkeep
+*.dol
+*.rel
+*.elf
+*.o
+*.map
+*.MAP
+
+# Build files
+build/
+.ninja_*
+build.ninja
+
+# decompctx output
+ctx.*
+*.ctx
+
+# Generated configs
+objdiff.json
+compile_commands.json
+
+# Miscellaneous
+/*.txt
+*.exe
+
+# disc images
+*.iso
+*.rvz
+*.gcm
+
+# local lint config and notes
+.flake8
+docs/*
+!docs/port-overview.md
+!docs/decomp-workflow.md
+
+# reference decomps, their objects and signatures (sms/dolsdk2004 have no licence: never commit)
+/ref/ext/
+
+# external checkouts (e.g. aurora)
+/extern/
+
+# stray compiler output and debug files from tool runs
+/*.out
+/debug_source.c
+/*.c.diff

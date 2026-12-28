@@ -1,0 +1,7 @@
+{
+  "jump_table_import": {
+    "table": "jumptable_8028E2B4",
+    "function": "ItemSlotGetArticle",
+    "provider": "build/GFEP01/src/game/item/item.o"
+  }
+}

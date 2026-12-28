@@ -1,0 +1,19 @@
+{
+  "tu_literal_import": {
+    "names": [
+      "lbl_80378D58",
+      "lbl_80378D60",
+      "lbl_80378D64",
+      "lbl_80378D68",
+      "lbl_80378D6C",
+      "lbl_80378D70",
+      "lbl_80378D74",
+      "lbl_80378D78",
+      "lbl_80378D7C",
+      "lbl_80378D80"
+    ],
+    "providers": [
+      "build/GFEP01/obj/auto_11_80378D40_sdata2.o"
+    ]
+  }
+}

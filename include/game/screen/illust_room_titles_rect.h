@@ -1,0 +1,10 @@
+#ifndef GAME_ILLUST_ROOM_TITLES_RECT_H
+#define GAME_ILLUST_ROOM_TITLES_RECT_H
+
+#include "game/rect_xywh.h"
+
+PORT_C_BEGIN
+extern RectXYWH16 ILLUST_ROOM_TITLES_RECT;
+PORT_C_END
+
+#endif

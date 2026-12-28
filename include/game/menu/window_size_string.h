@@ -1,0 +1,7 @@
+#ifndef GAME_WINDOW_SIZE_STRING_H
+#define GAME_WINDOW_SIZE_STRING_H
+
+PORT_C_BEGIN
+extern char lbl_802801E2[];
+PORT_C_END
+#endif

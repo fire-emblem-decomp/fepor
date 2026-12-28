@@ -1,0 +1,10 @@
+#ifndef GAME_PROTO_DAMAGE_NUMBER_SLOTS_H
+#define GAME_PROTO_DAMAGE_NUMBER_SLOTS_H
+
+struct Number8012421C;
+
+PORT_C_BEGIN
+void NumberShakeUpdate(struct Number8012421C *NUMBER);
+PORT_C_END
+
+#endif

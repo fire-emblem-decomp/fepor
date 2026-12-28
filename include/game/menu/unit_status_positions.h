@@ -1,0 +1,9 @@
+#ifndef GAME_UNIT_STATUS_POSITIONS_H
+#define GAME_UNIT_STATUS_POSITIONS_H
+
+PORT_C_BEGIN
+extern const f32 lbl_80275684[4];
+extern const f32 lbl_80275694[4];
+PORT_C_END
+
+#endif

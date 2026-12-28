@@ -1,0 +1,10 @@
+#ifndef GAME_PROTO_WIDGET_LIST_SLOTS_H
+#define GAME_PROTO_WIDGET_LIST_SLOTS_H
+
+struct List800E0840;
+
+PORT_C_BEGIN
+void *WidgetListGetAt(struct List800E0840 *LIST, s32 INDEX);
+PORT_C_END
+
+#endif

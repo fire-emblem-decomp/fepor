@@ -1,0 +1,68 @@
+{
+  "steps": [
+    {
+      "string_pool_import": {
+        "pool": "@stringBase0",
+        "name": "lbl_802756EC",
+        "providers": [
+          {
+            "path": "build/GFEP01/src/game/menu/unit_status.o",
+            "section": ".rodata"
+          },
+          {
+            "path": "build/GFEP01/obj/game/rodata_80275915.o",
+            "section": ".rodata"
+          }
+        ],
+        "pad": "UnitStatusDrawRanks_pad"
+      }
+    },
+    {
+      "rodata_object_import": {
+        "names": [
+          "lbl_80275684",
+          "lbl_80275694"
+        ],
+        "provider": "build/GFEP01/obj/auto_06_80275478_rodata.o"
+      }
+    },
+    {
+      "literal_bias_import": {
+        "literals": [
+          "lbl_803778B8",
+          "lbl_803778BC",
+          "lbl_803778C0",
+          "lbl_8037774C",
+          "lbl_80377804",
+          "lbl_80377754",
+          "lbl_80377750",
+          "lbl_80377850",
+          "lbl_80377758",
+          "lbl_80377738",
+          "lbl_8037775C",
+          "lbl_8037784C",
+          "lbl_80377848",
+          "lbl_8037785C",
+          "lbl_803777A8",
+          "lbl_803778C4",
+          "lbl_80377880",
+          "lbl_803778C8",
+          "lbl_803777C0",
+          "lbl_803778CC",
+          "lbl_803778D0"
+        ],
+        "literal_providers": [
+          "build/GFEP01/obj/auto_11_80377720_sdata2.o",
+          "build/GFEP01/obj/auto_11_80377770_sdata2.o"
+        ],
+        "biases": [
+          "lbl_80377760",
+          "lbl_80377768"
+        ],
+        "bias_providers": [
+          "build/GFEP01/src/game/menu/unit_status.o"
+        ]
+      }
+    }
+  ]
+}

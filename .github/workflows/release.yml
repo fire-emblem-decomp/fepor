@@ -1,0 +1,210 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  AURORA_REF: f77492f74b0a81895511220bafa6bdc7e8bb9734
+
+jobs:
+  build-windows:
+    name: Build Windows (x64)
+    runs-on: windows-2025
+
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Checkout Aurora
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: encounter/aurora
+          ref: ${{ env.AURORA_REF }}
+          path: extern/aurora
+
+      - name: Enable MSVC x64 environment
+        uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1
+        with:
+          arch: x64
+
+      - name: Determine build version
+        shell: pwsh
+        run: |
+          $ver = if ("${{ github.ref_type }}" -eq "tag") {
+            "${{ github.ref_name }}"
+          } else {
+            (git log -1 --format=%cs-%h)
+          }
+          "FEPOR_VERSION=$ver" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
+      - name: Configure
+        shell: cmd
+        run: |
+          cmake -S port -B port\build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo ^
+            -DCMAKE_C_COMPILER=cl -DCMAKE_CXX_COMPILER=cl ^
+            -DFEPOR_VERSION=%FEPOR_VERSION%
+
+      - name: Build
+        shell: cmd
+        run: cmake --build port\build
+
+      - name: Package Windows zip
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist\fepor-windows-x64 | Out-Null
+          Copy-Item port\build\fepor.exe dist\fepor-windows-x64\
+          Copy-Item port\build\*.dll dist\fepor-windows-x64\
+          Copy-Item README.md, LICENSE.md, SOURCES.md, THIRD_PARTY.md dist\fepor-windows-x64\
+
+          $crtDir = Get-ChildItem -Directory (Join-Path $env:VCToolsRedistDir "x64") -Filter "Microsoft.VC*.CRT" |
+            Select-Object -First 1 -ExpandProperty FullName
+          if (-not $crtDir) {
+            throw "Could not find VC CRT redistributable directory under $env:VCToolsRedistDir"
+          }
+          foreach ($dll in @("vcruntime140.dll", "vcruntime140_1.dll", "msvcp140.dll", "msvcp140_atomic_wait.dll")) {
+            Copy-Item (Join-Path $crtDir $dll) dist\fepor-windows-x64\ -ErrorAction Stop
+          }
+
+          $expectedDlls = @(
+            "SDL3.dll", "webgpu_dawn.dll", "dxcompiler.dll", "dxil.dll",
+            "nod.dll", "libpng16.dll", "zlib1.dll",
+            "vcruntime140.dll", "vcruntime140_1.dll", "msvcp140.dll", "msvcp140_atomic_wait.dll"
+          )
+          foreach ($dll in $expectedDlls) {
+            if (-not (Test-Path (Join-Path "dist\fepor-windows-x64" $dll))) {
+              throw "Missing required DLL in Windows package: $dll"
+            }
+          }
+
+          python -c "import lzma, pathlib; pathlib.Path('dist/fepor-windows-x64/initial_pipeline_cache.db').write_bytes(lzma.decompress(pathlib.Path('port/initial_pipeline_cache.db.xz').read_bytes()))"
+          if ($LASTEXITCODE -ne 0) { throw "Failed to unpack initial_pipeline_cache.db.xz ($LASTEXITCODE)" }
+          python tools/port_shader_list.py --check dist/fepor-windows-x64/initial_pipeline_cache.db
+          if ($LASTEXITCODE -ne 0) { throw "port_shader_list.py --check failed ($LASTEXITCODE)" }
+
+          & .\dist\fepor-windows-x64\fepor.exe --help
+          if ($LASTEXITCODE -ne 0) { throw "fepor.exe --help failed with $LASTEXITCODE" }
+          & .\dist\fepor-windows-x64\fepor.exe --list-options | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw "fepor.exe --list-options failed with $LASTEXITCODE" }
+          & .\dist\fepor-windows-x64\fepor.exe --check-shaders dist\fepor-windows-x64\initial_pipeline_cache.db
+          if ($LASTEXITCODE -ne 0) { throw "fepor.exe --check-shaders failed with $LASTEXITCODE" }
+
+          Compress-Archive -Path dist\fepor-windows-x64\* -DestinationPath dist\fepor-windows-x64.zip -Force
+          Compress-Archive -Path port\build\fepor.pdb -DestinationPath dist\fepor-windows-x64-symbols.zip -Force
+
+      - name: Upload package artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: fepor-windows-x64
+          path: dist/fepor-windows-x64.zip
+
+      - name: Upload symbols artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: fepor-windows-x64-symbols
+          path: dist/fepor-windows-x64-symbols.zip
+
+  build-linux:
+    name: Build Linux (x86_64)
+    runs-on: ubuntu-24.04
+
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Checkout Aurora
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: encounter/aurora
+          ref: ${{ env.AURORA_REF }}
+          path: extern/aurora
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            gcc g++ cmake ninja-build pkg-config python3 \
+            libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxfixes-dev \
+            libxi-dev libxss-dev libxtst-dev libxkbcommon-dev \
+            libdbus-1-dev libasound2-dev libpulse-dev libpipewire-0.3-dev \
+            libudev-dev libusb-1.0-0-dev libvulkan1
+
+      - name: Determine build version
+        run: |
+          if [ "${{ github.ref_type }}" = "tag" ]; then
+            echo "FEPOR_VERSION=${{ github.ref_name }}" >> "$GITHUB_ENV"
+          else
+            echo "FEPOR_VERSION=$(git log -1 --format=%cs-%h)" >> "$GITHUB_ENV"
+          fi
+
+      - name: Configure
+        run: |
+          cmake -S port -B port/build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo \
+            -DAURORA_SDL3_PROVIDER=vendor \
+            -DFEPOR_VERSION="${FEPOR_VERSION}"
+
+      - name: Build
+        run: cmake --build port/build
+
+      - name: Package Linux tarball
+        run: |
+          mkdir -p dist/fepor-linux-x86_64
+          tar -C port/build -czf dist/fepor-linux-x86_64-symbols.tar.gz fepor
+
+          cp port/build/fepor README.md LICENSE.md SOURCES.md THIRD_PARTY.md dist/fepor-linux-x86_64/
+          python3 -c "import lzma, pathlib; pathlib.Path('dist/fepor-linux-x86_64/initial_pipeline_cache.db').write_bytes(lzma.decompress(pathlib.Path('port/initial_pipeline_cache.db.xz').read_bytes()))"
+          python3 tools/port_shader_list.py --check dist/fepor-linux-x86_64/initial_pipeline_cache.db
+          strip dist/fepor-linux-x86_64/fepor
+
+          ./dist/fepor-linux-x86_64/fepor --help
+          ./dist/fepor-linux-x86_64/fepor --list-options > /dev/null
+          ./dist/fepor-linux-x86_64/fepor --check-shaders dist/fepor-linux-x86_64/initial_pipeline_cache.db
+
+          tar -C dist -czf dist/fepor-linux-x86_64.tar.gz fepor-linux-x86_64
+
+      - name: Upload package artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: fepor-linux-x86_64
+          path: dist/fepor-linux-x86_64.tar.gz
+
+      - name: Upload symbols artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: fepor-linux-x86_64-symbols
+          path: dist/fepor-linux-x86_64-symbols.tar.gz
+
+  publish-release:
+    name: Publish GitHub Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [build-windows, build-linux]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download artifacts
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: Create Release
+        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
+        with:
+          generate_release_notes: true
+          body: |
+            Pre-built PC port binaries for Windows (x64) and Linux (x86_64).
+
+            No copyrighted game data is included. Extract the archive, run `fepor.exe` (or `fepor`) and select your own `GFEP01` (PAL) disc image when prompted.
+
+            - The Linux binary is built on Ubuntu 24.04 and needs glibc 2.39 or newer.
+            - The `-symbols` archives hold `fepor.pdb` (Windows) and the unstripped binary (Linux) for crash stack traces - you don't need them to play.
+          files: |
+            dist/fepor-windows-x64.zip
+            dist/fepor-linux-x86_64.tar.gz
+            dist/fepor-windows-x64-symbols.zip
+            dist/fepor-linux-x86_64-symbols.tar.gz

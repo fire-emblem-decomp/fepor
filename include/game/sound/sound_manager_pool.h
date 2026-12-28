@@ -1,0 +1,8 @@
+#ifndef GAME_SOUND_MANAGER_POOL_H
+#define GAME_SOUND_MANAGER_POOL_H
+
+PORT_C_BEGIN
+extern char lbl_80280344[];
+PORT_C_END
+
+#endif

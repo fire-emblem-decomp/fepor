@@ -1,0 +1,21 @@
+// a function with a header of its own, as other files declare it another way or have types it needs, see tools/proto_apart.tsv
+// (kept by tools/proto_regroup.py)
+// the second part needs c++ mode, include this again after #pragma cplusplus on to get it
+#ifndef INCLUDE_GAME_PROTO_MAP_OBJECT_FIND_H
+#define INCLUDE_GAME_PROTO_MAP_OBJECT_FIND_H
+#include "m2c/port.h"
+#include "game/map/map_objects_list.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
+#ifdef __cplusplus
+}
+#endif
+#endif
+
+#if defined(__cplusplus) && !defined(INCLUDE_GAME_PROTO_MAP_OBJECT_FIND_H_CPP)
+#define INCLUDE_GAME_PROTO_MAP_OBJECT_FIND_H_CPP
+extern "C" {
+EvEntry80335B58 *MapObjectFind(void *LIST, s8 X, s8 Y, u8 TYPE);
+}
+#endif

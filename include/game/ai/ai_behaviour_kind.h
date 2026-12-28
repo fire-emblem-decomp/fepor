@@ -1,0 +1,8 @@
+#ifndef GAME_AI_BEHAVIOUR_KIND_H
+#define GAME_AI_BEHAVIOUR_KIND_H
+
+PORT_C_BEGIN
+extern s32 lbl_80375B9C;
+PORT_C_END
+
+#endif

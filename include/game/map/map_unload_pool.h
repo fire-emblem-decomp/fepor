@@ -1,0 +1,8 @@
+#ifndef GAME_MAP_UNLOAD_POOL_H
+#define GAME_MAP_UNLOAD_POOL_H
+
+PORT_C_BEGIN
+extern char lbl_80273524[];
+PORT_C_END
+
+#endif

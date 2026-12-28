@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "string_pool_import": {
+        "pool": "@stringBase0",
+        "name": "lbl_8027CFDC",
+        "providers": [
+          {"path": "build/GFEP01/obj/auto_06_8027CE70_rodata.o", "section": ".rodata"}
+        ],
+        "pad": "MapObjectsPrint_pad"
+      }
+    }
+  ]
+}

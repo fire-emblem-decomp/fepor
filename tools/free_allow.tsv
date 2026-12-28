@@ -1,0 +1,380 @@
+# functions only the host compiles, read by tools/method_scan.py. add a row by hand, then run --accept NAME for its hash
+# name	file	verdict	reason	hash
+__cntlzw	port/src/host/rt_intrinsics.c	host only	stands for a compiler or library routine	423d49bafb
+__memcpy	port/src/host/rt_intrinsics.c	host only	stands for a compiler or library routine	5ea50d8e97
+actor_name_view	src/game/battle/battle_actor.c	host only	lock, trace or video mode of the host, no original	4a36cc463c
+add_row	src/game/menu/unit_list.c	same	wraps GActorCreate	17d80d4d7b
+add_to_normals	src/game/model/shape_morph.c	same	stands for ShapeMorph	12c873b85c
+add_to_positions	src/game/model/shape_morph.c	same	stands for ShapeMorph	c59e79b9b5
+animateLayer	src/game/battle/battle_scene.c	same	part of BattleSceneDebugCamera, BattleSceneRunState	7ebfe5cd2c
+animation_page_bounds	src/game/menu/unit_list.c	same	wraps UnitListAnimationSortMark	3593098301
+appendWeaponItem	src/game/bases/shop.c	same	wraps ShopStockInsert	7bc5602eb3
+append_camera_field	src/game/battle/camera_anime.c	same	part of CameraAnimeWrite	b3e5a90d7d
+append_camera_text	src/game/battle/camera_anime.c	same	part of CameraAnimeWrite	996a79729f
+append_scene_action	src/game/battle/battle_scene.c	same	stands for SceneActionVectorInsert, BattleSceneReadStrike	c05ef3a0f8
+append_tradable	src/game/bases/outfit.c	same	part of OutfitItemListOpen, OutfitTradeOpen	c255cb93c9
+at_walk_pace	src/game/unit/unit_motion.c	same	part of UnitWalkNextStep (gives the blend at the end of a walk the ticks of a walk that is made faster. the copy of the blend it replaces set them itself)	bf59b0e250
+attach_trade_detail	src/game/bases/outfit.c	same	part of OutfitItemListOpen, OutfitTradeOpen	c6c325aee4
+audioRetrace	src/game/sound/sound_manager.c	same	part of SoundInit	5497c54468
+banner_side	src/game/gfx/Prim2D.c	host only	widescreen art, no original	dacb5cadf7
+battle_item_key	src/game/battle/battle_scene.c	same	part of BattleSceneGetSupportWeaponModel, BattleSceneGetDefenderWeaponModel	a6805c4be0
+battle_model_name	src/game/battle/battle_scene.c	same	stands for BattleSceneGetAttackerModel, BattleSceneFindModel	88f71bfacb
+battle_popup	src/game/battle/battle_actor.c	same	part of BattleActorPlayMarks, BattleActorShowMiss	430c3c5b71
+battle_trace	src/game/battle/battle_actor.c	host only	lock, trace or video mode of the host, no original	13f9199c7e
+boot_camera	src/game/map/map_camera.c	same	stands for __sinit_map_camera_c	a37af5b937
+buffer_of	src/game/model/skin_update.c	same	part of SkinUpdate	7a05a627c6
+build_menu_items	src/game/menu/menu.c	same	stands for MenuOpen	5a76763031
+cache_find_path	src/game/system/file_cache.c	same	stands for the name search in CacheLoadImpl	de4c8a2274
+cache_fold_char	src/game/system/file_cache.c	same	part of the name search in CacheLoadImpl	f2fb83cd93
+cache_store_name	src/game/system/file_cache.c	same	part of CachePreloadImpl, CacheLoadImpl	18bc6e6c52
+cache_thread	src/game/system/file_cache.c	same	part of CacheInit	9bf3134132
+card_is_short	src/game/gfx/movie.c	host only	the short chapter card of fast transitions, no original	5552b74a14
+card_margin	src/game/gfx/thp_draw.c	host only	widescreen art, no original	922de39c1f
+cb_assign_string	src/game/battle/battle_scene.c	same	part of BattleSceneLoadSky, BattleSceneLoadTerrain	dc7423dd6c
+cb_copy_string	src/game/battle/battle_scene.c	same	part of StrConcat, StrConcatChars	2ebb0096cd
+cb_resources	src/game/battle/battle_scene.c	same	reads or passes a value, no call of its own	414c681215
+clearWeaponItems	src/game/bases/shop.c	same	wraps ShopStockErase	bd4636e2f0
+close_effect	src/game/battle/battle_effect.c	same	wraps BattleEffectClosed	d1ec952387
+compare_string_keys	src/game/battle/battle_scene.c	same	part of StrTreeGetEntry	9fc3a1e2c9
+construct_entry	src/game/screen/tutorial_init.c	same	part of ConvoyStaticInit, TutorialInit	144d6be37c
+construct_foot_particle	src/game/battle/battle_scene_effects.c	same	wraps FootprintConstruct	1c2ec4b2dd
+construct_forge_record	src/game/item/convoy_static_init.c	same	part of ConvoyStaticInit, TutorialInit	9a5e99b2d2
+construct_one	src/game/unit/units_construct.c	same	part of UnitsConstruct, JobsLoad	d094d8362e
+construct_one	src/game/system/jobs_load.c	same	part of UnitsConstruct, JobsLoad	fe918dcf0c
+construct_one	src/game/system/persons_load.c	same	part of UnitsConstruct, JobsLoad	dc216a94a6
+construct_splash_particle	src/game/battle/battle_scene_effects.c	same	wraps SplashParticleConstruct	9eddfb1642
+construct_trade_cell	src/game/menu/trade.c	same	part of TradeCellsSetUp	0191d9a48c
+copy_string	src/game/widget/tex_db.c	same	part of StrVectorInsert	e6fd556c45
+corner_color	src/game/map/ctrl_info.c	same	reads or passes a value, no call of its own	6322d72fa8
+decode_thread	src/game/system/decode_init.c	same	part of DecodeInit	1129b7113b
+destroy_battle	src/game/battle/battle_construct_global.c	same	part of BattleConstructGlobal	cfc61b9371
+destroy_convoy	src/game/item/convoy_static_init.c	same	part of ConvoyStaticInit	34a1c05c4c
+destroy_draw_manager	src/game/text/text_draw.c	host only	runs when the program ends	902abfc7b6
+destroy_font	src/game/text/font_init_default_font.c	same	part of FontInitDefaultFont	632ea3f671
+destroy_forge_item	src/game/bases/forge_weapon_init.c	same	part of ForgeWeaponInit	61ab55fdee
+destroy_global_objects	port/src/host/rt_array.cpp	host only	stands for a compiler or library routine	173192e1e7
+destroy_globals	port/src/host/rt_objects.cpp	host only	stands for a compiler or library routine	fce8ac3c6c
+destroy_one	src/game/unit/units_construct.c	same	part of UnitsConstruct, UnitsDestroy	eead74d22c
+destroy_one	src/game/unit/units_destroy.c	same	part of UnitsConstruct, UnitsDestroy	eead74d22c
+destroy_trade_cell	src/game/menu/trade.c	same	part of TradeCellsSetUp, TradeCellsDestroy	e449cb99b0
+destroy_trade_cells	src/game/menu/trade.c	same	part of TradeCellsSetUp	91bc6533e6
+destroy_units	src/game/unit/units_construct.c	same	part of UnitsConstruct	351da40c94
+dispos_lookup8010832C	include/game/map/dispos_record.h	same	wraps IdentFind2	9aaa8e80e3
+draw_banner_edge	src/game/gfx/Prim2D.c	host only	widescreen art, no original	e9c3b409fd
+draw_bars	src/game/gfx/Prim2D.c	host only	widescreen sides of an event picture, the original has none	993cf704c3
+draw_card_wide	src/game/gfx/thp_draw.c	host only	widescreen art, no original	fcf29a36fe
+draw_color	src/game/gfx/Prim2D.c	same	stands for Gfx2DDrawPrimitives	68cbe2c5ab
+draw_fill	src/game/gfx/Prim2D.c	host only	widescreen sides of an event picture, the original has none	ffdbeeb6ef
+draw_grid_sides	src/game/gfx/Prim2D.c	host only	widescreen art, no original	b441ca9cfa
+draw_item	port/src/host/rt_bases_menu.cpp	same	stands for FrameMenuItemDraw, Gfx2DSetShadow, IconSheetDraw	9c9c455572
+draw_pan	src/game/gfx/Prim2D.c	host only	widescreen sides of an event picture, the original has none	e36272d3c5
+draw_pass	src/game/gfx/GCamera.c	same	one of the five loops of CameraDrawLists	d57f049b49
+draw_picture_fill	src/game/gfx/Prim2D.c	host only	widescreen art, no original	047da60bbe
+draw_rect	src/game/gfx/Prim2D.c	same	stands for Gfx2DDrawPrimitives	2755bbed47
+draw_still_sides	src/game/gfx/Prim2D.c	host only	widescreen art, no original	1f1c6c622b
+draw_still_sides_to	src/game/gfx/Prim2D.c	host only	widescreen sides of an event picture, the original has none	37be8dbb42
+draw_stretched	src/game/gfx/Prim2D.c	host only	widescreen art, no original	fadb57ea29
+draw_strips	src/game/gfx/Prim2D.c	host only	widescreen art, no original	9b8e92039f
+draw_text	src/game/gfx/Prim2D.c	same	stands for Gfx2DDrawPrimitives	4943f79d03
+draw_tone_sides	src/game/gfx/Prim2D.c	host only	widescreen sides of an event picture, the original has none	a2ed543ec9
+draw_tutorial_background	src/game/screen/tutorial_menu.c	same	part of TutorialMakeRows	4b67c2948b
+draw_tutorial_menu	src/game/screen/tutorial_menu.c	same	part of TutorialMakeRows	80e6bf6fcb
+draw_vertex	src/game/gfx/Prim2D.c	same	stands for Gfx2DDrawPrimitives	8073919973
+drop_selector	src/game/map/command_targets.c	same	part of SelectDropTile (the class fills the slots of the table its caller stores)	37397df610
+effect_text	src/game/battle/battle_effect.c	same	reads or passes a value, no call of its own	cc553a492f
+equip_slot	src/game/bases/outfit.c	same	part of OutfitEquipOpen	c36cc63824
+erase_grid_entry	src/game/bases/item_list.c	same	part of ItemListRefreshUnit	3b07c068d2
+fepor_apply_packed_render_mode	src/game/gfx/demo_init.c	host only	lock, trace or video mode of the host, no original	13feb70968
+fepor_cache_dump	port/src/host/rt_cache_probe.cpp	host only	lock, trace or video mode of the host, no original	177ee7c162
+fepor_cache_probe	port/src/host/rt_cache_probe.cpp	host only	lock, trace or video mode of the host, no original	78525bcd72
+fepor_icon_talk_next	include/game/port_button_icons.h	host only	the Start icon in a dialogue, no original	0fab17492c
+fepor_unpack_render_mode	src/game/gfx/demo_init.c	host only	lock, trace or video mode of the host, no original	03f171bf0c
+fill_band	src/game/gfx/Prim2D.c	host only	widescreen art, no original	1d08f6d25a
+fill_channel	src/game/gfx/Prim2D.c	host only	widescreen art, no original	c9916cc37a
+fill_colour	src/game/gfx/Prim2D.c	host only	widescreen art, no original	f48b0363d3
+fill_halfwords	src/game/map/map_route.c	same	part of MapFillGrid	fc9b64fb3c
+fill_vertex	src/game/gfx/Prim2D.c	host only	widescreen art, no original	af6252f341
+findGaugePicture	src/game/battle/battle_scene.c	same	part of BattleSceneSetPlates	4250235722
+finish_stream_prefetch	src/game/sound/sound.c	same	stands for SndStreamPreloadRead, SndStreamPreloadCopied	9c01808e1a
+fixed16	src/game/model/GParticle.c	same	stands for ParticlesUpdate, AnimFindKey	1571b5940a
+free_model_nodes	src/game/widget/scene_model.c	same	part of MotionTreeClear	beba5b67f1
+full_screen_size	src/game/gfx/Prim2D.c	host only	widescreen sides of an event picture, the original has none	8a02af3b36
+give_selector	src/game/map/command_targets.c	same	part of SelectGiveTarget (the class fills the slots of the table its caller stores)	40f7c0d294
+hammerne_selector	src/game/map/command_targets.c	same	part of SelectHammerneTarget (the class fills the slots of the table its caller stores)	1e55f967a5
+header_end	src/game/system/arena.c	same	part of ArenaAllocTagged, ArenaAllocPlain	eb719e8972
+heal_selector	src/game/map/command_targets.c	same	part of SelectHealTarget (the class fills the slots of the table its caller stores)	9caab40dcd
+help_point	src/game/bases/forge.c	same	stands for slot 9 of the grids and slot 10 of the colours of the forge, ForgeStatCursorPosition and ForgeColorsGetHelpPosition	b77fd4071b
+icon_pair	src/game/text/text_draw.c	same	part of TextIconsPictureWidth and TextIconsPictureHeight	37b71ac014
+icon_quad	src/game/text/text_draw.c	same	the quad of TextIconsDraw	3586a531a9
+ignore_sound_byte	src/game/sound/sound_manager.c	same	wraps SoundNoSurround	01a1b459da
+ignore_sound_pause	src/game/sound/sound_manager.c	same	wraps SoundNoPause	fa2a64bde6
+ignore_sound_pitch	src/game/sound/sound_manager.c	same	wraps SoundNoPitch	e51b8520c6
+ignore_sound_resume	src/game/sound/sound_manager.c	same	wraps SoundNoResume	730d7df9a7
+ignore_sound_stop	src/game/sound/sound_manager.c	same	wraps SoundNoStop	723cdee1de
+ignored	port/src/host/rt_texdb.cpp	same	stands for TexDbParse, SettingsReadLine (cl36 compared the reader over 1,830 disc files)	5b6c124fcc
+inactive_sound	src/game/sound/sound_manager.c	same	stands for the empty slots of lbl_8029C7C4	6db0aff717
+init_layer	src/game/widget/layer.c	same	part of LayerCreateFromConfig	1963b3a20e
+init_node	src/game/model/GActor.c	same	stands for GActorCreate, ActorInit, ActorClear	3c0401ec97
+item_grid_before	src/game/bases/item_list.c	deliberate	stands for the comparison in ItemListSortTab (same)	7b85064f95
+item_slot_rank	src/game/bases/item_list.c	deliberate	part of the comparison in ItemListSortTab (convoy after unit slots, as the addresses give on the console (cc1))	f827fb30c9
+joint_matrix	src/game/model/GActor.c	host guard	stands for ActorGetJointScale, ActorGetJointPosition (an index outside the skeleton gives nothing, bd1)	3f973b0b01
+joint_skeleton	src/game/model/GActor.c	same	part of ActorFindJoint and ActorGetJointPosition	53ee6acc28
+key_selected	src/game/debug/camera_editor.c	same	part of CameraEditorCreate, calls CameraEditorKeySelected	812c4b15f5
+layer_text	src/game/widget/layer.c	same	reads or passes a value, no call of its own	0744d6c276
+leap_to	src/game/battle/battle_actor.c	same	part of BattleActorPlayMarks	05146e86f6
+list_has_input	src/game/bases/roster.c	same	part of RosterDrawCursor	6bfab76d58
+lockEnabled	port/src/host/rt_heap_lock.cpp	host only	lock, trace or video mode of the host, no original	229648e3a6
+lookup	port/src/host/rt_texdb.cpp	same	stands for find_value of TexDbFind and TexDbGetInSection, a full name without a terminator is read to its end	ee4edf0d6c
+lower_bound	src/game/widget/widget_sort_merge_in_place.c	same	wraps WidgetSortLowerBound	905e549336
+make_window	src/game/debug/battle_preview.c	same	part of PreviewCreate, allocates a window and calls its constructor	e849532751
+map_neighbor_distance	include/game/map/map_neighbors.h	same	stands for AiFindTileBeside	c6ae840462
+matches	port/src/host/rt_widget_list.cpp	host only	the id test the two widget searches share	110feb9798
+menu_cursor_item	include/game/menu/menu_item_at.h	same	part of MenuUpdate, MenuMoveCursor	68971658d8
+menu_item_at	include/game/menu/menu_item_at.h	same	stands for ProcByNumber with the entry's index	2eb1c9c9f6
+menu_models	include/game/menu/menu_model.h	same	reads or passes a value, no call of its own	9972107b4e
+menu_process	include/game/menu/menu_item_at.h	same	part of MenuStartClosing, MenuDrawDefault	090abdbd58
+model_class_name	src/game/widget/scene_model.c	same	reads or passes a value, no call of its own	e7c9f5b485
+model_entry	src/game/widget/scene_model.c	same	stands for MotionTreeFind	48311c4351
+model_menu_window	include/game/bases/support_unit_window.h	same	part of OutfitUseReopen, OutfitTradeInput	82f0927913
+motion_of	src/game/battle/battle_actor.c	same	stands for BattleActorSetStart	6ffea733fc
+mshield_selector	src/game/map/command_targets.c	same	part of SelectMShieldTarget (the class fills the slots of the table its caller stores)	d5cfb5dc03
+new_foot_pool	src/game/battle/battle_scene_effects.c	same	stands for FootprintsBegin, FootprintConstruct	185982597f
+new_model	src/game/bases/bases_info_list.c	same	part of InfoListFill, a node with a copy of the map model	de34812bef
+new_page	src/game/menu/unit_list.c	same	part of UnitListInit	4bc4ab4dc9
+next_line	port/src/host/rt_texdb.cpp	same	stands for TexDbParse, SettingsReadLine (cl36 compared the reader over 1,830 disc files)	521339008b
+next_token	port/src/host/rt_texdb.cpp	same	stands for TexDbParse, SettingsReadLine (cl36 compared the reader over 1,830 disc files)	86da9db610
+open_auxiliary_menu	src/game/map/auxiliary.c	same	part of AuxiliaryOpenMenu	c2e1e628a4
+open_sally_menu	src/game/map/sally.c	same	part of SallyOpenMenu	73de0335c0
+outfit_drop_allowed	src/game/bases/outfit.c	same	part of OutfitDiscardOpen	a7990ad61d
+outfit_item_position	src/game/bases/outfit.c	same	part of OutfitItemListSlotInput	adbe4fa9bf
+outfit_opacity	src/game/bases/outfit.c	same	part of OutfitShow	d8b6f70b11
+outfit_unit_filter	src/game/bases/outfit.c	same	part of OutfitItemListOpen, OutfitTradeOpen	38ba6bdea4
+outfit_window	src/game/bases/outfit.c	same	part of OutfitShow	69349c3abe
+page_flip_grid	src/game/bases/item_list.c	same	stands for ItemListPageFlipSlideOut, ItemListPageFlipSlideIn	7ab88c739d
+page_flip_slide	src/game/bases/item_list.c	same	stands for ItemListPageFlipSlideOut, ItemListPageFlipSlideIn	73ad657a3a
+place_selector	src/game/map/command_targets.c	same	part of SelectDoor, SelectChest (the class fills the slots of the table its caller stores)	2c3455b96f
+play_camera	src/game/battle/battle_scene.c	same	part of BattleSceneRunState	31833f4a2e
+play_camera_key	src/game/battle/camera_anime.c	same	stands for CameraAnimeUpdate, SceneCameraMoves, SceneCameraMoveTo	cbb53b576d
+play_inactive_sound	src/game/sound/sound_manager.c	same	wraps SoundNoStart	597dd7cc1f
+play_sample	src/game/sound/sound_manager.c	same	wraps SampleStart	d273ca9b25
+play_sequence	src/game/sound/sound_manager.c	same	wraps SequenceStart	e79db63239
+play_stream	src/game/sound/sound_manager.c	same	wraps StreamStart	ca930b044f
+port_actor_initial_motion	src/game/widget/actor_widget.c	same	stands for BattleSceneLoadSky, PreviewSetSky, ActorWidgetStartMotion	77601875fd
+port_apply_window_action	include/game/menu/window_member_actions.h	same	stands for the member call loop at the end of SkillListDrawCursor	8587d446ca
+port_bases_append	src/game/menu/window_add.c	same	part of WindowRaise, WindowAdd	ca21e86be7
+port_bases_erase	src/game/menu/link_list_erase.c	same	part of WindowRemoveChild, LinkListErase	f9a93f694a
+port_bases_list_view	include/game/bases/bases_help_window.h	same	part of SallyShadeMap, SupportScreenChooseUnit	1628c74f73
+port_bases_release	src/game/menu/window_list_destroy.c	same	part of WindowListDestroy, WindowSizeProcDestroy	73359ec2bd
+port_battle_action	include/game/item/item_effect.h	same	part of ItemEffectsRegister, BoosterEffectsRegister	42e8335edd
+port_battle_action_available	include/game/item/item_effect.h	same	part of UnitCanUseIt	324fbea7e5
+port_battle_destroy_side	src/game/battle/battle_destruct.c	same	part of BattleDestruct	55663de148
+port_cache_flags_clear	port/src/host/rt_cache_flags.cpp	host only	lock, trace or video mode of the host, no original	e9a116d4c3
+port_cache_flags_set	port/src/host/rt_cache_flags.cpp	host only	lock, trace or video mode of the host, no original	139ead4e80
+port_camera_menu_input	src/game/debug/camera_editor.c	same	part of BattleSceneDebugCamera, CameraEditorInput	e139a597ef
+port_camera_menu_visible	src/game/debug/camera_editor.c	same	part of BattleSceneInit	4144682fe2
+port_camera_play	src/game/battle/camera_anime.c	same	stands for CameraAnimePlay	e57d622b1f
+port_camera_select	src/game/widget/layout.c	same	stands for LayoutSelectCamera, SceneCameraTurnOn, SceneCameraTurnOff	7de196d1ef
+port_card_short	src/game/gfx/movie.c	host only	the short chapter card of fast transitions, no original	b37656cbe7
+port_card_short_cover	src/game/gfx/movie.c	host only	the short chapter card of fast transitions, no original	512a8d5cd5
+port_card_short_waiting	src/game/gfx/movie.c	host only	the short chapter card of fast transitions, no original	8dcff9388f
+port_card_start_frame	src/game/gfx/movie.c	host only	the short chapter card of fast transitions, no original	036521f4f3
+port_cfg_destroy	port/src/host/rt_texdb.cpp	same	part of BattleSceneDelete (cl36 compared the reader over 1,830 disc files)	1d49d49889
+port_chapter_by_id	src/game/system/chapter_get.c	same	part of ChapterGet, BMLoadMap	4df5794458
+port_chapter_card_gone	src/game/gfx/movie.c	host only	widescreen art, no original	35c2d521e6
+port_chapter_movie	src/game/gfx/movie.c	host only	widescreen art, no original	2d41d31015
+port_class_change_resource	src/game/battle/battle_scene.c	same	part of BattleArchiveLoad, PreviewCreate	ee6c509e91
+port_construct_item_slot	include/game/item/item_slot_runtime.h	same	part of UnitConstruct, TargetSelectStaticInit	2083ea714d
+port_destroy_item_slot	include/game/item/item_slot_runtime.h	same	part of UnitsSaveArmy, UnitDestroy	45a31a9b87
+port_destroy_memory_stream	port/src/host/rt_stream.c	host only	stands for a compiler or library routine	deece5c40c
+port_destroy_new_array	port/src/host/rt_array.cpp	host only	stands for a compiler or library routine	953d626ba4
+port_disc_file_ask	include/game/sound/disc_file.h	host guard	part of DiscFileRead and DiscFileReadAndWait, sets the mark for the reading thread last	2074a1115b
+port_divw	include/game/port_divw.h	host only	stands for a compiler or library routine	efa9be4df9
+port_f2u	include/game/port_float.h	host only	stands for a compiler or library routine	b339bd8f4b
+port_frame_color	src/game/bases/bases_draw.c	same	reads or passes a value, no call of its own	3f8ef40a4e
+port_gfx2d_8004E034	src/game/unit/unit_map_model.c	same	part of UnitOutlinesDrawFlat (one call of the function in its name)	529557cc37
+port_gfx2d_8005449C	src/game/map/mu_effect.c	same	part of MuEffectUpdate (one call of the function in its name)	76b97d9284
+port_gfx2d_80069E24	src/game/model/actor_draw_now.c	same	part of ForgePreviewDrawNow, UnitRecordsDrawList (one call of the function in its name)	8637876017
+port_gfx2d_8007CF30	src/game/event/face.c	same	part of FaceDraw (one call of the function in its name)	6ba1682d4e
+port_gfx2d_800865BC	src/game/menu/unit_status_draw_model.c	same	part of UnitStatusDrawHead (one call of the function in its name)	aeb0290129
+port_gfx2d_8008662C	src/game/menu/unit_status_cut_off_face.c	same	part of UnitStatusDrawHead (one call of the function in its name)	e97b3c3afc
+port_gfx2d_8008D020	src/game/menu/menu_frames.c	same	part of DrawUnitPanel (one call of the function in its name)	0d20a0ddc3
+port_gfx2d_80122880	src/game/event/talk_log.c	same	part of TalkLogDraw (one call of the function in its name)	f7771dd176
+port_gfx2d_801235C4	src/game/event/talk_window.c	same	part of TalkWindowDraw (one call of the function in its name)	e216374480
+port_gfx2d_80126424	src/game/map/map_weather.c	same	part of MapSandStormUpdate (one call of the function in its name)	52851cca6a
+port_gfx2d_80131090	src/game/menu/unit_list.c	same	wraps UnitListClearDepth (one call of the function in its name)	ae277b209d
+port_gfx2d_80131630	src/game/menu/unit_list.c	same	wraps UnitListClipDepthClear (one call of the function in its name)	e1fa4a3362
+port_gfx2d_80131660	src/game/menu/unit_list.c	same	wraps UnitListClipOutlines (one call of the function in its name)	dfcdd4affc
+port_gfx2d_80131690	src/game/menu/unit_list.c	same	wraps UnitListClipHeadings (one call of the function in its name)	5df76f3887
+port_gfx2d_801316C0	src/game/menu/unit_list.c	same	wraps UnitListClipRows (one call of the function in its name)	04ec8da549
+port_gfx2d_801316F0	src/game/menu/unit_list.c	same	wraps UnitListClipCells (one call of the function in its name)	67e6c8194f
+port_gfx2d_80139780	src/game/bases/unit_summary.c	same	wraps UnitSummaryFillAlpha (one call of the function in its name)	124370c065
+port_gfx2d_8013BFCC	src/game/bases/roster.c	same	wraps RosterFillAlpha (one call of the function in its name)	4af32d42ca
+port_gfx2d_801408F4	src/game/menu/gfx2d_call_set_clip.c	same	wraps Gfx2DCallSetClip (one call of the function in its name)	9c18709561
+port_gfx2d_8016A25C	src/game/menu/help_window.c	same	part of HelpDraw (one call of the function in its name)	6a161e8152
+port_gfx2d_80192564	src/game/bases/forge_preview.c	same	wraps ForgePreviewDrawNow (one call of the function in its name)	79d5404364
+port_gfx2d_801B0358	src/game/screen/config_screen.c	same	part of ConfigDrawRows (one call of the function in its name)	6bebb0c1e6
+port_gfx2d_801B88F8	src/game/menu/gfx2d_call_set_scissor.c	same	part of LevelPanelDraw (one call of the function in its name)	f169100a62
+port_gfx2d_801C73B0	src/game/screen/sound_room.c	same	part of SoundRoomDraw (one call of the function in its name)	68b3bb21f5
+port_gfx2d_801CBEC8	src/game/gfx/video.c	same	part of ScreenAdjustDraw (one call of the function in its name)	66395ded62
+port_gfx2d_801D34A4	src/game/event/world_map.c	same	part of GMapDraw (one call of the function in its name)	42cc06a41d
+port_gfx2d_801D5EC0	src/game/bases/bases_info_list.c	same	wraps InfoListClearDepth (one call of the function in its name)	7fc4432ff9
+port_gfx2d_801E8AC8	src/game/screen/tutorial_menu.c	same	wraps TutorialClipRows (one call of the function in its name)	78e92463d1
+port_gfx2d_801F8C4C	src/game/screen/illust_room.c	same	part of IllustRoomDraw (one call of the function in its name)	4b8ca9f721
+port_gfx2d_801FD518	src/game/screen/finale.c	same	part of UnitRecordsDrawList (one call of the function in its name)	093601f217
+port_gfx2d_80206EF4	src/game/gfx/movie_caption.c	same	part of CaptionUpdate (one call of the function in its name)	2f6424c89c
+port_gfx2d_clip	include/game/gfx/gfx2d_actions.h	same	stands for Gfx2DStateSetCall with Gfx2DCallSetClip	69c550587a
+port_gfx2d_draw_action	src/game/gfx/Prim2D.c	same	part of UnitOutlinesDrawFlat, MuEffectUpdate	e1509aaa76
+port_gfx2d_state_action	src/game/gfx/Prim2D.c	same	part of FaceDraw, UnitStatusDrawHead	0f9e7c3206
+port_gnode_find_joint	src/game/model/GActor.c	same	stands for ActorFindJoint, JointNameHasWord	32347957c1
+port_gnode_joint_position	src/game/model/GActor.c	same	stands for ActorGetJointPosition	f13860d2e8
+port_gnode_pose_matrix	src/game/model/GShape.c	same	stands for ShapeGetMatrix (order 8 (never used) turns the quaternion the right way round, bd1)	18f3c1baf5
+port_gnode_prepare	src/game/model/GActor.c	same	stands for ActorPrepare	48be9d1d29
+port_gnode_set_frame	src/game/model/GActor.c	same	stands for ActorSetFrame	e2b1163b2f
+port_gxcolor_from_word	include/game/gxcolor.h	same	part of MenuDrawCursorDefault, TextBandDraw	e4f0650e8e
+port_gxcolor_to_word	include/game/gxcolor.h	same	reads or passes a value, no call of its own	48b495544b
+port_heap_lock	port/src/host/rt_heap_lock.cpp	host only	lock, trace or video mode of the host, no original	2b835f4564
+port_heap_lock_report	port/src/host/rt_heap_lock.cpp	host only	lock, trace or video mode of the host, no original	19196d1ddd
+port_heap_unlock	port/src/host/rt_heap_lock.cpp	host only	lock, trace or video mode of the host, no original	fc1adc89ae
+port_init_debug_title_menu	port/src/host/rt_debug_menus.cpp	same	part of TitleMenusSetUp	21de20bed9
+port_init_face_test_menu	port/src/host/rt_debug_menus.cpp	same	part of FaceTestMenuStaticInit	f35ee4f0b6
+port_init_message_test_menu	port/src/host/rt_debug_menus.cpp	same	part of MessageTestMenuInit	ee922935b2
+port_init_order_menu	port/src/host/rt_order_menu.cpp	same	part of OrderMenuStaticInit	f8542a2a25
+port_init_scene_viewer_menu	port/src/host/rt_debug_menus.cpp	same	part of SceViewerInitStatics	2cbec015e8
+port_init_sound_menus	port/src/host/rt_sound_menus.cpp	same	part of SoundTestInit	82afa5c394
+port_irq_lock	port/src/host/rt_irq_lock.cpp	host only	lock, trace or video mode of the host, no original	8e4f5305b4
+port_irq_unlock	port/src/host/rt_irq_lock.cpp	host only	lock, trace or video mode of the host, no original	10e1fc595b
+port_item_draw_left	port/src/host/rt_bases_menu.cpp	same	stands for FrameMenuItemDraw	6d99c1b14f
+port_map_command_menu_init	port/src/host/rt_map_objects.cpp	same	part of CommandMenuStaticInit	7cae286d15
+port_menu_model	port/src/host/rt_menu_model.cpp	same	part of MenuOpen	b1ac5565dc
+port_menu_open	src/game/menu/menu.c	same	stands for MenuOpen	59f1fcd94b
+port_model_create_node	src/game/widget/scene_model.c	same	wraps ModelCreateNode	8055f9e0c2
+port_movie_seek	src/game/gfx/thp_player.c	host only	starts a movie late for the short chapter card, no original	5b42a89f6d
+port_movie_showing	src/game/gfx/thp_player.c	host only	starts a movie late for the short chapter card, no original	2cacdfde26
+port_open_80339E48	src/game/event/lesson.c	same	part of LessonMenuOpen	169761519e
+port_open_80375C28	port/src/host/rt_map_objects.cpp	same	part of DebugStringTestPick	578e00d6dd
+port_open_80375C5C	port/src/host/rt_map_objects.cpp	same	part of DebugAkiyamaPick	22deac1cac
+port_open_base_prompt	include/game/menu/menu_prompts.h	same	part of OutfitUseAsk, SupportScreenAsk	c5d9ccc86a
+port_open_bases_main	port/src/host/rt_bases_menu.cpp	same	part of BasesOpenMenu, BasesOpenMenuBehindOutfit	24a6e68c0e
+port_open_confirm_prompt	port/src/host/rt_startup_prompt.cpp	same	part of OutfitDiscardInput	c4104a3de9
+port_open_exit_prompt	port/src/host/rt_startup_prompt.cpp	same	part of SallyAskBases, SallyAskBegin	f620d72599
+port_open_face_menu	src/game/debug/debug_yamamoto_set_up.c	same	part of DebugYamamotoPick	30913884a3
+port_open_memory_stream	port/src/host/rt_stream.c	host only	stands for a compiler or library routine	36a7741ddd
+port_open_positioned_prompt	port/src/host/rt_startup_prompt.cpp	same	part of ForgeAskName	2147e7a46f
+port_open_sized_prompt	port/src/host/rt_startup_prompt.cpp	same	stands for PromptNewSmall	9b076ae80d
+port_os_init_fast_cast	include/game/port_fastcast.h	host only	lock, trace or video mode of the host, no original	0d318c0872
+port_pack_is_archive	include/game/system/pack_file.h	same	part of ModuleLoadWithFlags	c9b6417784
+port_preview_control	include/game/debug/preview_controls.h	same	part of BattleWinCreate, AnimeControlCreate	71f4331f41
+port_preview_find	src/game/debug/tool_win_find.c	same	part of ClassWinCreate, ToolWinFind	e74f981710
+port_preview_list_append	src/game/debug/tool_win_find.c	same	part of ClassWinAdd, BattleWinAdd	9aa1a33583
+port_probe_80298A38	port/src/host/rt_visitor.cpp	same	part of AiTileHasEvent	2011eac5ca
+port_release_elements	src/game/menu/window_list_destroy.c	same	part of WindowListDestroy	bea4e92114
+port_remw	include/game/port_divw.h	host only	stands for a compiler or library routine	4f59ad1270
+port_rt_construct_array	port/src/host/rt_objects.cpp	host only	stands for a compiler or library routine	9b8b3b4378
+port_rt_construct_new_array	port/src/host/rt_objects.cpp	host only	stands for a compiler or library routine	06b3e7087e
+port_rt_destroy_arr	port/src/host/rt_objects.cpp	host only	stands for a compiler or library routine	eb8c90f01f
+port_rt_register_global_object	port/src/host/rt_objects.cpp	host only	stands for a compiler or library routine	172e5c7a9f
+port_scene_init	src/game/widget/scene_widget.c	same	part of SceneWidgetCreateFromConfig	3780e74d88
+port_scrollbar_delete	include/game/gfx/scroll_bar.h	same	part of TalkLogKill, UnitListClose	b3c2beaf19
+port_sound_slot_reset	src/game/sound/sound_manager.c	same	part of SFXSlotInit, ENVSlotInit	747e65efac
+port_start_auto_call	src/game/gfx/gfx_tools.c	same	part of FileMenuInit, TutorialMakeRows	75f6982d9d
+port_steal_targets	src/game/map/map_visit_reached_tiles.c	same	part of AiStealFromReached, AiStealListTargets	2a71bbf9c2
+port_str_adopt	include/game/str_class_views.h	same	part of StrConcat, StrConcatChars	9e0771c418
+port_str_data	include/game/proto/str_chars.h	same	part of StrChars, BattleSceneLoadTerrain	a3b2fc7940
+port_str_destroy	port/src/host/rt_string.cpp	host only	stands for a compiler or library routine	677f6653f8
+port_str_init	port/src/host/rt_string.cpp	host only	stands for a compiler or library routine	029beb7bdb
+port_str_tree_destroy	src/game/battle/battle_scene.c	same	part of BattleSceneDelete, ClassChangeSceneDelete	1961978c16
+port_str_view	include/game/str_class_views.h	same	part of StrConcat, StrConcatChars	48c1dd9106
+port_stream_read_byte	include/game/save/stream_record.h	host only	stands for a compiler or library routine	22002250c7
+port_stream_write_byte	include/game/save/stream_record.h	host only	stands for a compiler or library routine	917eb76723
+port_support_insert	src/game/menu/link_list_insert.c	same	wraps LinkListInsert	8295cfb80e
+port_talk_spawn_face	src/game/event/talk_text.c	same	part of TalkFaceOpen	b8267ebf9b
+port_texdb_init	port/src/host/rt_texdb.cpp	same	stands for __ct__6TTexDbFRC3StrRC3Str (cl36 compared the reader over 1,830 disc files)	5e90f5b770
+port_texdb_parse	port/src/host/rt_texdb.cpp	same	stands for TexDbParse, SettingsReadLine (cl36 compared the reader over 1,830 disc files)	56f0ffbde1
+port_texdb_release	port/src/host/rt_texdb.cpp	same	stands for TexDbDestroy (cl36 compared the reader over 1,830 disc files)	062affcc8d
+port_texdb_select	port/src/host/rt_texdb.cpp	same	stands for TexDbSetFilter, TexDbSelect (cl36 compared the reader over 1,830 disc files)	c602fa7347
+port_texdb_value	port/src/host/rt_texdb.cpp	same	stands for TexDbFind (cl36 compared the reader over 1,830 disc files)	a4e27bb029
+port_tutorial_choices_start	port/src/host/rt_startup_prompt.cpp	same	part of TutInitializeAsk	bb0b59fca5
+port_visitor_table	port/src/host/rt_visitor.cpp	same	reads or passes a value, no call of its own	5b4ae42c52
+port_vm_name	src/game/script/vm_add_builtin.c	same	reads or passes a value, no call of its own	5ce9a3090e
+port_window_message	src/game/bases/label_set_message.c	same	wraps MessageGet	14c1e40404
+port_wire_get64	include/game/port_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	3b61d8ea8e
+port_wire_put64	include/game/port_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	c83f458180
+postArchiveToAram	src/game/system/file_cache.c	same	part of CacheReadFromDiscDone	fabcd3f572
+process_of	include/game/system/proc_view.h	same	reads or passes a value, no call of its own	56e1832233
+push_bank_file	src/game/sound/sound.c	host only	same groups in the same order	29277a93a2
+read_bank_samples	src/game/sound/sound.c	host only	reads the whole sample file, MusyX on the host takes it in one piece	6afb0b124c
+read_battle_names	src/game/battle/battle_scene.c	same	stands for BattleSceneReadSkillList, BattleSceneReadTerrainAndSkyList	e9403a96a9
+read_model	src/game/widget/scene_model.c	same	the body of ModelCreateFromConfig for both compilers	abaeb3ccf9
+read_row	port/src/host/rt_texdb.cpp	same	stands for TexDbParse, SettingsReadLine (cl36 compared the reader over 1,830 disc files)	0589304d1b
+read_section	port/src/host/rt_texdb.cpp	same	stands for TexDbParse, SettingsReadLine (cl36 compared the reader over 1,830 disc files)	bfafadc2b5
+release_model_motions	src/game/widget/scene_model.c	same	wraps AnimRelease	5c1eccbac9
+release_sections	port/src/host/rt_texdb.cpp	same	stands for TexDbParse, SettingsReadLine (cl36 compared the reader over 1,830 disc files)	fe116db0d8
+remove_window_scrollbar	port/src/host/rt_ui.cpp	same	stands for WindowRemoveChild (read with LearnableListLayOut in part 1)	a5d095fccf
+replace_window_scrollbar	port/src/host/rt_ui.cpp	same	stands for LearnableListLayOut (read with LearnableListLayOut in part 1)	7f0945ee44
+rescue_selector	src/game/map/command_targets.c	same	part of SelectRescueTarget (the class fills the slots of the table its caller stores)	098473c0cc
+restore_sheet	src/game/text/text_draw.c	host only	loads the icon sheet again after an icon of our own	d79e73c123
+room_picture	src/game/gfx/Prim2D.c	host only	widescreen art, no original	f0d2a0a106
+sample16	src/game/model/GParticle.c	same	stands for ParticlesUpdate, AnimFindKey	fa60e13e5e
+sample_active	src/game/sound/sound_manager.c	same	wraps SampleIsPlaying	1275dd5130
+sample_pan	src/game/sound/sound_manager.c	same	wraps SampleSetPan	41609908e3
+sample_pitch	src/game/sound/sound_manager.c	same	wraps SampleSetPitch	ccb77cef93
+sample_reverb	src/game/sound/sound_manager.c	same	wraps SampleSetReverb	2e30d2aa11
+sample_surround	src/game/sound/sound_manager.c	same	wraps SampleSetSurround	ff548ee8bf
+sample_volume	src/game/sound/sound_manager.c	same	wraps SampleSetVolume	4584502113
+save_get_evlist	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	f55066052f
+save_get_log	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	f53f67fdc0
+save_get_s16s	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	466df14a7b
+save_get_u32s	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	53b156c49f
+save_put_evlist	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	65f4b78359
+save_put_log	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	44597c1deb
+save_put_s16s	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	02b443774a
+save_put_u32s	include/game/save/save_wire.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	140aea5fdf
+select_battle_section	src/game/battle/battle_scene.c	same	stands for TexDbSetFilter	52751896b7
+select_menu_item	src/game/menu/menu.c	same	stands for MenuOpen	e483b1ab0f
+sequence_active	src/game/sound/sound_manager.c	same	wraps SndSequenceIsPlaying	b0328a46ae
+sequence_volume	src/game/sound/sound_manager.c	same	wraps SequenceSetVolume	ae69c0a964
+set_client	port/src/host/rt_ui.cpp	same	part of the layout functions (slot 8) of its classes	d82d2bda27
+set_value	port/src/host/rt_texdb.cpp	same	stands for TexDbStoreValue (cl36 compared the reader over 1,830 disc files)	99ee9583b1
+set_window_size	src/game/menu/window_motion.c	same	stands for WindowEdgesSetSize, the setter WindowSizeProcStart stores	2b2d809fd6
+set_window_transform	port/src/host/rt_ui.cpp	same	wraps Gfx2DStateBegin	2b6af35864
+shaded	src/game/gfx/Prim2D.c	host only	widescreen art, no original	0e1429544d
+shooter_tile_selector	src/game/map/command_targets.c	same	part of SelectShooterTarget (the class fills the slots of the table its caller stores)	cd12ef924d
+shop_detail_unit	src/game/bases/shop.c	same	reads or passes a value, no call of its own	cb984a1663
+shop_stock_item	src/game/bases/shop.c	same	part of ShopGoldWindowCount	6e5f8c9fe0
+shove_selector	src/game/map/command_targets.c	same	part of SelectShoveTarget (the class fills the slots of the table its caller stores)	04ca26bff4
+smite_selector	src/game/map/command_targets.c	same	part of SelectSmiteTarget (the class fills the slots of the table its caller stores)	04ca26bff4
+sound_ops	src/game/sound/sound_manager.c	same	reads or passes a value, no call of its own	f44da0833d
+sound_thread	src/game/sound/sound.c	same	part of SndInit	50494c5fd9
+spans_picture	src/game/gfx/Prim2D.c	host only	widescreen art, no original	6410ed9963
+start_kouho_selector	src/game/map/command_targets.c	same	part of SelectAttackTarget (the class fills the slots of the table its caller stores)	9ca5bf52a7
+status_staff_selector	src/game/map/command_targets.c	same	part of SelectStatusStaffTarget (the class fills the slots of the table its caller stores)	fc53082b6d
+steal_selector	src/game/map/command_targets.c	same	part of SelectStealTarget (the class fills the slots of the table its caller stores)	e747bcc4c8
+stream_active	src/game/sound/sound_manager.c	same	wraps StreamIsPlaying	790889bda8
+stream_begin	port/src/host/rt_stream.c	host only	stands for a compiler or library routine	19d1c40cf4
+stream_destroy	port/src/host/rt_stream.c	host only	stands for a compiler or library routine	d0e0865b0f
+stream_pan	src/game/sound/sound_manager.c	same	wraps StreamSetPan	d4782c4177
+stream_paused	src/game/sound/sound_manager.c	same	wraps StreamIsPaused	8eccb8216e
+stream_read_aram	include/game/sound/snd_mgr.h	same	wraps SndStreamPieceRead	edd49609fc
+stream_size	port/src/host/rt_stream.c	host only	stands for a compiler or library routine	c8651a5f6b
+stream_volume	src/game/sound/sound_manager.c	same	wraps StreamSetVolume	a479424e5d
+swapPart	src/game/model/GAnim.c	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	4eec2ee558
+swapSub	src/game/model/GAnim.c	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	f4d89e789f
+take_selector	src/game/map/command_targets.c	same	part of SelectTakeTarget (the class fills the slots of the table its caller stores)	e13b5f1404
+talk_picture	src/game/gfx/Prim2D.c	host only	widescreen art, no original	16e2d1dc80
+terrain_string	src/game/battle/battle_terrain.c	same	reads or passes a value, no call of its own	bbbc8f0c3f
+text	port/src/host/rt_sound_menus.cpp	same	a cast of the key, the original passes the pointer as it is	e5ff428ae7
+trade_selector	src/game/map/command_targets.c	same	part of SelectTradeTarget (the class fills the slots of the table its caller stores)	588d471753
+unit_panel_position	src/game/bases/outfit.c	same	stands for RosterCursorPosition	88f22ee03d
+unit_selector	src/game/map/command_targets.c	same	part of SelectChantTarget, SelectRoarTarget (the class fills the slots of the table its caller stores)	48b714898c
+unit_status_set_wire	include/game/unit/unit_record.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	746fc942aa
+unit_status_wire	include/game/unit/unit_record.h	host only	the record's bytes on the disc or card, checked by port_disc.py or save_scan.py	f748f100be
+update_stream	src/game/sound/sound.c	same	wraps SndStreamUpdate	6b2b09f49e
+value_kind	port/src/host/rt_texdb.cpp	same	stands for TexDbStoreValue (cl36 compared the reader over 1,830 disc files)	dea2d41708
+vertex	src/game/gfx/Prim2D.c	same	stands for Gfx2DDrawPrimitives	373933b7f1
+view_of	include/game/system/proc_view.h	same	part of RectMatchName, RectOpen	34d0d9e661
+vortex_selector	src/game/map/command_targets.c	same	part of SelectVortexTarget (the class fills the slots of the table its caller stores)	3ab54c8615
+warp_selector	src/game/map/command_targets.c	same	part of SelectWarpTarget (the class fills the slots of the table its caller stores)	a8ee3047d4
+window_has_input	src/game/bases/skill_list.c	same	part of SkillListDrawCursor	af60cf1d0e
+window_multiplier	port/src/host/rt_ui.cpp	same	stands for WindowScale, WindowAlpha and WindowDrawBrightness	bd7039cbcb
+write_gp_hang_metric	src/game/gfx/demo_init.c	host only	lock, trace or video mode of the host, no original	54485b0b2a
+xform_rec	include/game/model/skin_transform.h	same	stands for SkinMoveVertices	dec18d3868

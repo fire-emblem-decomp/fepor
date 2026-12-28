@@ -1,0 +1,42 @@
+{
+  "literal_bias_import": {
+    "literals": [
+      "lbl_8037788C",
+      "lbl_80377890",
+      "lbl_80377894",
+      "lbl_8037774C",
+      "lbl_80377898",
+      "lbl_80377754",
+      "lbl_80377750",
+      "lbl_80377850",
+      "lbl_80377758",
+      "lbl_80377738",
+      "lbl_8037775C",
+      "lbl_80377854",
+      "lbl_8037789C",
+      "lbl_803777FC",
+      "lbl_803778A0",
+      "lbl_80377848",
+      "lbl_803778A4",
+      "lbl_803778A8",
+      "lbl_80377818",
+      "lbl_80377860",
+      "lbl_80377770",
+      "lbl_803778AC",
+      "lbl_803778B0",
+      "lbl_803778B4",
+      "lbl_8037784C"
+    ],
+    "literal_providers": [
+      "build/GFEP01/obj/auto_11_80377720_sdata2.o",
+      "build/GFEP01/obj/auto_11_80377770_sdata2.o"
+    ],
+    "biases": [
+      "lbl_80377760",
+      "lbl_80377768"
+    ],
+    "bias_providers": [
+      "build/GFEP01/src/game/menu/unit_status.o"
+    ]
+  }
+}

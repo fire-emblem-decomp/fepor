@@ -1,0 +1,18 @@
+#include "m2c/m2c_prelude.h"
+#include "game/event/face_fader_work.h"
+#include "game/proto/event_functions.h"
+#include "game/proto/proc.h"
+#include "game/event/face_fader_script.h"
+
+// a face fades in within eight ticks
+void FaceFadeIn(void *FACE, void *PARENT) {
+  SpriteFadeProc *FADE;
+
+  FADE = PROC_VIEW_OF(SpriteFadeProc, ProcStartUnder(lbl_80292CEC, (uptr)PARENT));
+  FADE->W.SPRITE = (struct FaceProc *)FACE;
+  FADE->W.FRAME = 0;
+  FADE->W.DURATION = 8;
+  (PROC_OF(FADE))->TIMER = 8;
+  FADE->W.FROM_ALPHA = 0;
+  FADE->W.TO_ALPHA = 0xFF;
+}

@@ -1,0 +1,8 @@
+{
+  "half_unsigned_signed_import": {
+    "half": "POOL_HALF_80377210",
+    "unsigned": "POOL_UNSIGNED_80377218",
+    "signed": "lbl_80377208",
+    "provider": "build/GFEP01/src/game/map/map_buildings.o"
+  }
+}

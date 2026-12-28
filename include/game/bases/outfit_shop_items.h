@@ -1,0 +1,14 @@
+#ifndef GAME_OUTFIT_SHOP_ITEMS_H
+#define GAME_OUTFIT_SHOP_ITEMS_H
+
+typedef struct Obj480376400 {
+  void *vt;
+} Obj480376400;
+
+PORT_C_BEGIN
+extern Obj480376400 lbl_80376400;
+extern Obj480376400 lbl_80376408;
+extern Obj480376400 lbl_80376410;
+extern Obj480376400 lbl_80376418;
+PORT_C_END
+#endif

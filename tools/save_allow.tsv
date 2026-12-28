@@ -1,0 +1,33 @@
+# rule	file	text	reason
+# a finding of tools/save_scan.py that is not a field wider than a byte of a card. a card field wider than a byte goes through include/game/save/save_wire.h
+raw-block	src/game/item/ranks_load.c	StreamGetBytes(8, (void *)RANKS)	the weapon ranks, 8 single bytes
+raw-block	src/game/item/ranks_save.c	StreamPutBytes(8, (void *)RANKS)	the weapon ranks, 8 single bytes
+raw-block	src/game/map/bm_action_load.c	StreamGetBytes(1, &STATE->OPENS)	one byte of the cursor record
+raw-block	src/game/map/bm_action_load.c	StreamGetBytes(1, &STATE->USED)	one byte of the cursor record
+raw-block	src/game/map/bm_action_save.c	StreamPutBytes(1, (void *)&STATE->OPENS)	one byte of the cursor record
+raw-block	src/game/map/bm_action_save.c	StreamPutBytes(1, (void *)&STATE->USED)	one byte of the cursor record
+raw-block	src/game/unit/unit_load.c	StreamGetBytes(8, UNIT->GAINS)	8 single bytes of the unit record
+raw-block	src/game/unit/unit_load.c	StreamGetBytes(8, UNIT->GROW)	8 single bytes of the unit record
+raw-block	src/game/unit/unit_load.c	StreamGetBytes(0xA, UNIT->SUPPORT)	the support points, 10 single bytes
+raw-block	src/game/unit/unit_save.c	StreamPutBytes(8, (void *)(UNIT->GAINS))	8 single bytes of the unit record
+raw-block	src/game/unit/unit_save.c	StreamPutBytes(8, (void *)(UNIT->GROW))	8 single bytes of the unit record
+raw-block	src/game/unit/unit_save.c	StreamPutBytes(0xA, (void *)(UNIT->SUPPORT))	the support points, 10 single bytes
+raw-block	src/game/item/forge_records_load.c	StreamGetBytes(FORGE_RECORDS * sizeof(ForgeRecord), RECORDS)	the forge records, 48 entries of bytes (name, flags, colours)
+raw-block	src/game/item/forge_records_save.c	StreamPutBytes(FORGE_RECORDS * sizeof(ForgeRecord), RECORDS)	the forge records, 48 entries of bytes (name, flags, colours)
+raw-block	src/game/unit/unit_states_load.c	StreamGetBytes(4, STATES)	the mwcc side of the status counters, the host reads one big-endian word (bo1, unit_status_set_wire)
+raw-block	src/game/unit/unit_states_save.c	StreamPutBytes(4, STATES)	the mwcc side of the status counters, the host writes one big-endian word (bo1, unit_status_wire)
+raw-block	src/game/map/bm_load.c	StreamGetBytes(0x30, (void *)(STATE->GOALS))	the message ids of the goals, char array
+raw-block	src/game/map/bm_load.c	StreamGetBytes(0x18, (void *)(STATE->NAME))	the fixed name, char array
+raw-block	src/game/map/bm_save.c	StreamPutBytes(0x30, (void *)(STATE->GOALS))	the message ids of the goals, char array
+raw-block	src/game/map/bm_save.c	StreamPutText(0x18, STATE->NAME)	the fixed name, char array
+raw-block	src/game/map/bm_save.c	StreamFill(8, 0)	eight zero bytes of padding
+raw-block	src/game/system/settings_load.c	StreamGetBytes(4, OPTIONS)	the mwcc side of the option bytes, four bytes of BITS_BE members (bo1)
+raw-block	src/game/system/settings_save.c	StreamPutBytes(sizeof(SETTINGS->OPT), OPTIONS)	the mwcc side of the option bytes, four bytes of BITS_BE members (bo1)
+raw-block	src/game/battle/camera_anime.c	StreamPutBytes(TEXT.a, text_of(TEXT))	a debug text dump to a file, not a card
+raw-block	port/src/host/port_state_units.cpp	StreamPutBytes(5, const_cast<char *>(TEXT))	the fl1 test dump writes 5 text bytes to its own stream, not a card field
+card-word	src/game/save/system_record_init.c	RECORD->magic = SYSTEM_MAGIC;	the runtime system record, host order
+card-word	src/game/save/system_record_init.c	RECORD->version = SYSTEM_FORMAT;	the runtime system record, host order
+card-word	src/game/save/memory_card.c	SYSTEM_RECORD.magic = SYSTEM_MAGIC;	the runtime system record, host order
+card-word	src/game/save/memory_card.c	SYSTEM_RECORD.version = SYSTEM_FORMAT;	the runtime system record, host order
+card-word	src/game/save/memory_card.c	if (RECORD->magic != SYSTEM_MAGIC) {	the runtime system record, host order
+card-word	src/game/save/memory_card.c	if (RECORD->version != SYSTEM_FORMAT) {	the runtime system record, host order

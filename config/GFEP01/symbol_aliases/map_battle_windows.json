@@ -1,0 +1,39 @@
+{
+  "tu_literal_import": {
+    "names": [
+      "lbl_80378FC8",
+      "lbl_80378FCC",
+      "lbl_80378FD0",
+      "lbl_80378FD4",
+      "lbl_80378FD8",
+      "lbl_80378FE8",
+      "lbl_80378FDC",
+      "lbl_80378FE0",
+      "lbl_80378FFC",
+      "lbl_80379000",
+      "lbl_80379008",
+      "lbl_80378FE4",
+      "lbl_80378FF0",
+      "lbl_8037900C",
+      "lbl_80378FF8",
+      "lbl_80379010",
+      "lbl_80379014",
+      "lbl_80379018",
+      "lbl_8037901C",
+      "lbl_80379020",
+      "lbl_80379024",
+      "lbl_80379028",
+      "lbl_80378FF4",
+      "lbl_80378FC0",
+      "lbl_80378FC4",
+      "lbl_8037902C",
+      "lbl_80379030",
+      "lbl_80379034",
+      "lbl_80379038",
+      "lbl_8037903C"
+    ],
+    "providers": [
+      "build/GFEP01/obj/auto_11_80378FB8_sdata2.o"
+    ]
+  }
+}

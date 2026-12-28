@@ -1,0 +1,7 @@
+{
+  "joint_table_bias_import": {
+    "table": "jumptable_8028F6DC",
+    "bias": "lbl_80377208",
+    "provider": "build/GFEP01/src/game/map/map_buildings.o"
+  }
+}

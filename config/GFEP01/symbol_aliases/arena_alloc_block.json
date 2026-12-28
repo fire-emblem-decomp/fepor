@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "string_pool_import": {
+        "pool": "@stringBase0",
+        "name": "lbl_80279320",
+        "providers": [
+          {
+            "path": "build/GFEP01/src/game/system/heap_messages.o",
+            "section": ".rodata"
+          }
+        ],
+        "pad": "ArenaAllocBlock_pad"
+      }
+    }
+  ]
+}

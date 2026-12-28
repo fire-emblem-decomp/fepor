@@ -1,0 +1,8 @@
+# record, member, verdict, reason. see tools/bitfield_scan.py
+# rows with a view in the first column are tripwires: a regex over the comment-free source of src, include and port, the files
+# that may match it and the reason. a new file that matches needs a review of its access, then a row
+Unit802BB9C4Status	*	safe	the status counters at unit+0x1A4 are runtime state. every access goes through these members, and the save and load functions convert by member (unit_status_wire in unit_record.h, UnitStatesLoad, UnitStatesSave)
+ItemSlot	*	safe	FLAG1, FLAG2 and COUNT are read and written by member everywhere. the save and load of a slot convert the flag byte by member (ItemLoad, ItemSave), the native form reads the halfword
+view	(?<!W)(?:->|\.)STATUS(?:_H|_HALVES)?\b|\bF1A4\s*>>	item_use_antitoxin.c,battle_side_write_back.c,unit_action.c,phase_effects.c	byte access to the unit status: a copy, a pointer handed to the status functions, a native-only mask, never a read of a counter. a counter read goes through Unit802BB9C4.ST
+view	\*\(u16 \*\)\s*&[^;]*\bUSES\b	item.c	the native item slot save reads the use count and the flag byte as one halfword, the host converts by member
+view	\(u(?:8|16|32)\s*\*\)\s*&[^;]*(?:->|\.)ST\b		a cast of the status counters to a number

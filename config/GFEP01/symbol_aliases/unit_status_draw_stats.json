@@ -1,0 +1,12 @@
+{
+  "literal_bias_import": {
+    "literals": [],
+    "literal_providers": [],
+    "biases": [
+      "lbl_80377760"
+    ],
+    "bias_providers": [
+      "build/GFEP01/src/game/menu/unit_status.o"
+    ]
+  }
+}

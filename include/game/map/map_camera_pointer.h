@@ -1,0 +1,11 @@
+#ifndef GAME_MAP_CAMERA_POINTER_H
+#define GAME_MAP_CAMERA_POINTER_H
+
+struct V8028E0F4;
+typedef struct V8028E0F4 V8028E0F4;
+
+PORT_C_BEGIN
+extern struct V8028E0F4 *lbl_80375464;
+PORT_C_END
+
+#endif

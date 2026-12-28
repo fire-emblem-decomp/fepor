@@ -1,0 +1,131 @@
+// the functions of src/game/script that have a file of their own and are called from others (kept by tools/proto_regroup.py)
+#ifndef INCLUDE_GAME_PROTO_SCRIPT_FUNCTIONS_H
+#define INCLUDE_GAME_PROTO_SCRIPT_FUNCTIONS_H
+#include "m2c/port.h"
+#include "game/script/vm_record.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
+void VmCallByName(void);
+void VmEnter(VmThread *THREAD, VmFunc *FUNCTION);
+void VmYield(void);
+void VmYieldThread(VmThread *THREAD);
+s32 VmResume(void);
+s32 VmResumeThread(void *THREAD);
+s32 VmCallFound(void);
+void VmPushArgument(uptr VALUE);
+s32 VmFindFunction(void *NAME);
+void *VmNextFunction(VmFunc *FUNCTION);
+void vm_CmWakeupScripts(void);
+s32 vm_CmSleepScript(char *name);
+s32 vm_CmFreeScript(void);
+s32 vm_CmLoadScript(char *arg0);
+void VmClearThread(VmThread *THREAD);
+s32 VmInitThread(VmThread *THREAD, s32 WORDS);
+s32 VmInit(s32 GLOBALS, s32 BUILTINS);
+void VmLinkScript(VmMod *SCRIPT, u8 UNPACKED);
+void VmSetResult(s32 RESULT);
+s32 VmGetResult(void);
+void VmGetBuiltins(VmBuiltin **BUILTINS, s16 *COUNT);
+sptr VmSetMainThread(void *THREAD);
+void vm_dump(void);
+void vm_MapUpdate(void);
+void vm_DialogSetDefault(s8 arg0);
+s32 vm_DialogResult(void);
+s32 vm_clr(sptr NAME);
+s32 vm_set(sptr NAME);
+u8 vm_get(void *NAME);
+s32 vm_regist(sptr NAME);
+s32 vm_global(sptr NAME);
+void UnitScriptCallsAdd(void);
+u8 vm_GetLanguage(void);
+s32 vm_CpClrNoMoveFlag(u8 ARG0);
+s32 vm_PersonSetYellLevel(void *arg0, void *arg1, s32 arg2);
+s32 vm_PersonGetYellLevel(sptr arg0, sptr arg1);
+u8 vm_SysGetRound(void);
+s32 vm_GetBattleType(void);
+s32 vm_GCST(void);
+s16 vm_UnitGetMoveCost(u8 arg0, s32 arg1);
+u8 vm_MapGetSight(s32 arg0, s32 arg1);
+u8 vm_MapGetTerrain(s32 arg0, s32 arg1);
+u8 vm_MapGetUnit(s32 arg0, s32 arg1);
+u16 vm_ItemGetIndex(const char *KEY);
+s32 vm_UnitClrSkill(u8 arg0, sptr arg1);
+u8 vm_UnitTstSkill(u8 arg0, sptr arg1);
+s32 vm_UnitAddSkill(u8 arg0, sptr arg1);
+s32 vm_UnitItemSendtoWarehouse(u8 id, s8 slot);
+s32 vm_UnitPutToWarehouse(u8 arg0);
+s32 vm_UnitItemGetValuation(u8 arg0, s32 arg1);
+u8 vm_UnitItemSetDrop(u8 arg0, s32 arg1);
+s32 vm_UnitSetAccAway(u8 ID);
+s32 vm_UnitSetWeaponAway(u8 arg0);
+s32 vm_UnitGetEquipAccI(u8 ID);
+s8 vm_UnitGetEquipWepI(u8 arg0);
+s32 vm_UnitSetEquip(u8 arg0, s32 arg1);
+u8 vm_UnitCanUseIt(u8 arg0, s32 arg1);
+s32 vm_UnitQueryEquip(u8 ID, s32 A1);
+s32 vm_UnitGetItemCount(u8 arg0);
+u8 vm_UnitGetWeaponCount(u8 arg0);
+s32 vm_UnitReplaceItem(u8 arg0, s32 arg1, sptr arg2);
+s32 vm_UnitDelItem(u8 arg0, s32 arg1);
+s32 vm_UnitAddItem(u8 arg0, sptr arg1);
+s32 vm_UnitSearchItem(u8 arg0, sptr arg1);
+s32 vm_UnitSetCpMTypeID(u8 arg0, sptr arg1);
+s32 vm_UnitSetCpHealSeq(u8 arg0, sptr arg1);
+s32 vm_UnitSetCpMoveSeq(u8 arg0, sptr arg1);
+s32 vm_UnitSetCpAttackSeq(u8 arg0, sptr arg1);
+s32 vm_UnitTransferToForce(u8 arg0, s32 arg1);
+s16 vm_EventGetY(void);
+s16 vm_EventGetX(void);
+u8 vm_BMGetChapter(void);
+s16 vm_BMSetValue(s32 arg0, s16 arg1);
+s16 vm_BMGetValue(s32 arg0);
+s32 vm_BMSetTerm(s32 arg0, sptr arg1);
+s32 vm_BMGetMoney(void);
+s32 vm_BMSetMoney(s32 arg0);
+s32 vm_BMSetTanto(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+u8 vm_BMGetPhase(void);
+void vm_BMSetPhase(u8 arg0);
+s16 vm_BMGetTurn(void);
+void vm_BMSetTurn(s16 arg0);
+s32 vm_PIDisAlive(const char *KEY);
+s32 vm_UnitGetRace(u8 arg0);
+u8 vm_MindGetMind(void);
+u8 vm_MindGetTarget(void);
+u8 vm_MindGetMe(void);
+s32 vm_UnitDontMoveSally(u8 ID);
+s32 vm_UnitForcedSally(u8 ID);
+u8 vm_UnitQueryJID(u8 id, void *x);
+u8 vm_UnitQueryPID(u8 id, void *x);
+s32 vm_UnitSetEXP(u8 arg0, s32 arg1);
+s32 vm_UnitSetHP(u8 arg0, s32 arg1);
+s32 vm_UnitGetHP(u8 arg0);
+s32 vm_UnitGetMaxHP(u8 arg0);
+s32 vm_UnitGetY(u8 arg0);
+s32 vm_UnitGetX(u8 arg0);
+s32 vm_UnitClassChange(u8 ID);
+s32 vm_UnitPairup(u8 arg0, u8 arg1);
+s32 vm_UnitBreakup(u8 ID);
+u32 vm_UnitSetStatus(u8 arg0, u32 arg1);
+u32 vm_UnitClrStatus(u8 arg0, u32 arg1);
+u32 vm_UnitGetStatus(u8 arg0);
+u8 vm_UnitGetForce(u8 i);
+u8 vm_UnitGetNext(u8 ARG0);
+u8 vm_UnitGetByPos(s32 arg0, s32 arg1);
+u8 vm_UnitGetByPID(const char *KEY);
+s32 vm_ForceGetCount(s32 arg0);
+u8 vm_ForceGetFirst(s32 arg0);
+s32 vm_TTPMEntry(void *ROUTE);
+s32 vm_TTPMInit(void);
+s32 vm__mf2(void);
+s32 vm__mf1(void);
+s32 vm_EventArrowWait(void);
+s32 vm_EventArrowColor(void *arg0, u8 r, u8 g, u8 b, u8 a);
+s32 vm_EventArrowFocus(void *arg0, s32 arg1);
+s32 vm_EventArrowDelete(void);
+s32 vm_EventArrowFadeOut(s32 arg0);
+s32 vm_AchieveSet(char *SRC, s32 VAL);
+#ifdef __cplusplus
+}
+#endif
+#endif

@@ -1,0 +1,29 @@
+{
+  "tu_literal_import": {
+    "names": [
+      "lbl_80377D90",
+      "lbl_80377D94",
+      "lbl_80377D98",
+      "lbl_80377D9C",
+      "lbl_80377DA0",
+      "lbl_80377DA4",
+      "lbl_80377DA8",
+      "lbl_80377DAC",
+      "lbl_80377DB0",
+      "lbl_80377DB4",
+      "lbl_80377DB8",
+      "lbl_80377DBC",
+      "lbl_80377DC0",
+      "lbl_80377DC4",
+      "lbl_80377DC8",
+      "lbl_80377DD0",
+      "lbl_80377DD8",
+      "lbl_80377DDC",
+      "lbl_80377DE0",
+      "lbl_80377DE8"
+    ],
+    "providers": [
+      "build/GFEP01/obj/auto_11_80377D90_sdata2.o"
+    ]
+  }
+}

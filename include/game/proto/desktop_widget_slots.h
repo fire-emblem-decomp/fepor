@@ -1,0 +1,9 @@
+#ifndef GAME_PROTO_DESKTOP_WIDGET_SLOTS_H
+#define GAME_PROTO_DESKTOP_WIDGET_SLOTS_H
+
+
+PORT_C_BEGIN
+void ChildWindowDrawNop(void);
+PORT_C_END
+
+#endif

@@ -1,0 +1,10 @@
+#ifndef GAME_PROTO_HP_GAUGE_SLOTS_H
+#define GAME_PROTO_HP_GAUGE_SLOTS_H
+
+struct Gauge8019A5DC;
+
+PORT_C_BEGIN
+void GaugeDraw(struct Gauge8019A5DC *GAUGE, sptr CONTEXT);
+PORT_C_END
+
+#endif

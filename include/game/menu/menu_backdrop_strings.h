@@ -1,0 +1,9 @@
+#ifndef GAME_MENU_BACKDROP_STRINGS_H
+#define GAME_MENU_BACKDROP_STRINGS_H
+
+PORT_C_BEGIN
+extern char lbl_80277528[];
+extern char lbl_80277554[0x1C];
+PORT_C_END
+
+#endif

@@ -1,0 +1,8 @@
+#ifndef GAME_DEBUG_MOVIE_COUNT_H
+#define GAME_DEBUG_MOVIE_COUNT_H
+
+PORT_C_BEGIN
+extern s32 lbl_803757E8;
+PORT_C_END
+
+#endif

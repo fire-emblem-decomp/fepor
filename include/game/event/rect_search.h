@@ -1,0 +1,11 @@
+#ifndef GAME_RECT_SEARCH_H
+#define GAME_RECT_SEARCH_H
+
+typedef struct Proc802B0BB8 Proc802B0BB8;
+
+PORT_C_BEGIN
+extern char *RECT_SEARCHED_NAME;
+extern Proc802B0BB8 *RECT_FOUND;
+PORT_C_END
+
+#endif

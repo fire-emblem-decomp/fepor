@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "string_pool_import": {
+        "pool": "@stringBase0",
+        "name": "lbl_80288728",
+        "providers": [
+          {"path": "build/GFEP01/obj/auto_06_80288728_rodata.o", "section": ".rodata"}
+        ],
+        "pad": "ReportWinDraw_pad"
+      }
+    }
+  ]
+}

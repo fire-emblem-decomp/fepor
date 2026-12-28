@@ -1,0 +1,35 @@
+# rows tools/proto_value_scan.py --check accepts: function, file, reason (tab separated). every row needs a reason.
+# the msvc rules quoted here are from learn.microsoft.com/en-us/cpp/build/x64-calling-convention and were measured with a
+# probe compiled by cl /O1 for x64 and x86: a one-pointer record with a
+# user copy constructor goes as a pointer to a caller copy, one without (even with other constructors) goes by value in a
+# register, a 16-byte record goes as a pointer, and a record with any user constructor or of 12 or 16 bytes comes back
+# through a hidden pointer in rcx with the other arguments shifted right. x86 returns them through a pushed hidden pointer.
+TexDbFind	src/game/widget/layout.c	Info and CfgVal are both 0x20 bytes, returned through the hidden pointer. Info stays because its c_str() call fixes the native schedule (CfgVal .s swaps two instructions in LayoutMakeWidget)
+StrConcat	src/game/debug/battle_preview.c	hidden return: Str has a constructor and destructor. str_class_views.h would fix it but clashes with this unit's cast calls of the same names, so it waits for the string api round
+StrConcat	src/game/battle/battle_actor.c	hidden return: Str has a constructor and destructor. the cast call waits for the string api round
+StrConcatChars	src/game/battle/battle_scene.c	hidden return: Str has a constructor and destructor. the cast calls wait for the string api round
+StrConcatChars	src/game/debug/battle_preview.c	hidden return: Str has a constructor and destructor. same clash as StrConcat in this unit
+StrConcatChars	src/game/battle/battle_actor.c	hidden return: Str has a constructor and destructor. waits for the string api round
+StrConcatToChars	src/game/battle/battle_actor.c	hidden return: Str has a constructor and destructor. waits for the string api round
+WidgetGetName	src/game/widget/child_window.c	hidden return: Str has a constructor and destructor. waits for the string api round
+WidgetSortGetBuffer	src/game/widget/sort_widgets.c	hidden return: the caller's Buf has a copy constructor and destructor and no default constructor, so the out-pointer call can't be written without changing the native temporary
+WidgetSortRotate	src/game/widget/widget_sort_swap_runs.c	the definition never reads its fourth parameter. the caller passes an empty one-byte Tag in r9
+WidgetSortInPlace	src/game/widget/widget_sort_to_buffer.c	BIt and It are both two words (16 bytes on x64), passed as a pointer to a caller copy. one shared merge iterator record is a later round
+WidgetSortInPlace	src/game/widget/sort_widgets.c	BIt and It are both two words (16 bytes on x64), passed as a pointer to a caller copy. one shared merge iterator record is a later round
+WidgetSortMergeFromBuffer	src/game/widget/widget_sort_in_place.c	BIt and It are both two words (16 bytes on x64), passed as a pointer to a caller copy. BIt keeps its copy constructor for the native code
+WidgetSortMergeInPlace	src/game/widget/widget_sort_in_place.c	BIt and It are both two words (16 bytes on x64), passed as a pointer to a caller copy. BIt keeps its copy constructor for the native code
+WidgetSortToBuffer	src/game/widget/widget_sort_in_place.c	BIt and It are both two words (16 bytes on x64), passed as a pointer to a caller copy. BIt keeps its copy constructor for the native code
+WidgetSortBufferAdvance	include/game/proto/widget_functions_apart.h	It_800E2984 and It are both two words (16 bytes on x64), passed as a pointer to a caller copy
+WidgetSortBufferAdvance	src/game/widget/widget_sort_to_buffer.c	hidden return: ItR has constructors. the iterator argument is 16 bytes, so the definition gets a pointer as the caller's reference does
+LinkListInsert	src/game/menu/window_add_child.c	hidden return: It has constructors. the position and value are references, as the definition's pointers
+LinkListInsert	src/game/menu/window_motion.c	hidden return: WindowIt has constructors. the position and value are references, as the definition's pointers
+LinkListInsert	src/game/bases/support_screen.c	hidden return: Iter, It and It__9 have constructors. the position and value are references, as the definition's pointers
+ItemListEraseEntries	src/game/bases/item_list.c	LinkIter has a copy constructor, so the definition takes first and last as pointers and returns through a hidden pointer, the same registers as the caller's pointer cast
+ItemListEraseEntry	src/game/bases/item_list.c	not reached on the host: forget_item is only called from the __MWERKS__ branch of ItemListRefreshUnit, the host edits ItemGridEntries. on x64 the cast would pass EntryIter by pointer
+ItemListInsertEntry	src/game/bases/item_list.c	not reached on the host: the push_back of GridTab and AppendList are only called from the __MWERKS__ branches of ItemListRefreshUnit and ItemListAdd. on x64 the cast would pass the iterator by pointer
+ItemListMerge	src/game/bases/item_list.c	Less_8014304C is a one-byte comparator tag passed by value in a register
+PartnerListSort	src/game/bases/support_screen.c	W1, Cmp__8 and Cmp__9 hold the one context pointer of the definition's Cmp and have no copy constructor, so both go by value in a register
+LetterCodesInit	src/game/text/rom_font.c	the definition stores its one-byte comparator tag in a union and overwrites it with the next store, so the pointer the caller's reference passes is never read
+WidgetSortUpperBound	src/game/widget/widget_sort_merge_in_place.c	the extra last argument is the empty comparator tag, which the callee does not name. every argument before it agrees
+WidgetSortMergeForward	src/game/widget/widget_sort_merge_in_place.c	Comp and Cmp are both the empty comparator tag and the last argument
+WidgetSortMergeBackward	src/game/widget/widget_sort_merge_in_place.c	the extra last argument is the empty comparator tag, which the callee does not name. every argument before it agrees

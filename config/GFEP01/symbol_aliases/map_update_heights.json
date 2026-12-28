@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "string_pool_import": {
+        "pool": "@stringBase0",
+        "name": "lbl_80273420",
+        "providers": [
+          {"path": "build/GFEP01/src/game/map/map_buildings.o", "section": ".rodata"}
+        ],
+        "pad": "MapUpdateHeights_pad"
+      }
+    }
+  ]
+}

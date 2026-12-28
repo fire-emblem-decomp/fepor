@@ -1,0 +1,34 @@
+# vptr_scan --check: uses of a member that receives a native table through the store macros and is not itself a store. file, member, the line text, reason
+src/game/menu/scroll_bar_destroy.c	FIRST	BAR->FIRST.v2();	native only: the body sits under #ifdef __MWERKS__ in scroll_bar_destroy.c
+src/game/menu/scroll_bar_destroy.c	FIRST	if (&BAR->FIRST) {	native only: the body sits under #ifdef __MWERKS__ in scroll_bar_destroy.c
+src/game/menu/scroll_bar_destroy.c	LAST	BAR->LAST.v2();	native only: the body sits under #ifdef __MWERKS__ in scroll_bar_destroy.c
+src/game/menu/scroll_bar_destroy.c	LAST	if (&BAR->LAST) {	native only: the body sits under #ifdef __MWERKS__ in scroll_bar_destroy.c
+src/game/bases/item_list.c	FIRST	*NODE = LIST->FIRST;	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	EntryIter IT(TAB->FIRST);	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	EntryNode *NODE = find(TAB->FIRST, TAB->end(), HoldsItem(EQUAL, ITEM));	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	NODE = LIST->FIRST;	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	ROWS->FIRST++;	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	ROWS->FIRST--;	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	TABS->FIRST.JUMPS = 1;	not a table read: the arrow of the tabs is a real class on the host, the line sets its jump
+src/game/bases/item_list.c	FIRST	TABS->FIRST.JUMP_TICK = 1;	not a table read: the arrow of the tabs is a real class on the host, the line sets its jump
+src/game/bases/item_list.c	FIRST	TABS->FIRST.draw(TABS->DRAW_FLAGS);	native only: the body sits under #ifdef __MWERKS__ in item_list.c
+src/game/bases/item_list.c	FIRST	TABS->FIRST.v2();	native only: the body sits under #ifdef __MWERKS__ in item_list.c
+src/game/bases/item_list.c	FIRST	ScrollBarMove(GRID->SCROLLBAR, (ROWS->FIRST << 5) - (s32)GRID->SCROLL_LEFT);	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	if (&TABS->FIRST != NULL) {	native only: the body sits under #ifdef __MWERKS__ in item_list.c
+src/game/bases/item_list.c	FIRST	if (ROWS->SELECTION < LAST && VISIBLE - 1 == ROWS->SELECTION - ROWS->FIRST) {	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	if (ROWS->SELECTION > 0 && ROWS->SELECTION - ROWS->FIRST == 0) {	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	return &selection_at(*ROW, LIST->FIRST)->DATA;	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	{ s32 ROW = (s16)(GRID->MARKED_ROW - ROWS->FIRST); MARKED_Y = (ROW << 5) + GRID->ITEMS_Y; }	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	{ s32 ROW = (s16)(ROWS->SELECTION - ROWS->FIRST); Y = (ROW << 5) + GRID->ITEMS_Y; }	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	FIRST	} else if (ROWS->FIRST < ROW && ROW - ROWS->FIRST < VISIBLE - 1) {	not a table read: FIRST is the first row of a tab or the first node of a list here, the name is shared with an arrow in another record of the file
+src/game/bases/item_list.c	LAST	TABS->LAST.JUMPS = 1;	not a table read: the arrow of the tabs is a real class on the host, the line sets its jump
+src/game/bases/item_list.c	LAST	TABS->LAST.JUMP_TICK = 1;	not a table read: the arrow of the tabs is a real class on the host, the line sets its jump
+src/game/bases/item_list.c	LAST	TABS->LAST.draw(TABS->DRAW_FLAGS);	native only: the body sits under #ifdef __MWERKS__ in item_list.c
+src/game/bases/item_list.c	LAST	TABS->LAST.v2();	native only: the body sits under #ifdef __MWERKS__ in item_list.c
+src/game/bases/item_list.c	LAST	if (&TABS->LAST != NULL) {	native only: the body sits under #ifdef __MWERKS__ in item_list.c
+src/game/bases/bonus_exp.c	ARROW_UP	if (&WINDOW->ARROW_UP != NULL) {	embedded VObj28 of a native destructor: it stores the V8029F5E0 table into the member and calls slot 2. the function is host-unused in vptr_allow (VObj28 rows), no host object points at it
+src/game/bases/bonus_exp.c	ARROW_UP	WINDOW->ARROW_UP.v2();	embedded VObj28 of a native destructor: it stores the V8029F5E0 table into the member and calls slot 2. the function is host-unused in vptr_allow (VObj28 rows), no host object points at it
+src/game/bases/bonus_exp.c	ARROW_DOWN	if (&WINDOW->ARROW_DOWN != NULL) {	embedded VObj28 of a native destructor: it stores the V8029F5E0 table into the member and calls slot 2. the function is host-unused in vptr_allow (VObj28 rows), no host object points at it
+src/game/bases/bonus_exp.c	ARROW_DOWN	WINDOW->ARROW_DOWN.v2();	embedded VObj28 of a native destructor: it stores the V8029F5E0 table into the member and calls slot 2. the function is host-unused in vptr_allow (VObj28 rows), no host object points at it
+src/game/bases/bonus_exp.c	ARROW_DOWN	set_place(WINDOW->ARROW_DOWN, width(WINDOW) >> 2, 0.666666687f * height(WINDOW) + 28.0f, 0);	not a table: BonusExpLayOut writes the three halfwords of an arrow's place (s16[3] of MenuRect8017F358), which has the member's name from BonusExpWindow. host-unused too (view_allow)
+src/game/bases/bonus_exp.c	ARROW_UP	set_place(WINDOW->ARROW_UP, width(WINDOW) >> 2, 0.666666687f * height(WINDOW) - 38.0f, 0);	not a table: BonusExpLayOut writes the three halfwords of an arrow's place (s16[3] of MenuRect8017F358), which has the member's name from BonusExpWindow. host-unused too (view_allow)

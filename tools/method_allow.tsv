@@ -1,0 +1,246 @@
+# host class method bodies next to the original function of their vtable slot, read by tools/method_scan.py
+# method	original	verdict	reason	hash
+Actor800E68A4::v2	ActorWidgetPlaceHeld	host guard	no shadow model or no joint skips the attachment, the original reads through null there	022b31540b
+Actor8011848C::v0	BattleActorUpdate	same	hc1 compared the two bodies	c01b05b487
+Actor8011848C::v12	BattleActorGetStandPoint	same	hc1 compared the two bodies	7753b5491f
+Actor8011848C::v13	BattleActorGetCameraPoint	same	hc1 compared the two bodies	3b814074c4
+Actor8011848C::v3	BattleActorDraw	same	hc1 compared the two bodies	fa35847806
+Ctor8016A5D8::V4	RosterDraw	same	hc1 compared the two bodies	7bb6595e6a
+Ctor8016A5D8::V5	RosterDrawCursor	same	hc1 compared the two bodies	e3c69a98a3
+Ctor8016A5D8::V6	RosterMoveCursor	same	hc1 compared the two bodies	2edd26ff71
+Ctor8016A5D8::V7	RosterInput	same	hc1 compared the two bodies	f7d3463b48
+Ctor8016A5D8::V8	RosterLayOut	same	hc1 compared the two bodies	bc3f6d08ec
+Ctor8016A5D8::draw_panel	RosterSetColumnWidthNop	same	slots line up by order and the host has others here, the method stands for RosterDrawFrame	938ecbc621
+Ctor8016A5D8::visible_rows	RosterCursorPosition	same	slots line up by order and the host has others here, the method stands for RosterGetRowCount	1591d5c1ef
+Ctor8017B370::V4	ItemTabsDraw	same	hc1 compared the two bodies	9b91c6f795
+Ctor8017B370::V5	ItemTabsDrawArrows	same	hc1 compared the two bodies	a5ced419e7
+Ctor8017B370::input_with_context	ItemTabsInput	same	slots line up by order and the host has others here, the method stands for ItemTabsMoveCursor	c87552f043
+Ctor8017B60C::V4	ItemListDraw	same	hc1 compared the two bodies	ae701a8355
+Ctor8017B60C::V5	ItemListDrawCursor	same	hc1 compared the two bodies	21ae297c20
+Ctor8017B60C::V6	ItemListMoveCursor	same	hc1 compared the two bodies	f9d6104e3c
+Ctor8017B60C::V8	ItemListLayOut	same	hc1 compared the two bodies	c14878810c
+Ctor8017B60C::draw_item	ItemListSelectTab	same	slots line up by order and the host has others here, the method stands for ItemListDrawItem	54c5a3c50e
+Ctor8017B60C::draw_panel	ItemListRestoreTab	same	slots line up by order and the host has others here, the method stands for ItemListDrawFrame	a978d71f25
+Ctor8017B60C::draw_selected_row	ShopGridSelectedTab	same	slots line up by order and the host has others here, the method stands for ShopGridDrawRowPanel	95f92a82b1
+Ctor8017B60C::input_with_flags	ItemListInput	same	hc1 compared the two bodies	dbb24dd096
+Ctor8017B60C::item_tab	ItemListCanPick	same	slots line up by order and the host has others here, the method stands for ShopGridTabOf	e71841e1d0
+Ctor8017B60C::select_tab	ShopGridTabOf	same	slots line up by order and the host has others here, the method stands for ShopGridRestoreTabNop	539ddb5019
+Ctor8017B60C::selected_tab	ItemListCursorPosition	same	slots line up by order and the host has others here, the method stands for ShopGridSelectedTab	10c48e2ed2
+Ctor8017B830::V8	BagOutfitLayout	same	hc1 compared the two bodies	a67b11c603
+Ctor8017B830::style	BagCursorPosition	same	says which of the three item panel tables V8029DCD8 draws as	f79da3d600
+Ctor8017B9D0::V5	RosterOutfitDrawCursor	same	hc1 compared the two bodies	c38c4dfc14
+Ctor8017B9D0::V8	RosterOutfitLayOut	same	hc1 compared the two bodies	a6ebab70b0
+Ctor8017B9D0::draw_panel	RosterSetColumnWidthNop	same	slots line up by order and the host has others here, the method stands for RosterOutfitDrawFrame	f9b85649ff
+Ctor8017B9D0::visible_rows	RosterCursorPosition	same	slots line up by order and the host has others here, the method stands for RosterOutfitGetRowCount	02fb9490d0
+Ctor80195C0C::V8	BagShopLayout	same	hc1 compared the two bodies	0c7382464c
+Ctor80195C0C::style	BagShopCursorPosition	same	says which of the three item panel tables V8029DCD8 draws as	224a925a4e
+Ctor801C189C::V4	SkillListDraw	same	hc1 compared the two bodies	9ce3ea9194
+Ctor801C189C::V5	SkillListDrawCursor	same	hc1 compared the two bodies	bd477f61b1
+Ctor801C189C::V6	SkillListMoveCursor	same	hc1 compared the two bodies	9a9bb0bb4a
+Ctor801C189C::V7	SkillListInput	same	hc1 compared the two bodies	72f1c6607b
+Ctor801C189C::V8	SkillListLayOut	same	hc1 compared the two bodies	2a7b39f413
+Ctor801C189C::draw_frame	SkillListCursorPosition	same	slots line up by order and the host has others here, the method stands for AllSkillsListDrawFrame	9178c0f777
+Ctor801C189C::draw_item	SkillListGetRowCount	same	slots line up by order and the host has others here, the method stands for SkillListDrawSkill, SkillListCanPick	29fd36255a
+Ctor801C189C::input_with_flags	SkillListInput	same	hc1 compared the two bodies	dbb24dd096
+Ctor801C189C::visible_rows	SkillListCanPick	same	slots line up by order and the host has others here, the method stands for SkillListGetRowCount	56ea2866b7
+Ctor801C1AC4::V8	BonusExpLayOut	same	hc1 compared the two bodies	430851656f
+Ctor801C41B4::V10	InfoListEntryWidth	same	hc1 compared the two bodies	4353775562
+Ctor801C41B4::V11	InfoListSetRows	same	hc1 compared the two bodies	667d516406
+Ctor801C41B4::V12	InfoListGetRows	same	hc1 compared the two bodies	772b5c7330
+Ctor801C41B4::V7	InfoListInput	same	hc1 compared the two bodies	f7d3463b48
+Ctor801C41B4::V9	InfoListGetHelpPlace	same	hc1 compared the two bodies	937ff0abb3
+Ctor801D00F4::V11	KeyboardWinGetTopRow	same	gives the same member	525a3d577f
+Ctor801D00F4::V12	KeyboardWinGetShownRows	same	gives the same member	7ce2146c89
+Ctor801D00F4::V13	KeyboardWinGetColumns	same	gives the same member	1116849dcc
+Ctor801D00F4::V14	KeyboardWinGetRows	same	gives the same member	736c5a700e
+Ctor801D00F4::V16	KeyboardWinHelpPosition	same	calls the function and returns its point by value	74a083b816
+EducationItemList::V8	LearnableListLayOut	same	hc1 compared the two bodies	c9ddd32e1c
+EducationItemList::draw_frame	SkillListCursorPosition	same	slots line up by order and the host has others here, the method stands for LearnableListDrawFrame	1180ad3e60
+EducationItemList::draw_item	LearnableListGetRowCount	same	slots line up by order and the host has others here, the method stands for LearnableListDrawSkill, LearnableListCanPick	bfa1b46316
+EducationItemList::visible_rows	LearnableListCanPick	same	slots line up by order and the host has others here, the method stands for LearnableListGetRowCount	0b3fc5c9b6
+ForgeCatalogWindow::V10_8029B844	ForgeCatalogCount	same	hc1 compared the two bodies	f20031245c
+ForgeCatalogWindow::V4	ForgeCatalogDraw	host guard	an unknown item draws no icon	278e5389eb
+ForgeFamilyWindow::V8_80135E20	ForgeFamilyGetHelpText	same	hc1 compared the two bodies	50d2776a5c
+ForgeItemWindow::V9_80135A54	ForgeStatCursorPosition	same	hc1 compared the two bodies	0a08646e0a
+ForgeSelectionWindow::V6	GridMoveCursor	host guard	a family without weapons returns early, the rest is the call	a7a6dcdd0d
+Gauge8019A5DC::v0	GaugeUpdate	same	hc1 compared the two bodies	cb81be5739
+IconSheet8005A498::columns	IconSheetGetRows	same	slots line up by order and the host has others here, the method stands for IconSheetGetColumns	9a9fd0c6a0
+IconSheet8005A498::columns	StatusIconSheetGetRows	same	slots line up by order and the host has others here, the method stands for IconSheetGetColumns	9a9fd0c6a0
+IconSheet8005A498::draw	IconSheetPulse	same	slots line up by order and the host has others here, the method stands for IconSheetDraw	cac6be7a98
+IconSheet8005A498::draw_alpha	IconSheetDrawTransformed	same	slots line up by order and the host has others here, the method stands for IconSheetDrawAlpha	054e5e2ed4
+IconSheet8005A498::draw_tinted	IconSheetDrawAlpha	same	slots line up by order and the host has others here, the method stands for IconSheetDrawTinted	ecc2ffead3
+IconSheet8005A498::draw_transformed	StatusIconSheetGetPath	same	slots line up by order and the host has others here, the method stands for IconSheetDrawTransformed	8908a21706
+IconSheet8005A498::draw_transformed	ItemIconSheetGetPath	same	slots line up by order and the host has others here, the method stands for IconSheetDrawTransformed	8908a21706
+IconSheet8005A498::load	IconSheetRelease	same	slots line up by order and the host has others here, the method stands for IconSheetLoad	16d2260f1b
+IconSheet8005A498::preload	IconSheetLoad	same	slots line up by order and the host has others here, the method stands for IconSheetPreload	ac84295b6e
+IconSheet8005A498::pulse	IconSheetDrawTinted	same	slots line up by order and the host has others here, the method stands for IconSheetPulse	586faa0a64
+IconSheet8005A498::release	IconSheetDraw	host only	slots line up by order and the host has others here, the method stands for IconSheetRelease	4dc2f03c24
+IconSheet8005A498::rows	IconSheetGetTileWidth	same	slots line up by order and the host has others here, the method stands for IconSheetGetRows	54fc1c9479
+IconSheet8005A498::sheet_height	IconSheetGetColumns	same	slots line up by order and the host has others here, the method stands for IconSheetGetHeight	5856941ac3
+IconSheet8005A498::sheet_width	IconSheetGetHeight	same	slots line up by order and the host has others here, the method stands for IconSheetGetWidth	edf4966114
+IconSheet8005A498::texture_index	IconSheetGetWidth	same	slots line up by order and the host has others here, the method stands for IconSheetGetTextureIndex	10c48e2ed2
+IconSheet8005A498::tile_height	ItemTabIconsDestroy	same	slots line up by order and the host has others here, the method stands for IconSheetGetTileHeight	f48092f326
+IconSheet8005AFE0::path	StatusIconSheetGetTextureIndex	same	slots line up by order and the host has others here, the method stands for StatusIconSheetGetPath	03f0ea771d
+IconSheet8005AFE0::rows	StatusIconSheetGetTileWidth	same	slots line up by order and the host has others here, the method stands for StatusIconSheetGetRows	98e8df691b
+IconSheet8005AFE0::sheet_height	StatusIconSheetGetColumns	same	slots line up by order and the host has others here, the method stands for StatusIconSheetGetHeight	b5319175b6
+IconSheet8005AFE0::sheet_width	StatusIconSheetGetHeight	same	slots line up by order and the host has others here, the method stands for StatusIconSheetGetWidth	a4885c5010
+IconSheet8005AFE0::texture_index	StatusIconSheetGetWidth	same	slots line up by order and the host has others here, the method stands for StatusIconSheetGetTextureIndex	eed27899df
+IconSheet8005B028::path	IconSheetGetTextureIndex	same	slots line up by order and the host has others here, the method stands for ItemIconSheetGetPath	03f0ea771d
+Item80292490::v21	CmdDoorOpens	same	hc1 compared the two bodies	b7eee3f561
+Item802924F0::v21	CmdChestOpens	same	hc1 compared the two bodies	1b7e0826f8
+Item80295D04::v7	DebugSupportState	same	hc1 compared the two bodies	8de8245dcc
+Item80295EBC::v9	DebugEditFlagsPick	same	hc1 compared the two bodies	d56467e34e
+Item8029BBF4::v1	PromptAnswerLabel	same	hc1 compared the two bodies	f2fa3199b8
+Item8029BBF4::v8	PromptAnswerDraw	same	hc1 compared the two bodies	974485a726
+Item8029BE8C::v9	PromptPickNo	same	hc1 compared the two bodies	c9a2057cc2
+Item8029BEF0::v9	PromptPickYes	same	hc1 compared the two bodies	f0e478853d
+Item8029BF54::v17	PlateMenuItemBegin	same	hc1 compared the two bodies	604efdf2ac
+Item8029BF54::v8	BasesInfoDraw	same	hc1 compared the two bodies	dd638f1b8e
+Item8029BF54::v8	BasesSupportDraw	same	hc1 compared the two bodies	dd638f1b8e
+Item8029BF54::v8	PlateMenuItemDraw	same	hc1 compared the two bodies	dd638f1b8e
+Item8029C0EC::v17	FrameMenuItemBegin	same	hc1 compared the two bodies	10946a03c6
+Item8029C0EC::v8	FrameMenuItemDrawCentred	same	hc1 compared the two bodies	5aaa8cdb31
+Item8029C0EC::v8	FrameMenuItemDraw	same	the centred draw FrameMenuItemDrawCentred is the base here, the two items with FrameMenuItemDraw override it (port_item_draw_left), no item uses this class itself	5aaa8cdb31
+ItemGridIcons::draw_tab	ItemTabIconDraw	same	hc1 compared the two bodies	35814a77c9
+ItemGridIcons::path	IconSheetGetTextureIndex	same	slots line up by order and the host has others here, the method stands for ItemIconSheetGetPath	4172238b47
+ItemGridTabWindow::draw_selected_row	ItemListSelectedTab	same	slots line up by order and the host has others here, the method stands for ItemListDrawRowPanel	083c5e6fa1
+ItemGridTabWindow::item_tab	ItemListCanPick	same	slots line up by order and the host has others here, the method stands for ItemListTabOf	34d786c24c
+ItemGridTabWindow::select_tab	ItemListTabOf	same	slots line up by order and the host has others here, the method stands for ItemListSelectTab	b466daaa7d
+ItemGridTabWindow::selected_tab	ItemListCursorPosition	same	slots line up by order and the host has others here, the method stands for ItemListSelectedTab	b5f7474517
+Layer800DC908::v0	LayerUpdate	same	hc1 compared the two bodies	1817cfca46
+Layout800E8D50::v10	WidgetListFindAll	same	the original also takes an empty name for every name, all callers pass none	229366ff0d
+Layout800E8D50::v12	LayoutRead	host guard	a file without a record adds nothing	4a72f4ee92
+Layout800E8D50::v5	LayoutAddWidget	same	hc1 compared the two bodies	096e53fd23
+List800E0A14::v2	WidgetListFindFirst	same	hc1 compared the two bodies	b55cf12334
+List800E0A14::v3	WidgetListFindLast	same	hc1 compared the two bodies	2534b4f5fd
+List800E0A14::v4	WidgetListGetAt	host guard	a negative index gives no widget	d465ddea50
+List800E0A14::v5	WidgetListAdd	same	hc1 compared the two bodies	c962290704
+List800E0A14::v6	WidgetListDeleteNamed	same	hc1 compared the two bodies	57a6afaf37
+List800E0A14::v7	WidgetListDeleteAt	same	erases before it deletes, the original after	cc3146381a
+List800E0A14::v8	WidgetListDelete	same	hc1 compared the two bodies	dc6568cd8d
+List800E0A14::v9	WidgetListDeleteAll	same	hc1 compared the two bodies	1b472251de
+Menu8029A810::v9	LessonMenuStart	same	hc1 compared the two bodies	11c9bb9d5e
+Menu8029BC58::v44	PromptItemDrawWindow	same	hc1 compared the two bodies	5e5fa0308c
+Menu8029BD14::v2	PromptSmallDraw	same	hc1 compared the two bodies	897a030a30
+Menu8029BDD0::v10	PromptDrawCursor	same	hc1 compared the two bodies	7f51332532
+Menu8029BDD0::v11	PromptMoveCursor	same	hc1 compared the two bodies	75ca4644ce
+Menu8029BDD0::v2	PromptDraw	same	hc1 compared the two bodies	4ad8bee14d
+Menu8029BDD0::v33	PromptTransform	same	hc1 compared the two bodies	d44b498592
+Menu8029BDD0::v44	PromptDrawWindow	same	hc1 compared the two bodies	00159b0de0
+Menu8029BDD0::v5	PromptPlaceAnswers	same	hc1 compared the two bodies	184b7f5a43
+Menu8029E310::v14	BasesMenuButtons	same	hc1 compared the two bodies	8c2b60d978
+Menu8029E310::v2	PlateMenuDraw	same	hc1 compared the two bodies	74b1a25cfd
+Menu8029E310::v33	PlateMenuTransform	same	hc1 compared the two bodies	3fa4215f96
+Menu8029F340::v38	ConvoyMenuItemWidth	same	hc1 compared the two bodies	0c628caf59
+Number8012421C::v0	NumberUpdate	same	hc1 compared the two bodies	56e0f0c7bf
+Number8012421C::v3	NumberDraw	same	hc1 compared the two bodies	8ab21510ee
+Overlay8029C248::V4	MapOverlayDraw	same	hc1 compared the two bodies	2bc4e2b277
+Picture800E2BBC::v3	PictureDraw	same	hc1 compared the two bodies	7a1df7ce95
+SceneWidget800DC430::v10	SceneWidgetSetDirection	same	hc1 compared the two bodies	16b5fcbdd2
+SceneWidget800DC430::v11	SceneWidgetSetScale	same	hc1 compared the two bodies	6dba9e6f6e
+SceneWidget800DC430::v12	SceneWidgetGetStandPoint	same	hc1 compared the two bodies	54c9172144
+SceneWidget800DC430::v13	SceneWidgetGetGroundPosition	same	hc1 compared the two bodies	3c9b7b2466
+SceneWidget800DC430::v16	SceneWidgetIsMoving	same	hc1 compared the two bodies	13c5f19f88
+SceneWidget800DC430::v17	SceneWidgetGetMoveTicks	deliberate	the original returns the frames left of a move, no host caller asks for them	5d2cbfcff4
+SceneWidget800DC430::v7	SceneWidgetSetPosition	same	hc1 compared the two bodies	93ff18a109
+SceneWidget800DC430::v8	SceneWidgetSetPositionVector	same	hc1 compared the two bodies	3624e9ad73
+SceneWidget800DC430::v9	SceneWidgetSetRotation	same	hc1 compared the two bodies	46f2a2608c
+SecondhandItemGridWindow::draw_item	ItemListSelectTab	same	slots line up by order and the host has others here, the method stands for SecondhandGridDrawItem	b6e69262ac
+ShopItemGridWindow::draw_item	ShopGridSelectTabNop	same	slots line up by order and the host has others here, the method stands for ShopGridDrawItem	c537a1ffa4
+ShopItemGridWindow::draw_panel	ShopGridRestoreTabNop	same	slots line up by order and the host has others here, the method stands for ShopGridDrawFrame	82495c89da
+Slider800EE8FC::v12	SliderPress	same	hc1 compared the two bodies	e291fcc6ca
+Slider800EE8FC::v13	SliderDrag	same	hc1 compared the two bodies	e291fcc6ca
+Slider800EE8FC::v3	SliderDraw	host guard	a maximum of 0 draws nothing	e527b3d621
+SupportUnitWindow::V4	RosterSupportDraw	same	hc1 compared the two bodies	7037630a83
+SupportUnitWindow::V5	RosterSupportDrawCursor	same	hc1 compared the two bodies	a3a1da6810
+SupportUnitWindow::V8	RosterSupportLayOut	same	hc1 compared the two bodies	a0bbe06450
+SupportUnitWindow::visible_rows	RosterCursorPosition	same	slots line up by order and the host has others here, the method stands for RosterGetRowCount	1591d5c1ef
+TimedStartupPrompt::v14	ProgressiveMenuInput	same	hc1 compared the two bodies	e2715905ab
+TimedStartupPrompt::v14	EuRgb60MenuInput	same	hc1 compared the two bodies	e2715905ab
+TimedStartupPrompt::v3	ProgressiveMenuOpened	same	hc1 compared the two bodies	988d206fae
+TimedStartupPrompt::v3	EuRgb60MenuOpened	same	hc1 compared the two bodies	988d206fae
+TradeDetailWindow::V4	ItemOwnerDraw	same	hc1 compared the two bodies	b22fee5c4e
+UnitMapVisitor::visit	AttackVisitUnit	same	hc1 compared the two bodies	196521c78e
+V8029B814::V8_80135E20	ForgeStatGetHelpText	same	the item window's help key is ForgeItemWindow::help, which its callers use	157fb4c5af
+V8029B814::V9_80135A54	GridCursorPosition	same	hc1 compared the two bodies	428001ab68
+V8029B874::V8	SkillInfoLayOut	same	hc1 compared the two bodies	c6c39a57ed
+V8029B9B8::V4	UnitRanksDraw	same	hc1 compared the two bodies	aca27dcfdc
+V8029B9B8::V8	UnitRanksLayOut	same	hc1 compared the two bodies	af54d52a54
+V8029B9E4::V8	UnitStatsLayOut	same	hc1 compared the two bodies	1cb954f0f8
+V8029BA14::V8	UnitStatsNoHpLayOut	same	hc1 compared the two bodies	1cb954f0f8
+V8029BA44::V8	UnitSummarySetSize	same	hc1 compared the two bodies	ed1eadca23
+V8029BAD0::V5	RosterConvoyDrawCursor	same	hc1 compared the two bodies	0efe20453b
+V8029BAD0::V6	RosterConvoyMoveCursor	same	hc1 compared the two bodies	1a5437a726
+V8029BAD0::V8	RosterConvoyLayOut	same	hc1 compared the two bodies	cc4f02a769
+V8029BAD0::draw_panel	RosterSetColumnWidthNop	same	slots line up by order and the host has others here, the method stands for RosterConvoyDrawFrame	47ab1e566b
+V8029BAD0::visible_rows	RosterConvoyCursorPosition	same	slots line up by order and the host has others here, the method stands for RosterConvoyGetRowCount	02fb9490d0
+V8029C1E0::V8	TextLineWindowLayOut	same	hc1 compared the two bodies	af54d52a54
+V8029C270::find_child	WindowFindChild	same	hc1 compared the two bodies	299bbcd390
+V8029C298::V2	WindowSetOrigin	same	hc1 compared the two bodies	b5405c8928
+V8029C298::V3	WindowSetClientOrigin	same	hc1 compared the two bodies	b5b6ab996d
+V8029C298::V5	WindowDrawNoOverlay	same	both are empty	e719dffdce
+V8029C298::V6	GridMoveCursor	same	abstract grid, ForgeSelectionWindow::V6 is GridMoveCursor	9c06954d59
+V8029C298::V6	ItemTabsMoveCursor	same	the tab row takes its input through input_with_context, which calls ItemTabsMoveCursor	9c06954d59
+V8029C298::V7	ItemListInput	same	the grids take their input through input_with_context, which is ItemListInput	d7589f8066
+V8029C298::input_with_flags	PlainWindowInputNop	same	hc1 compared the two bodies	c84ae331ee
+V8029DCD8::V4	BagDraw	same	hc1 compared the two bodies	fc317e2fb6
+V8029DCD8::V4	BagOutfitDraw	same	hc1 compared the two bodies	fc317e2fb6
+V8029DCD8::V4	BagShopDraw	same	hc1 compared the two bodies	fc317e2fb6
+V8029DCD8::V5	BagDrawCursor	same	hc1 compared the two bodies	04d9a0289f
+V8029DCD8::V5	BagShopDrawCursor	same	hc1 compared the two bodies	04d9a0289f
+V8029DCD8::V6	BagMoveCursor	same	hc1 compared the two bodies	43666d8605
+V8029DCD8::V7	BagInput	same	hc1 compared the two bodies	f7d3463b48
+V8029DCD8::V8	BagLayout	same	hc1 compared the two bodies	01bef802c5
+V8029DCD8::set_unit	BagItemsGap	same	slot 9 is the gap between the two halves (row_y), set_unit stands for BagSetUnit, BagOutfitSetUnit and BagShopSetUnit	9afa676ffc
+V8029DCD8::set_unit	BagOutfitItemsGap	same	slot 9 is the gap between the two halves (row_y), set_unit stands for BagSetUnit, BagOutfitSetUnit and BagShopSetUnit	9afa676ffc
+V8029DCD8::set_unit	BagShopItemsGap	same	slot 9 is the gap between the two halves (row_y), set_unit stands for BagSetUnit, BagOutfitSetUnit and BagShopSetUnit	9afa676ffc
+V8029DCD8::style	BagCursorPosition	same	says which of the three item panel tables V8029DCD8 draws as	6bf87de2ef
+V8029DD78::V4	HelpLineDraw	same	hc1 compared the two bodies	d34397219d
+V8029DDA4::V8	HelpLineDrawBand	same	V8029DD78::V4 draws the box of HelpLineDrawBand itself	d42e7eb59a
+V8029F56C::V7	BaseSkillListInputHidden	same	hc1 compared the two bodies	f7d3463b48
+V8029F56C::V8	BaseSkillListLayOut	same	hc1 compared the two bodies	1cb954f0f8
+V8029F5E0::V1	ScrollArrowLoad	same	hc1 compared the two bodies	c1271a0b03
+V8029F83C::V6	PartnerListInput	host guard	an empty list does nothing, the original moves the cursor to -1 with a sound (hc2)	4e34b8581b
+V8029F83C::V7	PartnerListInputHidden	same	hc1 compared the two bodies	f7d3463b48
+V8029F83C::V8	PartnerListLayOut	same	hc1 compared the two bodies	27423ff7e9
+V802A0278::V8	ConvoyWindowLayout	same	hc1 compared the two bodies	f79db04239
+V802A02BC::V8	SkillItemWindowLayout	same	hc1 compared the two bodies	25f0229912
+V802A02EC::V8	PriceWindowLayout	same	hc1 compared the two bodies	25f0229912
+V802A031C::V8	ShopGoldWindowLayout	same	hc1 compared the two bodies	25f0229912
+V802A0350::V8	ForgePreviewLayout	same	hc1 compared the two bodies	325caa5aad
+V802A0384::V8	ItemWindowLayout	same	hc1 compared the two bodies	2d6dbd0d68
+V802A16C4::V7	CallV6	same	hc1 compared the two bodies	f7d3463b48
+Visitor8028EBD0::visit	TradeVisitUnit	same	hc1 compared the two bodies	6f38317a32
+Visitor8028EBE0::v1	BreakVisitTile	same	hc1 compared the two bodies	a7539ccab0
+Visitor8028ECD0::v1	LockVisitTile	same	hc1 compared the two bodies	12e2db8688
+Visitor80298A38::v1	AiEventVisitTile	same	hc1 compared the two bodies	8297f96fe4
+Weapon8019B8E4::v0	BattleWeaponUpdate	same	hc1 compared the two bodies	ba3ca056b6
+Weapon8019B8E4::v12	BattleWeaponGetStandPoint	same	hc1 compared the two bodies	6cc339e0e0
+Weapon8019B8E4::v3	BattleWeaponDraw	same	hc1 compared the two bodies	aa13219a16
+Widget800DBB84::v3	CaptionDraw	same	hc1 compared the two bodies	3a3ea61a20
+Widget800DFFEC::v5	WidgetDrawIfShown	same	hc1 compared the two bodies	827361e887
+Widget800E30D0::v3	RectDraw	same	hc1 compared the two bodies	6a0ece78b6
+Widget800E3540::v10	PlacedWidgetGetPosition	same	hc1 compared the two bodies	8d8ce0eac9
+Widget800E3540::v11	PlacedWidgetSetColor	same	hc1 compared the two bodies	e720de6a9b
+Widget800E3540::v5	WidgetDrawIfShown	same	plus the shift of graphics.widescreen_hud	2efdeffe20
+Widget800E3540::v8	PlacedWidgetSetPositionPoint	same	hc1 compared the two bodies	e8cab9ef7f
+Widget800E3540::v9	PlacedWidgetSetPosition	same	hc1 compared the two bodies	e6ee4bc1b5
+Widget800E90F4::v3	ButtonDraw	same	hc1 compared the two bodies	78f307af71
+Widget800E9CB0::v14	SceneCameraMoveTargetTo	same	hc1 compared the two bodies	dfda56c2c2
+Widget8011DB70::v0	DropBoxTick	same	hc1 compared the two bodies	4f2de9ca71
+Widget8011DB70::v12	DropBoxPress	same	hc1 compared the two bodies	4a18b4b059
+Widget8011DB70::v13	DropBoxDrag	host guard	an empty list keeps its row, the original sets -1, debug widget (hc2)	bfb8febc7a
+Widget8011DB70::v14	DropBoxRelease	same	hc1 compared the two bodies	2a95c927f7
+Widget8011DB70::v16	DropBoxPointerLeft	same	hc1 compared the two bodies	8c8b355b17
+Widget8011DB70::v3	DropBoxDraw	host guard	rows past the end of the list are not drawn	0e2da896d3
+Win800E4ED4::v0	ButtonUpdate	same	ButtonUpdate only calls ChildWindowUpdate, as v0 does	78493d58c7
+Win800E4ED4::v0	SliderUpdate	same	SliderUpdate only calls ChildWindowUpdate, as v0 does	78493d58c7
+Win800E4ED4::v13	TitleWindowDrag	same	dragging a previewer window with the debug pointer, no host caller of slot 13 reaches it	3691ffa0bd
+Win800E4ED4::v17	ChildWindowFindAt	same	hc1 compared the two bodies	8e66582e1c
+Win800E4ED4::v18	ChildWindowFindAtPoint	same	hc1 compared the two bodies	4a82a2c6fa
+Win800E4ED4::v19	ChildWindowGetFront	same	hc1 compared the two bodies	4e4e610825
+Win800E4ED4::v5	ChildWindowDrawIfShown	same	plus the shift of graphics.widescreen_hud	a99b8b8577
+Win800E4ED4::v8	ChildWindowSetPositionPoint	same	hc1 compared the two bodies	e8cab9ef7f
+Win800E4ED4::v9	ChildWindowSetPosition	same	hc1 compared the two bodies	9eb5c1cdea
+Window800E4638::v3	WindowDraw	same	hc1 compared the two bodies	d9c925690b
+WindowScrollBar::V4	ScrollBarDraw	same	hc1 compared the two bodies	12937b0088

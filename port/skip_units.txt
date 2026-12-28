@@ -1,0 +1,2 @@
+# units whose host sdk layouts still need work
+# icon sheets share texture and palette storage with the fixed-width 2d draw state

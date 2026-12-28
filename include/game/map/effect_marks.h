@@ -1,0 +1,37 @@
+// what the marks in the animation of an effect on the map make happen (MuEffectRunMarks in mu_effect.c)
+#ifndef GAME_EFFECT_MARKS_H
+#define GAME_EFFECT_MARKS_H
+
+enum {
+  // the map shakes twice, a little, more or a lot
+  EFFECT_MARK_QUAKE_MEDIUM = 9,
+  EFFECT_MARK_QUAKE_SMALL = 10,
+  EFFECT_MARK_QUAKE_LARGE = 11,
+  EFFECT_MARK_CAMERA_NEAR = 0xF,
+  EFFECT_MARK_CAMERA_FAR = 0x10,
+  // the effect goes over to the other unit, at once or on its way until EFFECT_MARK_ARRIVES
+  EFFECT_MARK_JUMPS = 0x11,
+  EFFECT_MARK_FLIES = 0x12,
+  EFFECT_MARK_ARRIVES = 0x13,
+  // two retraces for each picture
+  EFFECT_MARK_SLOW = 0x1C,
+  EFFECT_MARK_SLOW_ENDS = 0x1D,
+  // the map shakes until EFFECT_MARK_QUAKE_STOPS
+  EFFECT_MARK_QUAKING_MEDIUM = 30,
+  EFFECT_MARK_QUAKING_SMALL = 31,
+  EFFECT_MARK_QUAKING_LARGE = 32,
+  EFFECT_MARK_QUAKE_STOPS = 33,
+  EFFECT_MARK_QUAKE_LESS_15 = 34,
+  EFFECT_MARK_QUAKE_LESS_7 = 35,
+  EFFECT_MARK_QUAKE_LESS_30 = 36,
+  EFFECT_MARK_QUAKE_MORE_15 = 37,
+  EFFECT_MARK_QUAKE_MORE_7 = 38,
+  EFFECT_MARK_QUAKE_MORE_30 = 39,
+  EFFECT_MARK_LIGHT_FLASHES = 0x28,
+  EFFECT_MARK_LIGHT_ON = 0x29,
+  EFFECT_MARK_LIGHT_OFF = 0x2A,
+  EFFECT_MARK_RUMBLE = 0x2F,
+  EFFECT_MARK_LONG_RUMBLE = 0x30
+};
+
+#endif

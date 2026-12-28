@@ -1,0 +1,7 @@
+#ifndef GAME_EXP_WINDOW_POOL_H
+#define GAME_EXP_WINDOW_POOL_H
+
+PORT_C_BEGIN
+extern char lbl_80286006[];
+PORT_C_END
+#endif

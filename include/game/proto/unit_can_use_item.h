@@ -1,0 +1,6 @@
+#ifndef INCLUDE_GAME_PROTO_UNIT_CAN_USE_ITEM_H
+#define INCLUDE_GAME_PROTO_UNIT_CAN_USE_ITEM_H
+
+PORT_C_ENTRY s32 UnitCanUseItem(sptr UNIT, void *ITEM);
+
+#endif

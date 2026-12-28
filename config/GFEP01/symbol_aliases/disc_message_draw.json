@@ -1,0 +1,16 @@
+{
+  "literal_bias_import": {
+    "literals": [
+      "lbl_80379EE0"
+    ],
+    "literal_providers": [
+      "build/GFEP01/obj/auto_11_80379EE0_sdata2.o"
+    ],
+    "biases": [
+      "lbl_80379EE8"
+    ],
+    "bias_providers": [
+      "build/GFEP01/obj/auto_11_80379EE0_sdata2.o"
+    ]
+  }
+}

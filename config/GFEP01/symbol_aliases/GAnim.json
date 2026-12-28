@@ -1,0 +1,79 @@
+[
+  {
+    "name": "lbl_803774F0",
+    "section": ".sdata2",
+    "offset": 0,
+    "bytes": "3f800000",
+    "retain": true
+  },
+  {
+    "name": "lbl_803774F4",
+    "section": ".sdata2",
+    "offset": 4,
+    "bytes": "00000000",
+    "retain": true
+  },
+  {
+    "name": "lbl_803774F8",
+    "section": ".sdata2",
+    "offset": 8,
+    "bytes": "3c8efa35",
+    "retain": true
+  },
+  {
+    "name": "lbl_803774FC",
+    "section": ".sdata2",
+    "offset": 12,
+    "bytes": "48927c00",
+    "retain": true
+  },
+  {
+    "name": "lbl_80377500",
+    "section": ".sdata2",
+    "offset": 16,
+    "bytes": "c0000000",
+    "retain": true
+  },
+  {
+    "name": "lbl_80377504",
+    "section": ".sdata2",
+    "offset": 20,
+    "bytes": "40400000",
+    "retain": true
+  },
+  {
+    "name": "lbl_80377508",
+    "section": ".sdata2",
+    "offset": 24,
+    "bytes": "40000000",
+    "retain": true
+  },
+  {
+    "name": "lbl_80377510",
+    "section": ".sdata2",
+    "offset": 32,
+    "bytes": "4330000080000000",
+    "retain": true
+  },
+  {
+    "name": "lbl_80377518",
+    "section": ".sdata2",
+    "offset": 40,
+    "bytes": "3a83126f",
+    "retain": true
+  },
+  {
+    "name": "lbl_8037751C",
+    "section": ".sdata2",
+    "offset": 44,
+    "bytes": "3dcccccd",
+    "retain": true
+  },
+  {
+    "name": "lbl_80377520",
+    "section": ".sdata2",
+    "offset": 48,
+    "bytes": "4330000000000000",
+    "retain": true
+  }
+]

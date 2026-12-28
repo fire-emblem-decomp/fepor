@@ -1,0 +1,8 @@
+#ifndef GAME_REPORT_WINDOW_STRINGS_H
+#define GAME_REPORT_WINDOW_STRINGS_H
+
+PORT_C_BEGIN
+extern char lbl_80288728[0xD0];
+PORT_C_END
+
+#endif

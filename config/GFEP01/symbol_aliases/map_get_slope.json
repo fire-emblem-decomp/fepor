@@ -1,0 +1,8 @@
+{
+  "one_zero_signed_import": {
+    "one": "POOL_ONE_80377220",
+    "zero": "POOL_ZERO_803771F4",
+    "bias": "lbl_80377208",
+    "provider": "build/GFEP01/src/game/map/map_buildings.o"
+  }
+}

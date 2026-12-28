@@ -1,0 +1,27 @@
+{
+  "literal_bias_import": {
+    "literals": [
+      "lbl_8037784C",
+      "lbl_80377738",
+      "lbl_80377850",
+      "lbl_8037774C",
+      "lbl_80377750",
+      "lbl_803777A0",
+      "lbl_803777F8",
+      "lbl_803777FC",
+      "lbl_80377818",
+      "lbl_803778E4"
+    ],
+    "literal_providers": [
+      "build/GFEP01/obj/auto_11_80377720_sdata2.o",
+      "build/GFEP01/obj/auto_11_80377770_sdata2.o"
+    ],
+    "biases": [
+      "lbl_80377760",
+      "lbl_80377768"
+    ],
+    "bias_providers": [
+      "build/GFEP01/src/game/menu/unit_status.o"
+    ]
+  }
+}

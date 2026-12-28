@@ -1,0 +1,13 @@
+#ifndef GAME_TUTORIAL_MENU_PLACE_H
+#define GAME_TUTORIAL_MENU_PLACE_H
+
+typedef struct Pos8033C260 {
+  s16 x;
+  s16 y;
+} Pos8033C260;
+
+PORT_C_BEGIN
+extern Pos8033C260 lbl_8033C260[3];
+PORT_C_END
+
+#endif

@@ -1,0 +1,46 @@
+# table	class	what proves it
+lbl_8029B760	ForgeItemWindow	ForgeStatDestroy stores it in the object with the ItemSlot member (its destructor), ForgeStatsNew stores it in the constructor
+lbl_8029B79C	ForgeCatalogWindow	ForgeCatalogConstruct (FSHOP_ITEMS_C<chapter> list, the constructor with the family argument) stores it
+lbl_8029B7D8	ForgeFamilyWindow	ForgeFamiliesNew stores it after the plain window constructor, slot 8 differs from the base as the host's V8_80135E20 override does
+lbl_8029B8A8	EducationItemList	fn_801C1888's window: its destructor LearnableListDestroy and educate.c:3379 store it, slot 8 LearnableListLayOut is V8
+lbl_8029BA7C	SupportUnitWindow	SupportUnitListConstruct (the support unit window) stores it in the constructor
+lbl_8029BB24	Ctor8017B9D0	__ct__12Ctor8017B9D0Flllll stores it
+lbl_8029C218	WindowScrollBar	ListScrollBarConstruct, the scroll bar constructor, stores it
+lbl_8029C3C0	ShopItemGridWindow	the shop grid constructor in shop.c stores it, slot 15 draws through SCALE
+lbl_8029C448	SecondhandItemGridWindow	SecondhandGridConstruct stores it, slot 15 is the price row SecondhandGridDrawItem
+lbl_8029C49C	ItemGridTabWindow	__ct__ in outfit.c stores it, slots 9 to 12 use the tab row
+lbl_8029C56C	ItemGridIcons	the tab row constructor in outfit.c stores it over the icon sheet's tables
+lbl_8029F2BC	TradeDetailWindow	outfit.c:4905 stores it in the new window of the Trade screen
+lbl_8028FB38	IconSheet8005A498	IconSheetsConstruct stores it first in both icon sheets
+lbl_8028FBEC	{anonymous}::IconSheet8005B028	IconSheetsConstruct stores it in lbl_802FA7E8, the item icons
+lbl_8028FBA4	{anonymous}::IconSheet8005AFE0	IconSheetsConstruct stores it in lbl_802FA830, the status icons
+CLASS_CHANGE_MENU_SLOTS	ClassChangeChoices	ClassChangeMenuConstruct stores it in CLASS_CHANGE_MENU
+CLASS_CHANGE_ITEM_SLOTS	ClassChangeChoice	ClassChangeItemConstruct stores it
+CAPTION_VTABLE	Widget800DBB84	CaptionDestroy and caption_create.c store it
+SCENE_WIDGET_VTABLE	SceneWidget800DC430	SceneWidgetDestroy and scene_widget.c store it
+LAYER_VTABLE	Layer800DC908	layer.c stores it
+LIST_BOX_VTABLE	ListBox800DDC34	ListBoxDestroy stores it
+MODEL_VTABLE	Widget800DE674	scene_model.c stores it
+WIDGET_VTABLE	Widget800DFFEC	widget.c stores it
+lbl_80297F98	List800E0A14	WidgetListConstruct stores it
+PICTURE_VTABLE	Picture800E2BBC	PictureDestroy and picture.c store it
+lbl_80298008	Widget800E30D0	RectWidgetConstruct stores it
+lbl_80298040	Widget800E3540	PlacedWidgetConstruct stores it
+lbl_80298078	Widget800E4084	TextureConstruct stores it
+lbl_80298098	Window800E4638	TitleWindowDestroy and title_window.c store it
+lbl_802980F8	Win800E4ED4	child_window.c stores it
+ACTOR_WIDGET_VTABLE	Actor800E68A4	actor_widget.c stores it
+lbl_802981B0	Layout800E8D50	layout.c stores it
+lbl_80298200	Widget800E90F4	ButtonDestroy stores it
+lbl_80298260	Widget800E9CB0	SceneCameraDestroy stores it
+lbl_802984A8	Slider800EE8FC	SliderDestroy stores it
+lbl_80299690	Actor8011848C	battle_actor.c:4915 stores it
+DROP_BOX_VTABLE	Widget8011DB70	DropBoxDestroy stores it
+lbl_8029A2B8	Number8012421C	NumberDestroy stores it
+lbl_8029DBA8	EffectUnit8015295C	battle_effect.c stores it
+lbl_8029DDD0	Terrain80167050	TerrainDestroy stores it
+lbl_8029DDF0	LensFlare80167D9C	lens_flare.c stores it
+lbl_802A0694	ShopItemWindow	shop.c stores it
+lbl_802A08A0	Gauge8019A5DC	GaugeDestroy stores it
+lbl_802A0968	Weapon8019B8E4	battle_weapon.c stores it
+lbl_802A2550	Widget801CE440	CameraAnimeDestroy stores it

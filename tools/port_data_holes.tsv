@@ -1,0 +1,10 @@
+address	offset	size	reason
+0x8029b874	0x0	0x34	virtual table kept as bytes. fn_801371F4 stores it and overwrites it at once, the host's window is a class
+0x802738f5	0xe	0xad	the rest of the string pool, loaded as fepor_unit_model_strings (unit_map_model.c)
+0x8027c2c0	0x1a0	0x1d	weapon rank letters and the words for nobody, player and cpu from the string pool behind it. the sources that show them have their own literals
+0x8027ceb0	0x10	0x1d	weapon rank letters and the words for nobody, player and cpu from the string pool behind it. the sources that show them have their own literals
+0x8027d0a5	0x5	0x46	debug printf formats of the string pool behind the word Hide, their source has its own literals
+0x80281491	0xe	0x19	a debug text of the string pool behind the process name, its source has its own literal
+0x802832dc	0xc	0xd7	rank letters, map entity state names and a process name from the string pool behind the vector, their sources have their own literals
+0x802858af	0xa	0x57	three sound names of the string pool behind the first one, their source has its own literals
+0x8029b8a8	0x0	0x40	virtual table kept as bytes. fn_801372D0 stores it and overwrites it at once, the host's window is a class

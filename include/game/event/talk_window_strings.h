@@ -1,0 +1,7 @@
+#ifndef GAME_TALK_WINDOW_STRINGS_H
+#define GAME_TALK_WINDOW_STRINGS_H
+
+PORT_C_BEGIN
+extern char lbl_8027E169[];
+PORT_C_END
+#endif

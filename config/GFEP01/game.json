@@ -1,0 +1,8914 @@
+[
+{
+"name": "game/debug/console_set_hidden.c",
+"matching": true
+},
+{
+"name": "game/debug/console_show.c",
+"matching": true
+},
+{
+"name": "game/debug/console_draw.c",
+"matching": true
+},
+{
+"name": "game/debug/console_set_window.c",
+"matching": true
+},
+{
+"name": "game/text/fonts_start.c",
+"matching": true
+},
+{
+"name": "game/text/font_get_file.c",
+"matching": true
+},
+{
+"name": "game/system/game_clear_units.c",
+"matching": true
+},
+{
+"name": "game/system/game_get_ticks.c",
+"matching": true
+},
+{
+"name": "game/system/set_visual_rnd.c",
+"matching": true
+},
+{
+"name": "game/script/vm_yield.c",
+"matching": true
+},
+{
+"name": "game/script/vm_yield_thread.c",
+"matching": true
+},
+{
+"name": "game/script/vm_clear_thread.c",
+"matching": true
+},
+{
+"name": "game/script/vm_set_result.c",
+"matching": true
+},
+{
+"name": "game/script/vm_get_result.c",
+"matching": true
+},
+{
+"name": "game/script/vm_get_builtins.c",
+"matching": true
+},
+{
+"name": "game/script/vm_set_main_thread.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_call_on_tick.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_wait_for_files.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_run_event.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_wait_for_forced_fade.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_free_heap.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_wait_for_fade.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_fade_and_go_on.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_fade.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_draw.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_draw_with_value.c",
+"matching": true
+},
+{
+"name": "game/sound/sound_is_loaded.c",
+"matching": true
+},
+{
+"name": "game/sound/sound_thread.c",
+"matching": true
+},
+{
+"name": "game/unit/army_order_load.c",
+"matching": true
+},
+{
+"name": "game/unit/army_order_save.c",
+"matching": true
+},
+{
+"name": "game/unit/force_get_relation.c",
+"matching": true
+},
+{
+"name": "game/unit/faction_get_relation.c",
+"matching": true
+},
+{
+"name": "game/unit/force_remove_unit.c",
+"matching": true
+},
+{
+"name": "game/unit/force_init.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_note_order_army.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_counts_load.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_counts_save.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_roll_rhythm.c",
+"matching": true
+},
+{
+"name": "game/system/affinity_get.c",
+"matching": true
+},
+{
+"name": "game/system/terrain_get.c",
+"matching": true
+},
+{
+"name": "game/system/skill_get_by_sid.c",
+"matching": true
+},
+{
+"name": "game/system/skill_get.c",
+"matching": true
+},
+{
+"name": "game/system/item_get_by_iid.c",
+"matching": true
+},
+{
+"name": "game/system/item_get_by_index.c",
+"matching": true
+},
+{
+"name": "game/system/job_get_by_jid.c",
+"matching": true
+},
+{
+"name": "game/system/job_get_by_index.c",
+"matching": true
+},
+{
+"name": "game/system/person_get_by_pid.c",
+"matching": true
+},
+{
+"name": "game/system/person_get_by_index.c",
+"matching": true
+},
+{
+"name": "game/system/chapter_get_by_index.c",
+"matching": true
+},
+{
+"name": "game/system/item_construct.c",
+"matching": true
+},
+{
+"name": "game/system/data_read_byte.c",
+"matching": true
+},
+{
+"name": "game/system/stream_get_begin.c",
+"matching": true
+},
+{
+"name": "game/system/stream_get_size.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_model_construct.c",
+"matching": true
+},
+{
+"name": "game/item/rank_get_next.c",
+"matching": true
+},
+{
+"name": "game/item/ranks_load.c",
+"matching": true
+},
+{
+"name": "game/item/ranks_save.c",
+"matching": true
+},
+{
+"name": "game/item/unit_get_magic_range.c",
+"matching": true
+},
+{
+"name": "game/item/item_get_max_range_for.c",
+"matching": true
+},
+{
+"name": "game/item/item_get_max_range_byte.c",
+"matching": true
+},
+{
+"name": "game/item/item_get_max_range.c",
+"matching": true
+},
+{
+"name": "game/item/item_kind_is_magic.c",
+"matching": true
+},
+{
+"name": "game/item/item_get_name.c",
+"matching": true
+},
+{
+"name": "game/item/key_opens_all.c",
+"matching": true
+},
+{
+"name": "game/map/map_unused_nop.c",
+"matching": true
+},
+{
+"name": "game/map/map_is_playable.c",
+"matching": true
+},
+{
+"name": "game/system/pad_unlock.c",
+"matching": true
+},
+{
+"name": "game/system/pad_lock.c",
+"matching": true
+},
+{
+"name": "game/system/pad_forget.c",
+"matching": true
+},
+{
+"name": "game/system/pad_read_buttons.c",
+"matching": true
+},
+{
+"name": "game/map/bm_action_save.c",
+"matching": true
+},
+{
+"name": "game/system/output_stream_get_size.c",
+"matching": true
+},
+{
+"name": "game/map/visitor_skip_tile.c",
+"matching": true
+},
+{
+"name": "game/map/visitor_skip_unit.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_log_reset.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_sequence_next.c",
+"matching": true
+},
+{
+"name": "game/unit/battle_side_write_back_gains.c",
+"matching": true
+},
+{
+"name": "game/unit/support_bonus_add_affinity.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_support_partner_count.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_build_and_move.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_sight.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_luck.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_update_order_army.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_group.c",
+"matching": true
+},
+{
+"name": "game/unit/support_bonus_halve.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_gauge.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_change_back.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_init_gauge.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_cp_m_type_id.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_cp_heal_seq.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_cp_move_seq.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_cp_attack_seq.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_clear_behaviours.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_is_boss.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_affiliation.c",
+"matching": true
+},
+{
+"name": "game/unit/group_get_faction.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_group.c",
+"matching": true
+},
+{
+"name": "game/unit/flags_test.c",
+"matching": true
+},
+{
+"name": "game/unit/flags_set.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_link.c",
+"matching": true
+},
+{
+"name": "game/unit/flags_clear.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_link.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_x.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_y.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_flags.c",
+"matching": true
+},
+{
+"name": "game/map/map_roof_kill.c",
+"matching": true
+},
+{
+"name": "game/map/map_is_loaded.c",
+"matching": true
+},
+{
+"name": "game/map/map_get_current.c",
+"matching": true
+},
+{
+"name": "game/map/map_set_current.c",
+"matching": true
+},
+{
+"name": "game/map/map_free.c",
+"matching": true
+},
+{
+"name": "game/map/map_is_in_border.c",
+"matching": true
+},
+{
+"name": "game/map/map_get_dispos.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_open_whole.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_picture_open_whole.json"
+},
+{
+"name": "game/map/map_picture_proc_kill.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_proc_draw.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_get_tile_size.c",
+"matching": true
+},
+{
+"name": "game/map/build_is_closed.c",
+"matching": true
+},
+{
+"name": "game/map/build_is_open.c",
+"matching": true
+},
+{
+"name": "game/map/build_get_info.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_model_hide_dead.c",
+"matching": true
+},
+{
+"name": "game/unit/trace_node_construct.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_symbol_is_before.c",
+"matching": true
+},
+{
+"name": "game/map/terrain_get_message.c",
+"matching": true
+},
+{
+"name": "game/system/disc_count_listed_files.c",
+"matching": true
+},
+{
+"name": "game/system/disc_free_listing.c",
+"matching": true
+},
+{
+"name": "game/model/actor_set_afterimages.c",
+"matching": true
+},
+{
+"name": "game/model/actor_set_marked_afterimages.c",
+"matching": true
+},
+{
+"name": "game/gfx/camera_clear_draw_lists.c",
+"matching": true
+},
+{
+"name": "game/gfx/camera_get.c",
+"matching": true
+},
+{
+"name": "game/gfx/camera_set.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_now.c",
+"matching": true
+},
+{
+"name": "game/model/shape_get_mesh.c",
+"matching": true
+},
+{
+"name": "game/model/shape_get_actor.c",
+"matching": true
+},
+{
+"name": "game/model/actor_begin_pass.c",
+"matching": true
+},
+{
+"name": "game/model/model_release.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_release.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_load_with_flags.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_load.c",
+"matching": true
+},
+{
+"name": "game/gfx/gx_cache_forget_matrix.c",
+"matching": true
+},
+{
+"name": "game/gfx/gx_cache_current_mtx.c",
+"matching": true
+},
+{
+"name": "game/model/pose_set_type.c",
+"matching": true
+},
+{
+"name": "game/gfx/demo_get_fifo.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_release_slot.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_get.c",
+"matching": true
+},
+{
+"name": "game/script/vm_dialog_set_default.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_update_transformed.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_transform_back.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_end.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_say_item_got.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_menu_opened.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_unused209.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_unused208.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_unused207.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_wait_for_map_camera.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_show_command.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_show_command_text.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_unused203.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_unused202.c",
+"matching": true
+},
+{
+"name": "game/debug/face_test_face_pick.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_page3.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_page2.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_page1.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_model.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_use_item.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_s_rank.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_skill_ranks.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_search_item.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_has_drop.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_spend_item_use.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_free_weapon_slot.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_end_suspend.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_end_copy.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_end_delete.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_end_save.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_check_files.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_open.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_make_files.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_movie_wait.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_shadow_volume_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_shadow_mapping_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_shadow_none_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_separator_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_none_pick.c",
+"matching": true
+},
+{
+"name": "game/item/laguz_stone_is_useful.c",
+"matching": true
+},
+{
+"name": "game/item/antitoxin_is_useful.c",
+"matching": true
+},
+{
+"name": "game/item/elixir_is_useful.c",
+"matching": true
+},
+{
+"name": "game/item/vulnerary_is_useful.c",
+"matching": true
+},
+{
+"name": "game/map/map_windows_hide.c",
+"matching": true
+},
+{
+"name": "game/map/map_windows_show.c",
+"matching": true
+},
+{
+"name": "game/map/map_windows_slide_out.c",
+"matching": true
+},
+{
+"name": "game/map/map_windows_slide_in.c",
+"matching": true
+},
+{
+"name": "game/map/map_windows_close.c",
+"matching": true
+},
+{
+"name": "game/map/map_windows_open.c",
+"matching": true
+},
+{
+"name": "game/unit/class_get_name.c",
+"matching": true
+},
+{
+"name": "game/unit/id_get_name.c",
+"matching": true
+},
+{
+"name": "game/unit/person_get_help.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_kill.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_is_held.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_init.c",
+"matching": true
+},
+{
+"name": "game/map/clamp_change.c",
+"matching": true
+},
+{
+"name": "game/sound/disc_file_get_length.c",
+"matching": true
+},
+{
+"name": "game/sound/disc_file_close.c",
+"matching": true
+},
+{
+"name": "game/sound/disc_file_read.c",
+"matching": true
+},
+{
+"name": "game/sound/disc_file_read_and_wait.c",
+"matching": true
+},
+{
+"name": "game/sound/disc_file_queue_main.c",
+"matching": true
+},
+{
+"name": "game/script/vm_gcst.c",
+"matching": true
+},
+{
+"name": "game/script/vm_item_get_index.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_by_pid.c",
+"matching": true
+},
+{
+"name": "game/event/event_get_text.c",
+"matching": true
+},
+{
+"name": "game/debug/cm_demo_tick.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_set_name.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_get.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_remove.c",
+"matching": true
+},
+{
+"name": "game/debug/class_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/debug/class_win_add.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_blur.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_focus.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_nop.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_hide.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_show.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_exit.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_battle.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_bg.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_effect.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_texture.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_weapon.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_start.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/widget/window_input_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_place_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_after_draw_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/scene_widget_get_move_ticks.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_update_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_draw_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/list_box_get_selected.c",
+"matching": true
+},
+{
+"name": "game/widget/list_box_get_names.c",
+"matching": true
+},
+{
+"name": "game/widget/model_get_last_frame.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_hide.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_show.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_is_shown.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_get_layer_index.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_buffer_distance.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_swap.c",
+"matching": true
+},
+{
+"name": "game/widget/picture_set_cell.c",
+"matching": true
+},
+{
+"name": "game/widget/placed_widget_set_color.c",
+"matching": true
+},
+{
+"name": "game/widget/placed_widget_set_position.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_get_source_y.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_get_source_x.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_get_cell_height.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_get_cell_width.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_load_image.c",
+"matching": true
+},
+{
+"name": "game/widget/title_window_drag.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_lose_focus.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_take_focus.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_pointer_left_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_pointer_over_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_release_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_drag_nop.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_press_nop.c",
+"matching": true
+},
+{
+"name": "game/system/str_construct.c",
+"matching": true
+},
+{
+"name": "game/debug/battle_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/debug/battle_win_clear.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_cancel.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_previous_held.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_previous.c",
+"matching": true
+},
+{
+"name": "game/widget/slider_drag.c",
+"matching": true
+},
+{
+"name": "game/widget/slider_press.c",
+"matching": true
+},
+{
+"name": "game/widget/slider_update.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_siege_try.c",
+"matching": true
+},
+{
+"name": "game/ai/unit_get_hp_left.c",
+"matching": true
+},
+{
+"name": "game/ai/battle_side_hit.c",
+"matching": true
+},
+{
+"name": "game/ai/battle_side_defense.c",
+"matching": true
+},
+{
+"name": "game/ai/battle_side_attack.c",
+"matching": true
+},
+{
+"name": "game/ai/battle_side_speed.c",
+"matching": true
+},
+{
+"name": "game/ai/battle_defender.c",
+"matching": true
+},
+{
+"name": "game/ai/battle_attacker.c",
+"matching": true
+},
+{
+"name": "game/ai/item_slot_filled.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_label.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing214.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing213.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing208.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing202.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_push_listed_rock.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing109.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing102.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing_minus1.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_nothing_minus2.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_row_class.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_row_person.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_perform.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_init.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_unit_goes_before.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_perform_wait.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_put_cursor_wait.c",
+"matching": true
+},
+{
+"name": "game/debug/tag_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_load.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_save.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_allow_pure_water.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_allow_torch.c",
+"matching": true
+},
+{
+"name": "game/text/font_get_current_file.c",
+"matching": true
+},
+{
+"name": "game/text/font_get_current.c",
+"matching": true
+},
+{
+"name": "game/text/font_line_height.c",
+"matching": true
+},
+{
+"name": "game/text/font_cell_width.c",
+"matching": true
+},
+{
+"name": "game/text/font_construct.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_set_load.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_set_save.c",
+"matching": true
+},
+{
+"name": "game/debug/weapon_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/debug/weapon_win_ok.c",
+"matching": true
+},
+{
+"name": "game/debug/weapon_win_add_name.c",
+"matching": true
+},
+{
+"name": "game/debug/texture_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/debug/texture_win_ok.c",
+"matching": true
+},
+{
+"name": "game/event/rect_sprite_close.c",
+"matching": true
+},
+{
+"name": "game/event/rect_sprite_open.c",
+"matching": true
+},
+{
+"name": "game/event/rect_part_open_nop.c",
+"matching": true
+},
+{
+"name": "game/event/rect_part_close_nop.c",
+"matching": true
+},
+{
+"name": "game/event/rect_part_draw_nop.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_seeks_healing.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_unlock.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_hammerne.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_torch.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_rescue.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_berserk.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_mark.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_load.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_save.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_phase_nop.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_print.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_objects_print.json"
+},
+{
+"name": "game/map/map_object_add_rock.c",
+"matching": true
+},
+{
+"name": "game/map/map_object_add.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_count.c",
+"matching": true
+},
+{
+"name": "game/system/str_get_char.c",
+"matching": true
+},
+{
+"name": "game/map/sally_members_state.c",
+"matching": true
+},
+{
+"name": "game/debug/scenery_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box_select.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box_get_selected.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box_get_names.c",
+"matching": true
+},
+{
+"name": "game/event/talk_fade_back.c",
+"matching": true
+},
+{
+"name": "game/event/talk_fade_at_end.c",
+"matching": true
+},
+{
+"name": "game/event/talk_fade_at_start.c",
+"matching": true
+},
+{
+"name": "game/event/face_name_is_low.c",
+"matching": true
+},
+{
+"name": "game/event/talk_state_go_on.c",
+"matching": true
+},
+{
+"name": "game/event/talk_state_reset.c",
+"matching": true
+},
+{
+"name": "game/event/talk_log_end_talk.c",
+"matching": true
+},
+{
+"name": "game/event/talk_log_begin_talk.c",
+"matching": true
+},
+{
+"name": "game/event/talk_log_end_line.c",
+"matching": true
+},
+{
+"name": "game/event/talk_log_add_letter.c",
+"matching": true
+},
+{
+"name": "game/event/talk_pause_update.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_move_prompt.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_prompt.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_step.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_font.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_width.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_line_count.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_line_height.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_move.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_frame.c",
+"matching": true
+},
+{
+"name": "game/map/snowflake_init.c",
+"matching": true
+},
+{
+"name": "game/event/lesson_menu_end.c",
+"matching": true
+},
+{
+"name": "game/event/lesson_take_pad.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_test_state.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_test_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_place_name_state.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_three_item_dialog_state.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_two_item_dialog_state.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_tutorial_dialog_state.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_glossary_state.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_glossary_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_extra_flags_state.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_debug_end.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_debug_load.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_debug_wait_loaded.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_debug_screen_closed.c",
+"matching": true
+},
+{
+"name": "game/bases/grid_no_help_text.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_family_count.c",
+"matching": true
+},
+{
+"name": "game/menu/plain_window_find_child_none.c",
+"matching": true
+},
+{
+"name": "game/menu/window_parent.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_bar_move.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_bar_get_width.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_bar_get_height.c",
+"matching": true
+},
+{
+"name": "game/menu/plain_window_input_nop.c",
+"matching": true
+},
+{
+"name": "game/menu/plain_window_move_cursor_nop.c",
+"matching": true
+},
+{
+"name": "game/menu/plain_window_draw_cursor_nop.c",
+"matching": true
+},
+{
+"name": "game/menu/plain_window_draw_nop.c",
+"matching": true
+},
+{
+"name": "game/menu/window_client_corner.c",
+"matching": true
+},
+{
+"name": "game/menu/window_point_copy.c",
+"matching": true
+},
+{
+"name": "game/menu/window_corner.c",
+"matching": true
+},
+{
+"name": "game/menu/window_point_pass.c",
+"matching": true
+},
+{
+"name": "game/menu/windows_show.c",
+"matching": true
+},
+{
+"name": "game/menu/windows_hide.c",
+"matching": true
+},
+{
+"name": "game/menu/all_windows_show.c",
+"matching": true
+},
+{
+"name": "game/menu/all_windows_hide.c",
+"matching": true
+},
+{
+"name": "game/menu/window_close.c",
+"matching": true
+},
+{
+"name": "game/menu/window_open.c",
+"matching": true
+},
+{
+"name": "game/menu/window_list_init.c",
+"matching": true
+},
+{
+"name": "game/sound/common_sounds_loaded.c",
+"matching": true
+},
+{
+"name": "game/sound/common_sounds_load.c",
+"matching": true
+},
+{
+"name": "game/sound/unit_sounds_load.c",
+"matching": true
+},
+{
+"name": "game/sound/unit_sounds_loaded.c",
+"matching": true
+},
+{
+"name": "game/sound/unit_sounds_count_banks.c",
+"matching": true
+},
+{
+"name": "game/debug/sound_test_get_volume.c",
+"matching": true
+},
+{
+"name": "game/debug/sound_test_volume_state.c",
+"matching": true
+},
+{
+"name": "game/debug/sound_test_name_label.c",
+"matching": true
+},
+{
+"name": "game/debug/sound_test_name_pick.c",
+"matching": true
+},
+{
+"name": "game/map/bm_add_report_exp.c",
+"matching": true
+},
+{
+"name": "game/script/vm_mf2.c",
+"matching": true
+},
+{
+"name": "game/script/vm_mf1.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_particles.c",
+"matching": true
+},
+{
+"name": "game/debug/effect_win_cancel.c",
+"matching": true
+},
+{
+"name": "game/debug/effect_win_ok.c",
+"matching": true
+},
+{
+"name": "game/debug/effect_win_add.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_effects_init.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_effect_started.c",
+"matching": true
+},
+{
+"name": "game/bases/gx_color_set.c",
+"matching": true
+},
+{
+"name": "game/bases/rect16_set.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_can_pick.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_slot.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_layout.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_outfit_items_gap.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_items_gap.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_shop_items_gap.c",
+"matching": true
+},
+{
+"name": "game/bases/label_set_message.c",
+"matching": true
+},
+{
+"name": "game/battle/terrain_foot_sound.c",
+"matching": true
+},
+{
+"name": "game/battle/terrain_foot_effect.c",
+"matching": true
+},
+{
+"name": "game/battle/terrain_is_room.c",
+"matching": true
+},
+{
+"name": "game/battle/terrain_draw.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_test_close.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_test_load.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_test_wait_loaded.c",
+"matching": true
+},
+{
+"name": "game/bases/map_picture_free_current.c",
+"matching": true
+},
+{
+"name": "game/save/stream_check_tag.c",
+"matching": true
+},
+{
+"name": "game/save/stream_get_bytes.c",
+"matching": true
+},
+{
+"name": "game/save/stream_get_u8.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_arrow_get_picture.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_has_supports.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_halt.c",
+"matching": true
+},
+{
+"name": "game/menu/order_follow_id.c",
+"matching": true
+},
+{
+"name": "game/map/map_light_tick.c",
+"matching": true
+},
+{
+"name": "game/map/map_quake_init.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_kill.c",
+"matching": true
+},
+{
+"name": "game/item/boots_are_useful.c",
+"matching": true
+},
+{
+"name": "game/item/master_seal_is_useful.c",
+"matching": true
+},
+{
+"name": "game/item/simple_class_change_show_stats.c",
+"matching": true
+},
+{
+"name": "game/item/simple_class_change_begin.c",
+"matching": true
+},
+{
+"name": "game/item/simple_class_change_wait.c",
+"matching": true
+},
+{
+"name": "game/battle/gauge_heal.c",
+"matching": true
+},
+{
+"name": "game/system/settings_save.c",
+"matching": true
+},
+{
+"name": "game/map/onager_stone_arm_down.c",
+"matching": true
+},
+{
+"name": "game/map/staff_pose_load.c",
+"matching": true
+},
+{
+"name": "game/event/event_arrow_wait_tick.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_arrow_delete.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_arrow_fade_out.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_get_winner.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_get_fallen.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_use_item.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_use_staff.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_clear.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_construct.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_construct.c",
+"matching": true
+},
+{
+"name": "game/battle/unit_clear_melee_skills.c",
+"matching": true
+},
+{
+"name": "game/battle/unit_clear_battle_skills.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_set_rates.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_clear_terrain.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_set_unit.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_copy.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_blessing.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_boon.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_smite.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_shove.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_parity.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_colors_layout.c",
+"matching": true
+},
+{
+"name": "game/map/achievements_construct.c",
+"matching": true
+},
+{
+"name": "game/map/achievements_get_text.c",
+"matching": true
+},
+{
+"name": "game/battle/splash_update.c",
+"matching": true
+},
+{
+"name": "game/battle/splash_begin.c",
+"matching": true
+},
+{
+"name": "game/battle/splash_particle_construct.c",
+"matching": true
+},
+{
+"name": "game/battle/footprint_construct.c",
+"matching": true
+},
+{
+"name": "game/gfx/display_get_better_mode.c",
+"matching": true
+},
+{
+"name": "game/gfx/display_get_usual_mode.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_key_width.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_key_height.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_get_top_row.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_get_shown_rows.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_get_columns.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_get_rows.c",
+"matching": true
+},
+{
+"name": "game/save/chapter_titles_wait.c",
+"matching": true
+},
+{
+"name": "game/save/save_get_suspended_file.c",
+"matching": true
+},
+{
+"name": "game/save/system_get_last_file.c",
+"matching": true
+},
+{
+"name": "game/save/system_get_language.c",
+"matching": true
+},
+{
+"name": "game/save/save_get_chapter.c",
+"matching": true
+},
+{
+"name": "game/system/pad_get_trigger.c",
+"matching": true
+},
+{
+"name": "game/save/message_box_set_answer.c",
+"matching": true
+},
+{
+"name": "game/save/message_box_close.c",
+"matching": true
+},
+{
+"name": "game/map/bm_get_chapter.c",
+"matching": true
+},
+{
+"name": "game/save/save_is_there.c",
+"matching": true
+},
+{
+"name": "game/screen/tutorial_heading_construct.c",
+"matching": true
+},
+{
+"name": "game/map/auxiliary_units_state.c",
+"matching": true
+},
+{
+"name": "game/system/aram_dump.c",
+"matching": true
+},
+{
+"name": "game/system/aram_touch_file.c",
+"matching": true
+},
+{
+"name": "game/system/aram_copy_done.c",
+"matching": true
+},
+{
+"name": "game/system/aram_move_done.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_show.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_wait_movie.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_hide.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_close.c",
+"matching": true
+},
+{
+"name": "game/screen/illust_room_wait_picture.c",
+"matching": true
+},
+{
+"name": "game/debug/dev_file_seek.c",
+"matching": true
+},
+{
+"name": "game/debug/dev_file_write.c",
+"matching": true
+},
+{
+"name": "game/debug/dev_file_read.c",
+"matching": true
+},
+{
+"name": "game/debug/dev_file_close.c",
+"matching": true
+},
+{
+"name": "game/debug/dev_file_open.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_gx_restore.c",
+"matching": true
+},
+{
+"name": "game/system/game_set_trial_map.c",
+"matching": true
+},
+{
+"name": "game/system/game_enter_next_scene.c",
+"matching": true
+},
+{
+"name": "game/system/game_set_next_scene.c",
+"matching": true
+},
+{
+"name": "game/script/vm_resume.c",
+"matching": true
+},
+{
+"name": "game/script/vm_resume_thread.c",
+"matching": true
+},
+{
+"name": "game/map/bmap_quiet.c",
+"matching": true
+},
+{
+"name": "game/model/actor_end_pass.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_next_scene.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_end_movie.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_end_after_2d.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_end_draw_3d.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_end_game.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_kaneko_pick.c",
+"matching": true
+},
+{
+"name": "game/unit/person_get_name.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_win_loop.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_win_ok.c",
+"matching": true
+},
+{
+"name": "game/event/rect_test_open.c",
+"matching": true
+},
+{
+"name": "game/debug/scenery_win_add_sky.c",
+"matching": true
+},
+{
+"name": "game/debug/scenery_win_add_terrain.c",
+"matching": true
+},
+{
+"name": "game/event/face_name_fade_in.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_menu_open.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_limit_rates.c",
+"matching": true
+},
+{
+"name": "game/battle/camera_keys_destroy.c",
+"matching": true
+},
+{
+"name": "game/event/face_fade_out.c",
+"matching": true
+},
+{
+"name": "game/event/face_fade_in.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_colors_draw.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_result_close.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_arrow_load.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_page.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_head.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_head.json"
+},
+{
+"name": "game/debug/anime_control_tag.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_stop.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_slider_click.c",
+"matching": true
+},
+{
+"name": "game/menu/window_draw_brightness.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_arrow_free.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_result_input.c",
+"matching": true
+},
+{
+"name": "game/system/get_visual_rnd.c",
+"matching": true
+},
+{
+"name": "game/sound/sound_wait_loaded.c",
+"matching": true
+},
+{
+"name": "game/unit/units_open_model_load.c",
+"matching": true
+},
+{
+"name": "game/map/bmap_free.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_support_partner_unit.c",
+"matching": true
+},
+{
+"name": "game/system/module_load.c",
+"matching": true
+},
+{
+"name": "game/map/map_roof_reset_heights.c",
+"matching": true
+},
+{
+"name": "game/map/map_roof_set_open_heights.c",
+"matching": true
+},
+{
+"name": "game/map/map_list_roof.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_translucent.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_cutout.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_opaque.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_commands_start.c",
+"matching": true
+},
+{
+"name": "game/menu/map_save_open.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_cut_off_face.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_read_fifo.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_end_frame.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_weapon_rank_label.c",
+"matching": true
+},
+{
+"name": "game/map/stone_open.c",
+"matching": true
+},
+{
+"name": "game/map/stone_finish.c",
+"matching": true
+},
+{
+"name": "game/script/vm_clr.c",
+"matching": true
+},
+{
+"name": "game/script/vm_set.c",
+"matching": true
+},
+{
+"name": "game/script/vm_regist.c",
+"matching": true
+},
+{
+"name": "game/script/vm_global.c",
+"matching": true
+},
+{
+"name": "game/script/vm_force_get_count.c",
+"matching": true
+},
+{
+"name": "game/debug/cm_demo_open.c",
+"matching": true
+},
+{
+"name": "game/widget/caption_set_text.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_call_after_draw.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_call_place.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_call_update.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_set_name.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_get_layer_name.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_get_name.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_get_class.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_open.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_perform_open.c",
+"matching": true
+},
+{
+"name": "game/event/lesson_menu_choose.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_two_item_dialog_pick.c",
+"matching": true
+},
+{
+"name": "game/menu/prompt_list_init.c",
+"matching": true
+},
+{
+"name": "game/menu/window_fade_out.c",
+"matching": true
+},
+{
+"name": "game/menu/window_fade_in.c",
+"matching": true
+},
+{
+"name": "game/menu/window_slide_out.c",
+"matching": true
+},
+{
+"name": "game/menu/window_slide_in.c",
+"matching": true
+},
+{
+"name": "game/menu/window_slide.c",
+"matching": true
+},
+{
+"name": "game/menu/window_list_make_empty.c",
+"matching": true
+},
+{
+"name": "game/bases/list_init.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_close_gaps.c",
+"matching": true
+},
+{
+"name": "game/map/chapter_free_files.c",
+"matching": true
+},
+{
+"name": "game/bases/link_list_init.c",
+"matching": true
+},
+{
+"name": "game/map/onager_stone_open.c",
+"matching": true
+},
+{
+"name": "game/bases/info_entries_init.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_update.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_input.c",
+"matching": true
+},
+{
+"name": "game/bases/info_list_input.c",
+"matching": true
+},
+{
+"name": "game/screen/finale_start.c",
+"matching": true
+},
+{
+"name": "game/screen/unit_record_list_init.c",
+"matching": true
+},
+{
+"name": "game/save/save_update_start.c",
+"matching": true
+},
+{
+"name": "game/map/bm_get_actor.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_support_points.c",
+"matching": true
+},
+{
+"name": "game/model/skin_set_vertex_format.c",
+"matching": true
+},
+{
+"name": "game/model/skin_set_weight_format.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_get_image.c",
+"matching": true
+},
+{
+"name": "game/script/vm_dialog_result.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_kaneko_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_kaneko_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_shadow_volume_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_shadow_mapping_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_shadow_none_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_separator_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_none_label.c",
+"matching": true
+},
+{
+"name": "game/script/vm_get_language.c",
+"matching": true
+},
+{
+"name": "game/script/vm_get_battle_type.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_get_y.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_get_x.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_get_chapter.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_get_money.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_get_phase.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_set_phase.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_get_turn.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_set_turn.c",
+"matching": true
+},
+{
+"name": "game/script/vm_mind_get_mind.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_murakami_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_murakami_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_test_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_test_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_place_name_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_place_name_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_three_item_dialog_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_three_item_dialog_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_two_item_dialog_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_two_item_dialog_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_tutorial_dialog_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_tutorial_dialog_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_glossary_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_glossary_help.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_extra_flags_label.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_extra_flags_help.c",
+"matching": true
+},
+{
+"name": "game/debug/sound_test_set_volume.c",
+"matching": true
+},
+{
+"name": "game/system/mem_fill_words.c",
+"matching": true
+},
+{
+"name": "game/system/mem_fill_words2.c",
+"matching": true
+},
+{
+"name": "game/system/mem_copy_words.c",
+"matching": true
+},
+{
+"name": "game/system/mem_copy_words2.c",
+"matching": true
+},
+{
+"name": "game/system/game_get_tick_length.c",
+"matching": true
+},
+{
+"name": "game/gfx/draw_state_sum.c",
+"matching": true
+},
+{
+"name": "game/script/vm_push_argument.c",
+"matching": true
+},
+{
+"name": "game/unit/group_get_name.c",
+"matching": true
+},
+{
+"name": "game/unit/force_get_count.c",
+"matching": true
+},
+{
+"name": "game/system/data_read_halfword.c",
+"matching": true
+},
+{
+"name": "game/item/item_get_worth.c",
+"matching": true
+},
+{
+"name": "game/script/vm_map_update.c",
+"matching": true
+},
+{
+"name": "game/system/pad_get.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_support_point.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_support_partner.c",
+"matching": true
+},
+{
+"name": "game/unit/force_get.c",
+"matching": true
+},
+{
+"name": "game/map/map_roof_close.c",
+"matching": true
+},
+{
+"name": "game/map/build_has_anim.c",
+"matching": true
+},
+{
+"name": "game/system/disc_listed_file.c",
+"matching": true
+},
+{
+"name": "game/model/actor_set_afterimage_color.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_has_palette.c",
+"matching": true
+},
+{
+"name": "game/menu/map_save_closed.c",
+"matching": true
+},
+{
+"name": "game/menu/cmd_wait_pick.c",
+"matching": true
+},
+{
+"name": "game/battle/fighter_get_held_item.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_forget_fifo.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_clear_movie.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_skill_row_construct.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_weapon_rank_construct.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_face_test_pick.c",
+"matching": true
+},
+{
+"name": "game/unit/class_may_pick_weapon_kind.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_close.c",
+"matching": true
+},
+{
+"name": "game/script/vm_map_get_sight.c",
+"matching": true
+},
+{
+"name": "game/script/vm_map_get_terrain.c",
+"matching": true
+},
+{
+"name": "game/script/vm_map_get_unit.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_set_value.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_get_value.c",
+"matching": true
+},
+{
+"name": "game/script/vm_mind_get_target.c",
+"matching": true
+},
+{
+"name": "game/script/vm_mind_get_me.c",
+"matching": true
+},
+{
+"name": "game/script/vm_force_get_first.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_clear_by_index.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_set_by_index.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_get_color.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_get_weight.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_get_critical.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_get_hit.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_get_might.c",
+"matching": true
+},
+{
+"name": "game/widget/list_box_get_value.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_construct.c",
+"matching": true
+},
+{
+"name": "game/widget/placed_widget_get_position.c",
+"matching": true
+},
+{
+"name": "game/widget/placed_widget_set_position_point.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_flags_test.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_end_unit.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_state_get_name.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_cure_poison.c",
+"matching": true
+},
+{
+"name": "game/text/font_letter_is_below.c",
+"matching": true
+},
+{
+"name": "game/text/font_set_current.c",
+"matching": true
+},
+{
+"name": "game/map/map_object_get_rock_route.c",
+"matching": true
+},
+{
+"name": "game/map/sally_members_pick.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box_get_value.c",
+"matching": true
+},
+{
+"name": "game/menu/window_point_add.c",
+"matching": true
+},
+{
+"name": "game/menu/window_point_assign.c",
+"matching": true
+},
+{
+"name": "game/menu/window_point_assign_inner.c",
+"matching": true
+},
+{
+"name": "game/menu/window_edges_set_size.c",
+"matching": true
+},
+{
+"name": "game/unit/rhythm_day.c",
+"matching": true
+},
+{
+"name": "game/menu/order_follow_state.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_get_weapon.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_roar.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_colors_get_help_text.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_get_help_key.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_get_keyboard.c",
+"matching": true
+},
+{
+"name": "game/map/auxiliary_units_pick.c",
+"matching": true
+},
+{
+"name": "game/screen/chapter_is_after_last.c",
+"matching": true
+},
+{
+"name": "game/text/disc_message_draw.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/disc_message_draw.json"
+},
+{
+"name": "game/text/rom_letter_is_below.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_get_state.c",
+"matching": true
+},
+{
+"name": "game/system/game_start.c",
+"matching": true
+},
+{
+"name": "game/system/game_go_to_next_scene.c",
+"matching": true
+},
+{
+"name": "game/system/game_get_next_scene.c",
+"matching": true
+},
+{
+"name": "game/system/mem_compare_words.c",
+"matching": true
+},
+{
+"name": "game/system/decoded_size.c",
+"matching": true
+},
+{
+"name": "game/gfx/gfx2d_alloc_queue.c",
+"matching": true
+},
+{
+"name": "game/system/proc_init_game_commands.c",
+"matching": true
+},
+{
+"name": "game/item/item_wears_on_miss.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_log_clear.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_stop.c",
+"matching": true
+},
+{
+"name": "game/menu/staff_plate_open.c",
+"matching": true
+},
+{
+"name": "game/menu/weapon_plate_open.c",
+"matching": true
+},
+{
+"name": "game/menu/hammerne_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/steal_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/suspend_question_open.c",
+"matching": true
+},
+{
+"name": "game/menu/item_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/staff_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/shooter_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/attack_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_init_menu_commands.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_is_open.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_item_slot.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_weapon_slot.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_start_movie.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_start_after_2d.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_start_draw_2d.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_start_draw_3d.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_start_game.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_movie_row_label.c",
+"matching": true
+},
+{
+"name": "game/item/laguz_stone_transform.c",
+"matching": true
+},
+{
+"name": "game/item/laguz_stone_show.c",
+"matching": true
+},
+{
+"name": "game/item/pure_water_is_useful.c",
+"matching": true
+},
+{
+"name": "game/unit/class_get_attribute.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_open.c",
+"matching": true
+},
+{
+"name": "game/script/vm_get.c",
+"matching": true
+},
+{
+"name": "game/script/vm_sys_get_round.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_get_by_index.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_get_at.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_buffer_advance.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_list_threats.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_ranks_lay_out.c",
+"matching": true
+},
+{
+"name": "game/menu/text_line_window_lay_out.c",
+"matching": true
+},
+{
+"name": "game/sound/sfx_slot_init.c",
+"matching": true
+},
+{
+"name": "game/sound/env_slot_init.c",
+"matching": true
+},
+{
+"name": "game/sound/bgm_slot_init.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_draw_item.c",
+"matching": true
+},
+{
+"name": "game/save/stream_get_u16.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_close.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_vortex.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_gamble.c",
+"matching": true
+},
+{
+"name": "game/menu/gfx2d_call_set_scissor.c",
+"matching": true
+},
+{
+"name": "game/battle/splash_end.c",
+"matching": true
+},
+{
+"name": "game/save/file_menu_open_from_extras.c",
+"matching": true
+},
+{
+"name": "game/save/card_sweep.c",
+"matching": true
+},
+{
+"name": "game/gfx/push_free_audio_buffer.c",
+"matching": true
+},
+{
+"name": "game/gfx/push_readed_buffer2.c",
+"matching": true
+},
+{
+"name": "game/gfx/pop_readed_buffer2.c",
+"matching": true
+},
+{
+"name": "game/gfx/push_free_read_buffer.c",
+"matching": true
+},
+{
+"name": "game/gfx/pop_readed_buffer.c",
+"matching": true
+},
+{
+"name": "game/gfx/push_free_texture_set.c",
+"matching": true
+},
+{
+"name": "game/debug/console_clear.c",
+"matching": true
+},
+{
+"name": "game/system/game_make_trial_save.c",
+"matching": true
+},
+{
+"name": "game/system/rect_move_to_origin.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_make_heap.c",
+"matching": true
+},
+{
+"name": "game/unit/force_get_first_person.c",
+"matching": true
+},
+{
+"name": "game/unit/units_destroy.c",
+"matching": true
+},
+{
+"name": "game/ai/army_get_order_y.c",
+"matching": true
+},
+{
+"name": "game/ai/army_get_order_x.c",
+"matching": true
+},
+{
+"name": "game/system/chapter_get.c",
+"matching": true
+},
+{
+"name": "game/system/data_read_float.c",
+"matching": true
+},
+{
+"name": "game/system/data_read_count.c",
+"matching": true
+},
+{
+"name": "game/item/item_get_help.c",
+"matching": true
+},
+{
+"name": "game/map/bmap_load_again.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_sequence_mark_aether.c",
+"matching": true
+},
+{
+"name": "game/map/map_roof_open.c",
+"matching": true
+},
+{
+"name": "game/gfx/gx_cache_z_comp_loc.c",
+"matching": true
+},
+{
+"name": "game/menu/target_stand_still.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_stand_still.c",
+"matching": true
+},
+{
+"name": "game/menu/map_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/map_units_pick.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/unequip_update_transformed.c",
+"matching": true
+},
+{
+"name": "game/menu/command_menu_open.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_menu_cancel.c",
+"matching": true
+},
+{
+"name": "game/debug/face_test_mouth_pick.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_input.c",
+"matching": true
+},
+{
+"name": "game/battle/fighter_move_cursor.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_mark_fifo.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_clear_user.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_start_frame.c",
+"matching": true
+},
+{
+"name": "game/map/terrain_info_is_open.c",
+"matching": true
+},
+{
+"name": "game/unit/class_get_help.c",
+"matching": true
+},
+{
+"name": "game/unit/class_init.c",
+"matching": true
+},
+{
+"name": "game/unit/person_init.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_is_shown.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_hold.c",
+"matching": true
+},
+{
+"name": "game/map/map_view_release.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_set_term.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_set_money.c",
+"matching": true
+},
+{
+"name": "game/script/vm_pid_is_alive.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_hp.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_y.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_x.c",
+"matching": true
+},
+{
+"name": "game/debug/cm_demo_init.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_free.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_new.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_construct.c",
+"matching": true
+},
+{
+"name": "game/system/arena_alloc_block.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/arena_alloc_block.json"
+},
+{
+"name": "game/debug/tool_win_update.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_add.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_find_at_point.c",
+"matching": true
+},
+{
+"name": "game/debug/battle_win_remove.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_next.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_play.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_drop_decision.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_enemy.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_same_army.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_set_decision_at_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_step_use_items.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_set_in_place.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_cure_all.c",
+"matching": true
+},
+{
+"name": "game/event/talk_get_background.c",
+"matching": true
+},
+{
+"name": "game/map/map_cloud_kill.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_three_item_dialog_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_tutorial_dialog_pick.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_stats_lay_out.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_stats_no_hp_lay_out.c",
+"matching": true
+},
+{
+"name": "game/menu/text_line_window_draw_box.c",
+"matching": true
+},
+{
+"name": "game/menu/window_point_sum.c",
+"matching": true
+},
+{
+"name": "game/model/actor_add_particle_draw.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_effect_closed.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_selected.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_test_open.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_taken_capacity.c",
+"matching": true
+},
+{
+"name": "game/bases/base_skill_list_lay_out.c",
+"matching": true
+},
+{
+"name": "game/bases/partner_list_lay_out.c",
+"matching": true
+},
+{
+"name": "game/map/map_quake_kill.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_let_go.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_keep.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_hide.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_slide_out.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_slide_out_later.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_slide_in.c",
+"matching": true
+},
+{
+"name": "game/bases/shop_gold_window_draw_frame.c",
+"matching": true
+},
+{
+"name": "game/bases/item_window_item_style.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_arrow_focus.c",
+"matching": true
+},
+{
+"name": "game/event/map_events_end_all.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_note_logged.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_families_new.c",
+"matching": true
+},
+{
+"name": "game/battle/splash_open.c",
+"matching": true
+},
+{
+"name": "game/battle/camera_keys_clear.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_columns.c",
+"matching": true
+},
+{
+"name": "game/bases/text_editor_go_to_buttons.c",
+"matching": true
+},
+{
+"name": "game/save/message_box_clear.c",
+"matching": true
+},
+{
+"name": "game/bases/report_win_draw.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/report_win_draw.json"
+},
+{
+"name": "game/bases/report_win_draw_frame.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_play.c",
+"matching": true
+},
+{
+"name": "game/screen/chapter_record_clear.c",
+"matching": true
+},
+{
+"name": "game/gfx/pop_decoded_audio_buffer.c",
+"matching": true
+},
+{
+"name": "game/gfx/pop_decoded_texture_set.c",
+"matching": true
+},
+{
+"name": "game/system/game_count_tick.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_print.c",
+"matching": true
+},
+{
+"name": "game/system/decode_thread.c",
+"matching": true
+},
+{
+"name": "game/system/decode_request.c",
+"matching": true
+},
+{
+"name": "game/text/message_set_variable.c",
+"matching": true
+},
+{
+"name": "game/text/message_set_variable_number.c",
+"matching": true
+},
+{
+"name": "game/script/vm_find_function.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_print.c",
+"matching": true
+},
+{
+"name": "game/ai/army_get_order_hero.c",
+"matching": true
+},
+{
+"name": "game/system/data_read_word.c",
+"matching": true
+},
+{
+"name": "game/system/pad_rumble.c",
+"matching": true
+},
+{
+"name": "game/map/talk_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/army_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_is_faster_than.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_shove.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_free.c",
+"matching": true
+},
+{
+"name": "game/map/map_update_heights.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_update_heights.json"
+},
+{
+"name": "game/map/map_update_sides.c",
+"matching": true
+},
+{
+"name": "game/map/map_add_roof_parts.c",
+"matching": true
+},
+{
+"name": "game/map/map_find_building_of_kind.c",
+"matching": true
+},
+{
+"name": "game/gfx/gx_cache_z_mode.c",
+"matching": true
+},
+{
+"name": "game/gfx/gx_cache_alpha_compare.c",
+"matching": true
+},
+{
+"name": "game/menu/staff_select_target.c",
+"matching": true
+},
+{
+"name": "game/menu/target_plate_open.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_jump_if_cancelled.c",
+"matching": true
+},
+{
+"name": "game/unit/item_is_consumable.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_free_item_slot.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_end_draw_2d.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_suspend.c",
+"matching": true
+},
+{
+"name": "game/map/stone_give_exp.c",
+"matching": true
+},
+{
+"name": "game/script/vm_cp_clr_no_move_flag.c",
+"matching": true
+},
+{
+"name": "game/script/vm_bm_set_tanto.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_exp.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_hp.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_max_hp.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_status.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_clr_status.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_status.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_force.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_next.c",
+"matching": true
+},
+{
+"name": "game/item/forge_records_load.c",
+"matching": true
+},
+{
+"name": "game/item/forge_records_save.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_clear.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_is_below.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_rotate.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_begin_press.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control_next_held.c",
+"matching": true
+},
+{
+"name": "game/map/map_markers_end.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_row_handler.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_set_decision.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_fill_danger.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_list_shove_tiles.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_attack_from_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_sing_from_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_singer_can_help.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rods_init.c",
+"matching": true
+},
+{
+"name": "game/script/vm_ttpm_entry.c",
+"matching": true
+},
+{
+"name": "game/event/talk_hide_map.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_place_name_pick.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_debug_open.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_debug_show_picture.c",
+"matching": true
+},
+{
+"name": "game/bases/list_splice_all.c",
+"matching": true
+},
+{
+"name": "game/map/bm_get_order.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_draw_row_panel.c",
+"matching": true
+},
+{
+"name": "game/bases/roster_convoy_construct.c",
+"matching": true
+},
+{
+"name": "game/bases/support_unit_list_construct.c",
+"matching": true
+},
+{
+"name": "game/bases/partner_list_merge.c",
+"matching": true
+},
+{
+"name": "game/bases/list_splice.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_hero.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_steal_list_targets.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_show.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info_open.c",
+"matching": true
+},
+{
+"name": "game/bases/skill_item_window_layout.c",
+"matching": true
+},
+{
+"name": "game/bases/price_window_layout.c",
+"matching": true
+},
+{
+"name": "game/bases/shop_gold_window_layout.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_preview_layout.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_arrow_wait.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_begin_action.c",
+"matching": true
+},
+{
+"name": "game/map/achievements_collect.c",
+"matching": true
+},
+{
+"name": "game/unit/bonds_resolve.c",
+"matching": true
+},
+{
+"name": "game/save/file_menu_open.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_open.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_load.c",
+"matching": true
+},
+{
+"name": "game/screen/illust_room_open.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_result_start.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_menu_start.c",
+"matching": true
+},
+{
+"name": "game/debug/dev_file_print.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_get_audio_info.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_get_video_info.c",
+"matching": true
+},
+{
+"name": "game/system/rects_touch.c",
+"matching": true
+},
+{
+"name": "game/system/get_rnd.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_jump_if_no_name.c",
+"matching": true
+},
+{
+"name": "game/system/proc_cmd_jump_if_name.c",
+"matching": true
+},
+{
+"name": "game/unit/units_save.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_by_person.c",
+"matching": true
+},
+{
+"name": "game/item/rank_get_start.c",
+"matching": true
+},
+{
+"name": "game/map/break_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/map/attack_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/rest_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/status_staff_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/friend_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/chant_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_support_of_person.c",
+"matching": true
+},
+{
+"name": "game/unit/person_get_yell_level.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_breakup.c",
+"matching": true
+},
+{
+"name": "game/map/map_remove_material_callback.c",
+"matching": true
+},
+{
+"name": "game/map/terrain_hash_names.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_call_if_cancelled.c",
+"matching": true
+},
+{
+"name": "game/menu/proc_cmd_jump_if_mind.c",
+"matching": true
+},
+{
+"name": "game/event/face_fade_out_and_end.c",
+"matching": true
+},
+{
+"name": "game/event/face_fade_out_done.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_has_beast_accessory.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_item_count.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_slot.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_del_item.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_laguz_stone.c",
+"matching": true
+},
+{
+"name": "game/item/torch_is_useful.c",
+"matching": true
+},
+{
+"name": "game/event/person_get_triangle_talk_key.c",
+"matching": true
+},
+{
+"name": "game/event/person_get_escape_talk_key.c",
+"matching": true
+},
+{
+"name": "game/event/person_get_death_talk_key.c",
+"matching": true
+},
+{
+"name": "game/unit/person_get_large_portrait.c",
+"matching": true
+},
+{
+"name": "game/map/phase_banner_open.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_add_skill.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_equip_wep_i.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_weapon_count.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_del_item.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_add_item.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_cp_m_type_id.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_cp_heal_seq.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_cp_move_seq.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_cp_attack_seq.c",
+"matching": true
+},
+{
+"name": "game/event/event_flags_load.c",
+"matching": true
+},
+{
+"name": "game/event/event_flags_save.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_load.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_save.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/scene_widget_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/layer_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_draw_if_shown.c",
+"matching": true
+},
+{
+"name": "game/widget/placed_widget_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/slider_destroy.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_shooter_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_try_from_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_talk_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_get_count.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_clear.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_has_any.c",
+"matching": true
+},
+{
+"name": "game/item/key_effects_register.c",
+"matching": true
+},
+{
+"name": "game/item/key_effect_select.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_clr_skill.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_set_add.c",
+"matching": true
+},
+{
+"name": "game/map/map_object_find.c",
+"matching": true
+},
+{
+"name": "game/widget/window_destroy.c",
+"matching": true
+},
+{
+"name": "game/event/talk_face_request.c",
+"matching": true
+},
+{
+"name": "game/event/talk_resume_at_once.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_close.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_free_lines.c",
+"matching": true
+},
+{
+"name": "game/map/map_weather_refresh.c",
+"matching": true
+},
+{
+"name": "game/event/lesson_menu_open.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_panel_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_ranks_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/column_menu_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/text_line_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/text_line_window_draw.c",
+"matching": true
+},
+{
+"name": "game/menu/map_overlay_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_destroy.c",
+"matching": true
+},
+{
+"name": "game/battle/terrain_destroy.c",
+"matching": true
+},
+{
+"name": "game/map/chapter_bonus_level.c",
+"matching": true
+},
+{
+"name": "game/save/stream_get_u32.c",
+"matching": true
+},
+{
+"name": "game/bases/base_skill_list_delete.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_boss.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_steal_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/bases/convoy_window_draw.c",
+"matching": true
+},
+{
+"name": "game/bases/shop_gold_window_count.c",
+"matching": true
+},
+{
+"name": "game/bases/convoy_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/skill_item_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/price_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/shop_gold_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/item_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/item_window_layout.c",
+"matching": true
+},
+{
+"name": "game/item/simple_class_change_apply.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_log_staff_result.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_colors_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/exp_window_open.c",
+"matching": true
+},
+{
+"name": "game/menu/grow_seq_open_exp_window.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_back_draw.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_back_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_text_get.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_text_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_destroy.c",
+"matching": true
+},
+{
+"name": "game/save/file_menu_open_to_save.c",
+"matching": true
+},
+{
+"name": "game/bases/report_win_draw_line.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_play.c",
+"matching": true
+},
+{
+"name": "game/system/decode_init.c",
+"matching": true
+},
+{
+"name": "game/system/roll_percent.c",
+"matching": true
+},
+{
+"name": "game/script/vm_add_builtin.c",
+"matching": true
+},
+{
+"name": "game/script/vm_next_function.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_by_pid.c",
+"matching": true
+},
+{
+"name": "game/system/stream_destroy.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_get_weight.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_get_critical.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_get_hit.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_get_might.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_clear.c",
+"matching": true
+},
+{
+"name": "game/map/take_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/heal_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_log_add.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_transfer_to_force.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_transfer_to_force_first.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_carry.c",
+"matching": true
+},
+{
+"name": "game/map/talk_file_name_join.c",
+"matching": true
+},
+{
+"name": "game/map/terrain_find_by_name.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_opaque_depth.c",
+"matching": true
+},
+{
+"name": "game/menu/trade_update_transformed.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_equip.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_weapon_count.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_clear_drops.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_torch.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_pure_water.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_antitoxin.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_elixir.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_vulnerary.c",
+"matching": true
+},
+{
+"name": "game/map/map_get_reinforcements.c",
+"matching": true
+},
+{
+"name": "game/map/unit_at_cursor.c",
+"matching": true
+},
+{
+"name": "game/map/unit_measure_map.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_clr_skill.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_tst_skill.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_item_get_valuation.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_equip_acc_i.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_query_equip.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_replace_item.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_search_item.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_dont_move_sally.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_forced_sally.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_query_jid.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_query_pid.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_regist.c",
+"matching": true
+},
+{
+"name": "game/widget/str_vector_clear.c",
+"matching": true
+},
+{
+"name": "game/system/rb_tree_rotate_right.c",
+"matching": true
+},
+{
+"name": "game/system/rb_tree_rotate_left.c",
+"matching": true
+},
+{
+"name": "game/debug/class_win_ok.c",
+"matching": true
+},
+{
+"name": "game/debug/class_win_input.c",
+"matching": true
+},
+{
+"name": "game/widget/caption_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_get_buffer.c",
+"matching": true
+},
+{
+"name": "game/widget/picture_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/rect_widget_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/title_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/button_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/slider_construct.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_call_function.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_other_class.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_other_person.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_listed.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_step_move.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_step_act.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_perform_finish.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_follows_orders.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_event_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/text/font_next_letter.c",
+"matching": true
+},
+{
+"name": "game/item/key_effect_apply.c",
+"matching": true
+},
+{
+"name": "game/item/key_effect_can_use.c",
+"matching": true
+},
+{
+"name": "game/debug/weapon_win_input.c",
+"matching": true
+},
+{
+"name": "game/debug/texture_win_input.c",
+"matching": true
+},
+{
+"name": "game/map/map_object_find_near.c",
+"matching": true
+},
+{
+"name": "game/map/map_shooter_weapon.c",
+"matching": true
+},
+{
+"name": "game/debug/scenery_win_ok.c",
+"matching": true
+},
+{
+"name": "game/event/face_set_brightness.c",
+"matching": true
+},
+{
+"name": "game/event/talk_pause.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_show.c",
+"matching": true
+},
+{
+"name": "game/battle/number_destroy.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_debug_open_screen.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_catalog_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_family_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/link_list_erase.c",
+"matching": true
+},
+{
+"name": "game/debug/effect_win_input.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_empty_item_slot.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_empty_weapon_slot.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_outfit_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_shop_destroy.c",
+"matching": true
+},
+{
+"name": "game/map/chapter_goal.c",
+"matching": true
+},
+{
+"name": "game/save/stream_open_by_name.c",
+"matching": true
+},
+{
+"name": "game/map/map_light_keep_unit.c",
+"matching": true
+},
+{
+"name": "game/map/map_light_init.c",
+"matching": true
+},
+{
+"name": "game/bases/secondhand_grid_construct.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_arrow_color.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_set_scenery.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_forecast.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_draw_done.c",
+"matching": true
+},
+{
+"name": "game/system/ticks_to_clock.c",
+"matching": true
+},
+{
+"name": "game/script/vm_init_thread.c",
+"matching": true
+},
+{
+"name": "game/unit/units_model_load_done.c",
+"matching": true
+},
+{
+"name": "game/unit/units_request_large_faces.c",
+"matching": true
+},
+{
+"name": "game/unit/units_request_small_faces.c",
+"matching": true
+},
+{
+"name": "game/unit/units_update_places.c",
+"matching": true
+},
+{
+"name": "game/unit/units_free_models_off_map.c",
+"matching": true
+},
+{
+"name": "game/unit/units_free_models.c",
+"matching": true
+},
+{
+"name": "game/unit/units_load_models.c",
+"matching": true
+},
+{
+"name": "game/unit/units_load_models_on_map.c",
+"matching": true
+},
+{
+"name": "game/unit/units_request_models_on_map.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_destroy.c",
+"matching": true
+},
+{
+"name": "game/unit/units_update_screen_pos.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_construct.c",
+"matching": true
+},
+{
+"name": "game/ai/army_get_order_step.c",
+"matching": true
+},
+{
+"name": "game/system/memory_stream_destroy.c",
+"matching": true
+},
+{
+"name": "game/item/rank_get_letter.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_set_uses.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_set_by_iid.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_set_item.c",
+"matching": true
+},
+{
+"name": "game/item/key_get_kind.c",
+"matching": true
+},
+{
+"name": "game/map/path_parse.c",
+"matching": true
+},
+{
+"name": "game/system/output_stream_destroy.c",
+"matching": true
+},
+{
+"name": "game/map/rescue_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/drop_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/map/give_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/steal_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/rescue_staff_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/hammerne_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/map/roar_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_sequence_mark_astra.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_init_supports.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_stats.c",
+"matching": true
+},
+{
+"name": "game/unit/supports_load.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_init_texture.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_copy_frame.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_symbol_lower_bound.c",
+"matching": true
+},
+{
+"name": "game/menu/trade_transform_back.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_note_beast_accessory.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_delete.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_save.c",
+"matching": true
+},
+{
+"name": "game/map/unit_mark_vortex_reach.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_acc_away.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_can_use_it.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_item_count.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_race.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_class_change.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_regist_global.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_delete_all.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_delete_at.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_find_last.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_find_first.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_upper_bound.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_lower_bound.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_insertion.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_end_press.c",
+"matching": true
+},
+{
+"name": "game/widget/scene_camera_destroy.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rock_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_add_move.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_attack_class.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_must_keep_off_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_list_units_in_order.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_shove_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/text/font_destroy.c",
+"matching": true
+},
+{
+"name": "game/text/font_lower_bound.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_tst_skill.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_set_find.c",
+"matching": true
+},
+{
+"name": "game/script/vm_ttpm_init.c",
+"matching": true
+},
+{
+"name": "game/event/talk_continue.c",
+"matching": true
+},
+{
+"name": "game/event/talk_page_asked.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_list_animation_sort_mark.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_set_extra_flags.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_summary_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/screen_to_window.c",
+"matching": true
+},
+{
+"name": "game/menu/window_add.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_tactics_rank.c",
+"matching": true
+},
+{
+"name": "game/bases/title_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/help_line_destroy.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_safety.c",
+"matching": true
+},
+{
+"name": "game/menu/order_menu_pick_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_steal_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_boots.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_stat_booster.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_master_seal.c",
+"matching": true
+},
+{
+"name": "game/battle/gauge_destroy.c",
+"matching": true
+},
+{
+"name": "game/system/settings_apply.c",
+"matching": true
+},
+{
+"name": "game/map/map_effects_end_all.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_stats_new.c",
+"matching": true
+},
+{
+"name": "game/script/vm_achieve_set.c",
+"matching": true
+},
+{
+"name": "game/unit/bonds_print.c",
+"matching": true
+},
+{
+"name": "game/battle/camera_anime_destroy.c",
+"matching": true
+},
+{
+"name": "game/event/gmap_find.c",
+"matching": true
+},
+{
+"name": "game/bases/report_win_lay_out.c",
+"matching": true
+},
+{
+"name": "game/bases/report_win_input.c",
+"matching": true
+},
+{
+"name": "game/save/card_sweep_check_system.c",
+"matching": true
+},
+{
+"name": "game/system/aram_load_file.c",
+"matching": true
+},
+{
+"name": "game/script/vm_cm_wakeup_scripts.c",
+"matching": true
+},
+{
+"name": "game/script/vm_init.c",
+"matching": true
+},
+{
+"name": "game/unit/force_find_ends.c",
+"matching": true
+},
+{
+"name": "game/unit/units_back_to_waiting.c",
+"matching": true
+},
+{
+"name": "game/unit/units_update_matrices.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_get_name.c",
+"matching": true
+},
+{
+"name": "game/item/item_set_kind_flags.c",
+"matching": true
+},
+{
+"name": "game/map/map_init_size.c",
+"matching": true
+},
+{
+"name": "game/system/pad_init.c",
+"matching": true
+},
+{
+"name": "game/map/map_visit_reached_tiles.c",
+"matching": true
+},
+{
+"name": "game/map/lock_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_next_support_level.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_behaviours.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_staff_hit_rate.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_apply_exp_skills.c",
+"matching": true
+},
+{
+"name": "game/map/map_add_material_callback.c",
+"matching": true
+},
+{
+"name": "game/model/anim_list_marks.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_cutout_depth.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_weapon_rank_adjust.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_movie_row_pick.c",
+"matching": true
+},
+{
+"name": "game/map/mind_can_stop_on.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_drop_passenger.c",
+"matching": true
+},
+{
+"name": "game/script/vm_person_get_yell_level.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_move_cost.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_equip.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_transfer_to_force.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_breakup.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_clear.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_set.c",
+"matching": true
+},
+{
+"name": "game/widget/list_box_destroy.c",
+"matching": true
+},
+{
+"name": "game/widget/shadow_get_darkness.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_blast_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_blast_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_check_beast_form.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_break_attack.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_leave_map.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_to_safety.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_to_class.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_shove_into_pitfall.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_push_rock_at_target.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_steal.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_use_staff.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_attack.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_run_move_row.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_run_action_row.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_run_fallback_action_row.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_list_talk_targets.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_tile_has_event.c",
+"matching": true
+},
+{
+"name": "game/text/font_load_default.c",
+"matching": true
+},
+{
+"name": "game/text/font_load.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_get_cost_item.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_set_place.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_clear.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box_destroy.c",
+"matching": true
+},
+{
+"name": "game/event/talk_resume.c",
+"matching": true
+},
+{
+"name": "game/event/talk_continue_text.c",
+"matching": true
+},
+{
+"name": "game/menu/window_remove_child.c",
+"matching": true
+},
+{
+"name": "game/menu/windows_draw.c",
+"matching": true
+},
+{
+"name": "game/menu/window_remove.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_survival_rank.c",
+"matching": true
+},
+{
+"name": "game/map/bm_get_most_wins.c",
+"matching": true
+},
+{
+"name": "game/bases/title_picture_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/partner_list_is_talk_due.c",
+"matching": true
+},
+{
+"name": "game/bases/partner_list_delete.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_attack_boss.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_attack_all.c",
+"matching": true
+},
+{
+"name": "game/map/map_light_set.c",
+"matching": true
+},
+{
+"name": "game/map/map_light_kill.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_give_action_exp.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_change_user_hp.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_change_target_hp.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_write_back.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_arm_with_item.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_make_object_unit.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_skill.c",
+"matching": true
+},
+{
+"name": "game/menu/grow_seq_move_cursor.c",
+"matching": true
+},
+{
+"name": "game/map/achievements_get_sum.c",
+"matching": true
+},
+{
+"name": "game/map/achievement_test.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_text_lay_out.c",
+"matching": true
+},
+{
+"name": "game/bases/text_editor_open.c",
+"matching": true
+},
+{
+"name": "game/bases/text_editor_open_with_icon.c",
+"matching": true
+},
+{
+"name": "game/bases/text_editor_close.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_draw.c",
+"matching": true
+},
+{
+"name": "game/system/roll_average.c",
+"matching": true
+},
+{
+"name": "game/script/vm_enter.c",
+"matching": true
+},
+{
+"name": "game/script/vm_cm_sleep_script.c",
+"matching": true
+},
+{
+"name": "game/script/vm_cm_free_script.c",
+"matching": true
+},
+{
+"name": "game/unit/force_add_unit.c",
+"matching": true
+},
+{
+"name": "game/unit/force_add_unit_first.c",
+"matching": true
+},
+{
+"name": "game/unit/units_model_load_wait.c",
+"matching": true
+},
+{
+"name": "game/unit/units_draw.c",
+"matching": true
+},
+{
+"name": "game/map/map_visit_reached_units.c",
+"matching": true
+},
+{
+"name": "game/map/map_visit_tiles_around.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_limit_stats.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_leader.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_step_gauge_by_turn.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_step_gauge_by_fight.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_behaviours_save.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_promote.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_steal.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_steal_obstacle.c",
+"matching": true
+},
+{
+"name": "game/model/anim_find_mark_after.c",
+"matching": true
+},
+{
+"name": "game/model/anim_find_mark_before.c",
+"matching": true
+},
+{
+"name": "game/model/skin_blend_matrices.c",
+"matching": true
+},
+{
+"name": "game/model/joint_name_has_word.c",
+"matching": true
+},
+{
+"name": "game/menu/unequip_transform_back.c",
+"matching": true
+},
+{
+"name": "game/text/language_path.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_key_for.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_key.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_key_kinds.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_has_no_items.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_state_allows_item.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_equip_if_unarmed.c",
+"matching": true
+},
+{
+"name": "game/item/item_effects_register.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_item_sendto_warehouse.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_put_to_warehouse.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_set_weapon_away.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_pairup.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_get_by_pos.c",
+"matching": true
+},
+{
+"name": "game/event/event_flag_get.c",
+"matching": true
+},
+{
+"name": "game/event/event_flags_init.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_set_color.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_set_weight.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_set_critical.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_set_hit.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_set_might.c",
+"matching": true
+},
+{
+"name": "game/item/forge_records_clear.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_get_count.c",
+"matching": true
+},
+{
+"name": "game/save/crc32_table.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_weapon_reaches_unit.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_score_terrain.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_end_turn1001.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_end_turn1000.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_attack_melee_first.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_fire_shooter.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_use_skill_here.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_use_skill.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_steal_here.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_use_staff_here.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_attack_here.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_goto.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_class_from.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_class_through_units.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_put_cursor_place.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_get_icon.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_count_down.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_skill.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_leave_map.c",
+"matching": true
+},
+{
+"name": "game/map/map_object_add_shooter.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_remove.c",
+"matching": true
+},
+{
+"name": "game/event/talk_continue_for_script.c",
+"matching": true
+},
+{
+"name": "game/event/talk_check_skip.c",
+"matching": true
+},
+{
+"name": "game/sound/unit_sounds_play.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_empty_slot.c",
+"matching": true
+},
+{
+"name": "game/item/item_use_arms_scroll.c",
+"matching": true
+},
+{
+"name": "game/event/event_arrow_register_calls.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_wear_weapon.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_roll_strike.c",
+"matching": true
+},
+{
+"name": "game/battle/unit_get_support_bonus.c",
+"matching": true
+},
+{
+"name": "game/menu/level_up_open_after_fight.c",
+"matching": true
+},
+{
+"name": "game/menu/grow_seq_open.c",
+"matching": true
+},
+{
+"name": "game/menu/grow_seq_open_level_up.c",
+"matching": true
+},
+{
+"name": "game/bases/info_entries_erase.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_win_destroy.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_construct.c",
+"matching": true
+},
+{
+"name": "game/bases/report_win_destroy.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_draw_current_frame.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_stop.c",
+"matching": true
+},
+{
+"name": "game/system/game_reset.c",
+"matching": true
+},
+{
+"name": "game/system/seed_rnd.c",
+"matching": true
+},
+{
+"name": "game/script/vm_cm_load_script.c",
+"matching": true
+},
+{
+"name": "game/unit/units_model_load_start.c",
+"matching": true
+},
+{
+"name": "game/unit/units_initialize.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_spend_use.c",
+"matching": true
+},
+{
+"name": "game/unit/battle_give_exp.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_support_level_sum.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_give_innate_weapon.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_person_or_class.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_load_slot_with_flags.c",
+"matching": true
+},
+{
+"name": "game/gfx/textures_load_slot.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_item_slot.c",
+"matching": true
+},
+{
+"name": "game/battle/fighter_dies.c",
+"matching": true
+},
+{
+"name": "game/map/mind_start_move.c",
+"matching": true
+},
+{
+"name": "game/map/unit_mark_strikes_here.c",
+"matching": true
+},
+{
+"name": "game/map/bless_next.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_item_set_drop.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_find_by_iid.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_win_input.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_get_front.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_to_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_attack_person.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_goto_if_decided.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_set_off_event.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_set_behaviours.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_can_move_again.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_through_doors.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_moves.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_through_units.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_shove_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box_tick.c",
+"matching": true
+},
+{
+"name": "game/event/talk_close.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window_init.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_bar_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/window_add_child.c",
+"matching": true
+},
+{
+"name": "game/menu/gfx2d_call_set_clip.c",
+"matching": true
+},
+{
+"name": "game/map/bm_get_play_time.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_slot_above.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_test_open_roster.c",
+"matching": true
+},
+{
+"name": "game/save/stream_get_u64.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_heal.c",
+"matching": true
+},
+{
+"name": "game/item/arms_scroll_is_useful.c",
+"matching": true
+},
+{
+"name": "game/system/settings_load.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_use_healing_item.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_take_item.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_disarm_at_long_range.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_write_back.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_clear.c",
+"matching": true
+},
+{
+"name": "game/unit/bond_blocks_critical.c",
+"matching": true
+},
+{
+"name": "game/unit/bond_get_critical.c",
+"matching": true
+},
+{
+"name": "game/screen/lesson_list_merge_by_number.c",
+"matching": true
+},
+{
+"name": "game/screen/lesson_list_merge_by_order.c",
+"matching": true
+},
+{
+"name": "game/system/aram_free_block.c",
+"matching": true
+},
+{
+"name": "game/screen/unit_record_list_merge.c",
+"matching": true
+},
+{
+"name": "game/text/disc_message_height.c",
+"matching": true
+},
+{
+"name": "game/system/game_check_reset.c",
+"matching": true
+},
+{
+"name": "game/unit/units_animate.c",
+"matching": true
+},
+{
+"name": "game/item/rank_parse.c",
+"matching": true
+},
+{
+"name": "game/map/collect_drop_tiles.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_clear.c",
+"matching": true
+},
+{
+"name": "game/unit/affinity_parse.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_transform.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_bury.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_set_camera.c",
+"matching": true
+},
+{
+"name": "game/map/map_is_under_roof.c",
+"matching": true
+},
+{
+"name": "game/model/actor_delete_afterimages.c",
+"matching": true
+},
+{
+"name": "game/model/skin_move_vertices.c",
+"matching": true
+},
+{
+"name": "game/menu/full_bag_settle.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_use_staff.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_cast.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_wield.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_give_item.c",
+"matching": true
+},
+{
+"name": "game/debug/perf_gpu_done.c",
+"matching": true
+},
+{
+"name": "game/map/map_show_reach_at_cursor.c",
+"matching": true
+},
+{
+"name": "game/sound/snd_output_block_done.c",
+"matching": true
+},
+{
+"name": "game/script/vm_person_set_yell_level.c",
+"matching": true
+},
+{
+"name": "game/event/unit_get_talk_partners.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_find.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_add.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_find_free.c",
+"matching": true
+},
+{
+"name": "game/widget/rect_widget_construct.c",
+"matching": true
+},
+{
+"name": "game/widget/placed_widget_construct.c",
+"matching": true
+},
+{
+"name": "game/save/crc32.c",
+"matching": true
+},
+{
+"name": "game/widget/slider_draw.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_siege_score.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_try_own_weapon.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_score_neighbours.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_use_item.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_talk_beside.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_break_obstacle.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_through_weak_doors.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_sort_median.c",
+"matching": true
+},
+{
+"name": "game/text/font_letter_advance.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_act_after_move.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_act_while_leaving.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_act_on_way_to_event.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_tile_beside.c",
+"matching": true
+},
+{
+"name": "game/event/talk_open.c",
+"matching": true
+},
+{
+"name": "game/event/talk_open_text.c",
+"matching": true
+},
+{
+"name": "game/event/talk_end.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_set_unit.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_slot_below.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_attack_hero.c",
+"matching": true
+},
+{
+"name": "game/item/booster_effects_register.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_set_up_object.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_set_terrain.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_arm_with_item.c",
+"matching": true
+},
+{
+"name": "game/bases/info_list_lay_out.c",
+"matching": true
+},
+{
+"name": "game/bases/bases_has_report.c",
+"matching": true
+},
+{
+"name": "game/system/aram_clear.c",
+"matching": true
+},
+{
+"name": "game/unit/units_place_models.c",
+"matching": true
+},
+{
+"name": "game/system/id_get_kind.c",
+"matching": true
+},
+{
+"name": "game/item/item_kind_get_english_name.c",
+"matching": true
+},
+{
+"name": "game/item/item_kind_get_name.c",
+"matching": true
+},
+{
+"name": "game/map/terrain_soft_ground.c",
+"matching": true
+},
+{
+"name": "game/unit/attribute_get_icon.c",
+"matching": true
+},
+{
+"name": "game/widget/caption_draw.c",
+"matching": true
+},
+{
+"name": "game/widget/rect_draw.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_mark_path.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_set_turns.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_get_turns.c",
+"matching": true
+},
+{
+"name": "game/menu/map_overlay_draw.c",
+"matching": true
+},
+{
+"name": "game/unit/rhythm_at.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player_set_volume.c",
+"matching": true
+},
+{
+"name": "game/model/model_file.c",
+"matching": true
+},
+{
+"name": "game/text/text_draw_big_kana.c",
+"matching": true
+},
+{
+"name": "game/text/text_draw_talk.c",
+"matching": true
+},
+{
+"name": "game/text/text_draw_default.c",
+"matching": true
+},
+{
+"name": "game/script/vm_call_found.c",
+"matching": true
+},
+{
+"name": "game/map/bm_action_load.c",
+"matching": true
+},
+{
+"name": "game/map/collect_rescue_staff_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_status_staff_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_rest_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_heal_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_attack_targets.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_sequence_mark_adept.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_beast_form.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_rescue_tile.c",
+"matching": true
+},
+{
+"name": "game/map/map_mark_free_tiles_around.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_exp_room.c",
+"matching": true
+},
+{
+"name": "game/map/map_init_record.c",
+"matching": true
+},
+{
+"name": "game/map/map_read_flags.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_open.c",
+"matching": true
+},
+{
+"name": "game/map/map_picture_proc_init.c",
+"matching": true
+},
+{
+"name": "game/map/map_grid_draw.c",
+"matching": true
+},
+{
+"name": "game/map/map_grid_make.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_grid_make.json"
+},
+{
+"name": "game/map/map_find_building_near.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_weapon_rank.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_limit_weapon_rank.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_is_weak_to.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_equip_accessory.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_move_weapon_first.c",
+"matching": true
+},
+{
+"name": "game/map/unit_get_next_ready.c",
+"matching": true
+},
+{
+"name": "game/sound/disc_file_open.c",
+"matching": true
+},
+{
+"name": "game/event/event_flags_leave_chapter.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_add_by_iid.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window_find_at.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_fly_to_nearest.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_plunder.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_step_seek_healing.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_list_threats.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/ai_list_threats.json"
+},
+{
+"name": "game/ai/ai_mark_strike_tiles.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_perform_reequip.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_lock_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_set_capacity.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box_construct.c",
+"matching": true
+},
+{
+"name": "game/event/talk_face_open.c",
+"matching": true
+},
+{
+"name": "game/event/talk_scene_open.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_total_rank.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_power_rank.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_move.c",
+"matching": true
+},
+{
+"name": "game/battle/gauge_damage.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_get_strike_count.c",
+"matching": true
+},
+{
+"name": "game/battle/unit_get_nearby_bonus.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_adjust_rates.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_add_support.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_colors_draw_cursor.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_log_read_stat_gains.c",
+"matching": true
+},
+{
+"name": "game/save/card_make_first_block.c",
+"matching": true
+},
+{
+"name": "game/gfx/caption_split_lines.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_mix_audio.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_audio_callback.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_update_hurt.c",
+"matching": true
+},
+{
+"name": "game/script/vm_call_by_name.c",
+"matching": true
+},
+{
+"name": "game/script/vm_link_script.c",
+"matching": true
+},
+{
+"name": "game/unit/units_load.c",
+"matching": true
+},
+{
+"name": "game/unit/units_save_army.c",
+"matching": true
+},
+{
+"name": "game/ai/army_get_order_text.c",
+"matching": true
+},
+{
+"name": "game/unit/class_kinds_get_text.c",
+"matching": true
+},
+{
+"name": "game/item/item_kind_parse.c",
+"matching": true
+},
+{
+"name": "game/map/map_cut_shooter_range.c",
+"matching": true
+},
+{
+"name": "game/system/pad_update.c",
+"matching": true
+},
+{
+"name": "game/map/collect_shooter_targets.c",
+"matching": true
+},
+{
+"name": "game/map/map_visit_units_around.c",
+"matching": true
+},
+{
+"name": "game/unit/battle_set_up_class_change.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_growth.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_behaviours_load.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_tile_for_passenger.c",
+"matching": true
+},
+{
+"name": "game/system/module_release.c",
+"matching": true
+},
+{
+"name": "game/system/module_get_header.c",
+"matching": true
+},
+{
+"name": "game/model/actor_add_draw.c",
+"matching": true
+},
+{
+"name": "game/model/skin_update.c",
+"matching": true
+},
+{
+"name": "game/model/skin_move_normals.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_init.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_close_item_gaps.c",
+"matching": true
+},
+{
+"name": "game/event/person_get_support_talk_key.c",
+"matching": true
+},
+{
+"name": "game/event/event_flags_new_game.c",
+"matching": true
+},
+{
+"name": "game/system/rb_tree_balance.c",
+"matching": true
+},
+{
+"name": "game/debug/class_win_create.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_win_create.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_anywhere.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_to_event.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_goto_if_result.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_step_take_defend_tile.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_states_end_this_turn.c",
+"matching": true
+},
+{
+"name": "game/debug/weapon_win_create.c",
+"matching": true
+},
+{
+"name": "game/debug/texture_win_create.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_count_hurt_in_range.c",
+"matching": true
+},
+{
+"name": "game/map/bm_load.c",
+"matching": true
+},
+{
+"name": "game/map/bm_save.c",
+"matching": true
+},
+{
+"name": "game/debug/effect_win_create.c",
+"matching": true
+},
+{
+"name": "game/unit/rhythm_bonuses.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_order_follow.c",
+"matching": true
+},
+{
+"name": "game/system/settings_reset.c",
+"matching": true
+},
+{
+"name": "game/map/map_effect_init.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_set_up_unit.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_destruct.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_take_weapon.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_colors_input.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_log_read_growth.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_draw_frame.c",
+"matching": true
+},
+{
+"name": "game/save/card_sweep_make_system.c",
+"matching": true
+},
+{
+"name": "game/system/aram_init.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_input.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_setup.c",
+"matching": true
+},
+{
+"name": "game/unit/stat_get_name.c",
+"matching": true
+},
+{
+"name": "game/debug/console_input.c",
+"matching": true
+},
+{
+"name": "game/text/message_get.c",
+"matching": true
+},
+{
+"name": "game/unit/class_kinds_add_word.c",
+"matching": true
+},
+{
+"name": "game/map/collect_adjacent_army.c",
+"matching": true
+},
+{
+"name": "game/map/collect_chant_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_talk_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_rescue_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_trade_targets.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_load.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_raise_weapon_rank.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_weapon_exp.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_wield_or_cast.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_use_now.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_equip_weapon.c",
+"matching": true
+},
+{
+"name": "game/map/unit_mark_strikes.c",
+"matching": true
+},
+{
+"name": "game/map/phase_start_bless.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_add_or_replace.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_input.c",
+"matching": true
+},
+{
+"name": "game/debug/preview_win_create.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_construct.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_set_turn_order.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_seek_healer_or_tile.c",
+"matching": true
+},
+{
+"name": "game/debug/scenery_win_create.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_fight_object.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_take_turn.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_start_skills.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_set_up_unit_with_item.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_set_up_sides.c",
+"matching": true
+},
+{
+"name": "game/screen/lesson_list_sort_by_order.c",
+"matching": true
+},
+{
+"name": "game/screen/lesson_list_sort_by_category.c",
+"matching": true
+},
+{
+"name": "game/screen/lesson_list_sort_by_number.c",
+"matching": true
+},
+{
+"name": "game/system/aram_alloc_block.c",
+"matching": true
+},
+{
+"name": "game/screen/illust_room_load_picture.c",
+"matching": true
+},
+{
+"name": "game/script/vm_call_builtin.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_count_targets_near.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_arrow.c",
+"matching": true
+},
+{
+"name": "game/map/collect_stone_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_roar_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_hammerne_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_adjacent_friends.c",
+"matching": true
+},
+{
+"name": "game/map/collect_chests.c",
+"matching": true
+},
+{
+"name": "game/map/collect_doors.c",
+"matching": true
+},
+{
+"name": "game/map/collect_locks_for_key.c",
+"matching": true
+},
+{
+"name": "game/map/collect_steal_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_take_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_give_targets.c",
+"matching": true
+},
+{
+"name": "game/map/collect_shove_targets.c",
+"matching": true
+},
+{
+"name": "game/text/message_get_for.c",
+"matching": true
+},
+{
+"name": "game/system/items_load.c",
+"matching": true
+},
+{
+"name": "game/system/database_load.c",
+"matching": true
+},
+{
+"name": "game/item/item_add_attribute.c",
+"matching": true
+},
+{
+"name": "game/item/item_get_use_kind.c",
+"matching": true
+},
+{
+"name": "game/map/map_update_threat.c",
+"matching": true
+},
+{
+"name": "game/unit/battle_gain_random_stats.c",
+"matching": true
+},
+{
+"name": "game/unit/battle_gain_fixed_stats.c",
+"matching": true
+},
+{
+"name": "game/model/model_remove_callback.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_set_equip.c",
+"matching": true
+},
+{
+"name": "game/script/unit_script_calls_add.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_sort.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_move_to_healing_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_warp_tile.c",
+"matching": true
+},
+{
+"name": "game/event/talk_skip.c",
+"matching": true
+},
+{
+"name": "game/bases/partner_list_sort.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_exchange_blows.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_fight.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_set_up_units.c",
+"matching": true
+},
+{
+"name": "game/screen/illust_room_view_input.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_find.c",
+"matching": true
+},
+{
+"name": "game/widget/caption_create.c",
+"matching": true
+},
+{
+"name": "game/widget/scene_widget.c",
+"matching": true
+},
+{
+"name": "game/menu/window_scale.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_play_control.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_add_item.c",
+"matching": true
+},
+{
+"name": "game/menu/link_list_insert.c",
+"matching": true
+},
+{
+"name": "game/system/game_continue_from_save.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_get_name.c",
+"matching": true
+},
+{
+"name": "game/widget/interpolation.c",
+"matching": true
+},
+{
+"name": "game/widget/picture.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_draw.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_move.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_def.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_luck.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_quick.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_tech.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_mpow.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_str.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_max_hp.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_mdef.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_def.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_quick.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_tech.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_mpow.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_str.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_base_max_hp.c",
+"matching": true
+},
+{
+"name": "game/gfx/texture_image.c",
+"matching": true
+},
+{
+"name": "game/event/talk_window.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/talk_window.json"
+},
+{
+"name": "game/ai/ai_walk.c",
+"matching": true
+},
+{
+"name": "game/map/map_light_quake.c",
+"matching": true
+},
+{
+"name": "game/map/phase_banner.c",
+"matching": true
+},
+{
+"name": "game/event/talk_face_name.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/talk_face_name.json"
+},
+{
+"name": "game/system/persons_load.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_leave_map.c",
+"matching": true
+},
+{
+"name": "game/model/shape_morph.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_help_input.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_qualifies_for_item.c",
+"matching": true
+},
+{
+"name": "game/debug/battle_win_ok.c",
+"matching": true
+},
+{
+"name": "game/map/unit_find_free_tile.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_strike_skills.c",
+"matching": true
+},
+{
+"name": "game/script/vm_run.c",
+"matching": true
+},
+{
+"name": "game/script/vm_print_functions.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_param_init.c",
+"matching": true
+},
+{
+"name": "game/bases/text_editor.c",
+"matching": true
+},
+{
+"name": "game/sound/sort_pointers.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_in_place.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_mshield.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_warp.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_sleep.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_silence.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_rest.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_rod_reserve.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_find_triangle_partners.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_update_values.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_step_follow_order.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_perform_act.c",
+"matching": true
+},
+{
+"name": "game/unit/affinity.c",
+"matching": true
+},
+{
+"name": "game/script/vm_unit_values.c",
+"matching": true
+},
+{
+"name": "game/unit/units_construct.c",
+"matching": true
+},
+{
+"name": "game/item/empty_item_construct.c",
+"matching": true
+},
+{
+"name": "game/map/bm_action_init.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_menu_set_up.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_none_set_up.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_yamamoto_set_up.c",
+"matching": true
+},
+{
+"name": "game/text/font_init_default_font.c",
+"matching": true
+},
+{
+"name": "game/map/map_objects_init.c",
+"matching": true
+},
+{
+"name": "game/event/talk_state_construct.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_menu_init.c",
+"matching": true
+},
+{
+"name": "game/map/event_map_camera_forget.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_construct_global.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_color_table_construct_global.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_weapon_init.c",
+"matching": true
+},
+{
+"name": "game/save/system_record_init.c",
+"matching": true
+},
+{
+"name": "game/screen/tutorial_init.c",
+"matching": true
+},
+{
+"name": "game/text/rom_font_clear.c",
+"matching": true
+},
+{
+"name": "game/system/game_static_init.c",
+"matching": true
+},
+{
+"name": "game/screen/opening_logo_static_init.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_to_buffer.c",
+"matching": true
+},
+{
+"name": "game/model/actor_move_afterimages.c",
+"matching": true
+},
+{
+"name": "game/model/actor_draw_pass.c",
+"matching": true
+},
+{
+"name": "game/menu/window_opacity.c",
+"matching": true
+},
+{
+"name": "game/menu/window_brightness.c",
+"matching": true
+},
+{
+"name": "game/map/phase_effects.c",
+"matching": true
+},
+{
+"name": "game/widget/layer.c",
+"matching": true
+},
+{
+"name": "game/menu/exp_window.c",
+"matching": true
+},
+{
+"name": "game/screen/trial_maps.c",
+"matching": true
+},
+{
+"name": "game/debug/bases_test_input.c",
+"matching": true
+},
+{
+"name": "game/event/face_files.c",
+"matching": true
+},
+{
+"name": "game/map/move_limit_view.c",
+"matching": true
+},
+{
+"name": "game/map/map_effects.c",
+"matching": true
+},
+{
+"name": "game/script/vm_event_arrow.c",
+"matching": true
+},
+{
+"name": "game/event/face.c",
+"matching": true
+},
+{
+"name": "game/gfx/fade.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_battle_values.c",
+"matching": true
+},
+{
+"name": "game/menu/window_motion.c",
+"matching": true
+},
+{
+"name": "game/widget/scene_camera.c",
+"matching": true
+},
+{
+"name": "game/system/module_count_symbols.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_to_person.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_can_learn.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_seek_friend_with_item.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_sort.c",
+"matching": true
+},
+{
+"name": "game/menu/window_edges_get_size.c",
+"matching": true
+},
+{
+"name": "game/map/stone_visit_tile.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_support_talk_is_due.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_find_support_of_unit.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_shoved_position.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_pairup.c",
+"matching": true
+},
+{
+"name": "game/menu/shooter_plate_open.c",
+"matching": true
+},
+{
+"name": "game/bases/partner_list_get_help_place.c",
+"matching": true
+},
+{
+"name": "game/bases/convoy_window_layout.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_get_help_place.c",
+"matching": true
+},
+{
+"name": "game/screen/unit_record_list_splice.c",
+"matching": true
+},
+{
+"name": "game/model/anim_marks_at.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_delete.c",
+"matching": true
+},
+{
+"name": "game/text/font_lower_bound_word.c",
+"matching": true
+},
+{
+"name": "game/event/talk_log_clear.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_colors_get_help_position.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_key_at.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard_rows.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_log_events.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_title_chapter_pick.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_is_unlisted.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_sort_short.c",
+"matching": true
+},
+{
+"name": "game/map/achievements_get_total.c",
+"matching": true
+},
+{
+"name": "game/save/file_menu_end.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_copy.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_delete_named.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_run_fallback_move_row.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_move_again.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_count_targets.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_to_nearest.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_from.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_measure_from_through_units.c",
+"matching": true
+},
+{
+"name": "game/menu/list_window_destroy.c",
+"matching": true
+},
+{
+"name": "game/menu/window_list_destroy.c",
+"matching": true
+},
+{
+"name": "game/sound/unit_sounds_unload.c",
+"matching": true
+},
+{
+"name": "game/bases/text_editor_end.c",
+"matching": true
+},
+{
+"name": "game/unit/weapon_get_hold.c",
+"matching": true
+},
+{
+"name": "game/item/forge_record_copy.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_other_staff.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_healing_staff.c",
+"matching": true
+},
+{
+"name": "game/script/vm_dump.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_use_staff.c",
+"matching": true
+},
+{
+"name": "game/debug/tool_win_create.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_new_weapon_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_ranged_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_melee_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_attack_tile.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_choose.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_decide_next_unit.c",
+"matching": true
+},
+{
+"name": "game/text/font_find_letter.c",
+"matching": true
+},
+{
+"name": "game/text/font_take_letter.c",
+"matching": true
+},
+{
+"name": "game/text/font_skip_letter.c",
+"matching": true
+},
+{
+"name": "game/map/place_link_right.c",
+"matching": true
+},
+{
+"name": "game/map/place_link_left.c",
+"matching": true
+},
+{
+"name": "game/widget/sort_widgets.c",
+"matching": true
+},
+{
+"name": "game/unit/units_end_chapter.c",
+"matching": true
+},
+{
+"name": "game/menu/window_origin.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_preview.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_mdef.c",
+"matching": true
+},
+{
+"name": "game/menu/window_to_screen.c",
+"matching": true
+},
+{
+"name": "game/menu/window_resize.c",
+"matching": true
+},
+{
+"name": "game/gfx/gx_cache.c",
+"matching": true
+},
+{
+"name": "game/model/GShape.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_set_up_for_status.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_try_new_weapon.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_card_print_files.c",
+"matching": true
+},
+{
+"name": "game/widget/settings_read_line.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_print.c",
+"matching": true
+},
+{
+"name": "game/gfx/demo_init.c",
+"matching": true
+},
+{
+"name": "game/menu/menu_backdrop.c",
+"matching": true
+},
+{
+"name": "game/event/world_map.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/world_map.json"
+},
+{
+"name": "game/map/map_init_sides.c",
+"matching": true
+},
+{
+"name": "game/text/font_get_letter.c",
+"matching": true
+},
+{
+"name": "game/debug/console_init.c",
+"matching": true
+},
+{
+"name": "game/bases/roster_construct.c",
+"matching": true
+},
+{
+"name": "game/menu/help_window.c",
+"matching": true
+},
+{
+"name": "game/system/proc.c",
+"matching": true
+},
+{
+"name": "game/script/event_scripts_init.c",
+"matching": true
+},
+{
+"name": "game/item/convoy_static_init.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_read.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_video_decode.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_player.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_audio_decode.c",
+"matching": true
+},
+{
+"name": "game/map/map_unload.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_motion.c",
+"matching": true
+},
+{
+"name": "game/item/item.c",
+"matching": true
+},
+{
+"name": "game/text/text_color_get.c",
+"matching": true
+},
+{
+"name": "game/map/map_sight.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_weapon.c",
+"matching": true
+},
+{
+"name": "game/widget/texture_cells.c",
+"matching": true
+},
+{
+"name": "game/bases/report_win_construct.c",
+"matching": true
+},
+{
+"name": "game/bases/text_editor_open_windows.c",
+"matching": true
+},
+{
+"name": "game/save/memory_stream_construct.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/memory_stream_construct.json"
+},
+{
+"name": "game/map/shove_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_text_set.c",
+"matching": true
+},
+{
+"name": "game/gfx/weather_2d.c",
+"matching": true
+},
+{
+"name": "game/screen/config_screen.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/config_screen.json"
+},
+{
+"name": "game/map/terrain_info.c",
+"matching": true
+},
+{
+"name": "game/gfx/thp_draw.c",
+"matching": true
+},
+{
+"name": "game/map/command_targets.c",
+"matching": true
+},
+{
+"name": "game/event/place_name.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/place_name.json"
+},
+{
+"name": "game/menu/map_item_menus.c",
+"matching": true
+},
+{
+"name": "game/sound/sound_manager.c",
+"matching": true
+},
+{
+"name": "game/debug/sce_viewer.c",
+"matching": true
+},
+{
+"name": "game/map/building_events.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/building_events.json"
+},
+{
+"name": "game/event/lesson.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/lesson.json"
+},
+{
+"name": "game/event/rect.c",
+"matching": true
+},
+{
+"name": "game/bases/support_talk_is_due.c",
+"matching": true
+},
+{
+"name": "game/map/unit_info.c",
+"matching": true
+},
+{
+"name": "game/system/file_cache.c",
+"matching": true
+},
+{
+"name": "game/menu/command_menu_static_init.c",
+"matching": true
+},
+{
+"name": "game/bases/bases_draw.c",
+"matching": true
+},
+{
+"name": "game/gfx/icon_sheet.c",
+"matching": true
+},
+{
+"name": "game/gfx/gfx_tools.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_stop_with_trace.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_scene_effects.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/battle_scene_effects.json"
+},
+{
+"name": "game/sound/sound.c",
+"matching": true
+},
+{
+"name": "game/map/map_camera.c",
+"matching": true
+},
+{
+"name": "game/event/jyokyo.c",
+"matching": true
+},
+{
+"name": "game/battle/damage_number.c",
+"matching": true
+},
+{
+"name": "game/bases/unit_summary.c",
+"matching": true
+},
+{
+"name": "game/bases/educate.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/educate.json"
+},
+{
+"name": "game/menu/window_raise.c",
+"matching": true
+},
+{
+"name": "game/menu/windows_input.c",
+"matching": true
+},
+{
+"name": "game/map/map_buildings.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_buildings.json"
+},
+{
+"name": "game/menu/unit_status.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status.json"
+},
+{
+"name": "game/rodata_80275915.s",
+"matching": false
+},
+{
+"name": "game/ai/ai_shove_into_pitfall.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_items.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_items.json"
+},
+{
+"name": "game/menu/draw_battle_values.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_battle_values.json"
+},
+{
+"name": "game/menu/unit_status_draw_stats.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_stats.json"
+},
+{
+"name": "game/menu/draw_bonus_digits.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_bonus_digits.json"
+},
+{
+"name": "game/menu/unit_status_page_input.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_page_input.json"
+},
+{
+"name": "game/menu/unit_status_draw_rhythm.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_rhythm.json"
+},
+{
+"name": "game/menu/unit_status_draw_affinity.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_affinity.json"
+},
+{
+"name": "game/menu/unit_status_draw_build.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_build.json"
+},
+{
+"name": "game/map/map_get_building.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_raise_support.c",
+"matching": true
+},
+{
+"name": "game/event/talk_say_next.c",
+"matching": true
+},
+{
+"name": "game/event/talk_read_step.c",
+"matching": true
+},
+{
+"name": "game/menu/draw_effective_kinds.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_effective_kinds.json"
+},
+{
+"name": "game/map/map_set_look.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_set_look.json"
+},
+{
+"name": "game/map/map_read_links.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_read_links.json"
+},
+{
+"name": "game/map/map_set_fog.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_set_fog.json"
+},
+{
+"name": "game/map/map_set_light.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_set_light.json"
+},
+{
+"name": "game/bases/editor_buttons_draw_cursor.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_list_find_all.c",
+"matching": true
+},
+{
+"name": "game/bases/bag_cursor_position.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_buttons_move.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_weight.c",
+"matching": true
+},
+{
+"name": "game/map/map_close_border.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_merge_backward.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_set_values.c",
+"matching": true
+},
+{
+"name": "game/screen/lesson_list_remove_headings.c",
+"matching": true
+},
+{
+"name": "game/bases/keyboard.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/keyboard.json"
+},
+{
+"name": "game/map/map_restore_events.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_restore_events.json"
+},
+{
+"name": "game/map/map_load_files.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_load_files.json"
+},
+{
+"name": "game/map/map_weather.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_weather.json"
+},
+{
+"name": "game/model/GParticle.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/GParticle.json"
+},
+{
+"name": "game/text/font_get_letter_and_width.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/font_get_letter_and_width.json"
+},
+{
+"name": "game/menu/text_line_window_draw_text.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/text_line_window_draw_text.json"
+},
+{
+"name": "game/bases/shop_windows.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/shop_windows.json"
+},
+{
+"name": "game/event/talk_text.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_create_from_dispos.c",
+"matching": true
+},
+{
+"name": "game/map/map_draw_last.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_draw_last.json"
+},
+{
+"name": "game/map/map_draw_first.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_draw_first.json"
+},
+{
+"name": "game/map/map_picture_draw.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_picture_draw.json"
+},
+{
+"name": "game/map/map_read_buildings.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_read_buildings.json"
+},
+{
+"name": "game/map/map_picture_find_tile.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_picture_find_tile.json"
+},
+{
+"name": "game/map/map_get_slope.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_get_slope.json"
+},
+{
+"name": "game/map/map_play_sounds.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_play_sounds.json"
+},
+{
+"name": "game/map/place_link_up.c",
+"matching": true
+},
+{
+"name": "game/map/place_link_down.c",
+"matching": true
+},
+{
+"name": "game/map/map_shader.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_shader.json"
+},
+{
+"name": "game/map/collect_break_targets.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_get_build.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_save.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_grow_to_level.c",
+"matching": true
+},
+{
+"name": "game/model/GAnim.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/GAnim.json"
+},
+{
+"name": "game/system/jobs_load.c",
+"matching": true
+},
+{
+"name": "game/ai/unit_can_reach_enemy.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_receive_item.c",
+"matching": true
+},
+{
+"name": "game/bases/item_window_draw_frame.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_side_print.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_merge_forward.c",
+"matching": true
+},
+{
+"name": "game/system/module_remove_symbols.c",
+"matching": true
+},
+{
+"name": "game/map/trade_visit_unit.c",
+"matching": true
+},
+{
+"name": "game/text/disc_message_width.c",
+"matching": true
+},
+{
+"name": "game/battle/splash_close.c",
+"matching": true
+},
+{
+"name": "game/gfx/Prim2D.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/Prim2D.json"
+},
+{
+"name": "game/battle/battle_side_gain_rank_exp.c",
+"matching": true
+},
+{
+"name": "game/ai/cp_put_cursor_turn_unit.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_score_tile.c",
+"matching": true
+},
+{
+"name": "game/map/unit_mark_reach.c",
+"matching": true
+},
+{
+"name": "game/event/event_get_tile_item.c",
+"matching": true
+},
+{
+"name": "game/system/module_load_with_flags.c",
+"matching": true
+},
+{
+"name": "game/screen/lesson_list_merge_by_category.c",
+"matching": true
+},
+{
+"name": "game/system/ease.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_find_new_weapon_attack.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/ai_find_new_weapon_attack.json"
+},
+{
+"name": "game/ai/ai_attack_with_new_weapon.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_swap_runs.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_can_use_it.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_status_draw_kinds.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_kinds.json"
+},
+{
+"name": "game/unit/unit_promote.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_target_can_be_hurt.c",
+"matching": true
+},
+{
+"name": "game/item/item_slot_get_article.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/item_slot_get_article.json"
+},
+{
+"name": "game/ai/ai_row_walk_and_talk.c",
+"matching": true
+},
+{
+"name": "game/system/heap_messages.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/heap_messages.json"
+},
+{
+"name": "game/system/arena.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/arena.json"
+},
+{
+"name": "game/unit/unit_can_use_or_consume.c",
+"matching": true
+},
+{
+"name": "game/bases/item_list_merge.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_end_supports.c",
+"matching": true
+},
+{
+"name": "game/sdata2_80379130.s",
+"matching": false
+},
+{
+"name": "game/item/stat_booster_is_useful.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_push_listed_rock.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_push_rock_at_target.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_into_range.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_row_walk_route.c",
+"matching": true
+},
+{
+"name": "game/sound/snd_streams_read.c",
+"matching": true
+},
+{
+"name": "game/system/module_get_symbol_name.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_merge_from_buffer.c",
+"matching": true
+},
+{
+"name": "game/menu/scroll_bar_draw.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/scroll_bar_draw.json"
+},
+{
+"name": "game/widget/widget_sort_merge_to_buffer.c",
+"matching": true
+},
+{
+"name": "game/widget/widget_sort_merge_in_place.c",
+"matching": true
+},
+{
+"name": "game/menu/window_find_child.c",
+"matching": true
+},
+{
+"name": "game/menu/window_find.c",
+"matching": true
+},
+{
+"name": "game/screen/movie_room_draw.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/movie_room_draw.json"
+},
+{
+"name": "game/menu/draw_stats.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_stats.json"
+},
+{
+"name": "game/menu/draw_grey_panel.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_grey_panel.json"
+},
+{
+"name": "game/menu/draw_items_panel.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_items_panel.json"
+},
+{
+"name": "game/menu/draw_twigs_panel.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_twigs_panel.json"
+},
+{
+"name": "game/menu/draw_panel.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_panel.json"
+},
+{
+"name": "game/menu/draw_capacity_dial.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/draw_capacity_dial.json"
+},
+{
+"name": "game/menu/unit_status_draw_skills.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_skills.json"
+},
+{
+"name": "game/menu/unit_status_draw_ranks.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/unit_status_draw_ranks.json"
+},
+{
+"name": "game/system/game_main.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_heal_staves.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_font.c",
+"matching": true
+},
+{
+"name": "game/bases/bag.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_map_model.c",
+"matching": true
+},
+{
+"name": "game/battle/lens_flare.c",
+"matching": true
+},
+{
+"name": "game/map/map_route.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_route.json"
+},
+{
+"name": "game/gfx/GCamera.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_menu.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_attack_score.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/ai_attack_score.json"
+},
+{
+"name": "game/menu/trade.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/trade.json"
+},
+{
+"name": "game/bases/bases_main.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/bases_main.json"
+},
+{
+"name": "game/screen/illust_room.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/illust_room.json"
+},
+{
+"name": "game/bases/skill_list.c",
+"matching": true
+},
+{
+"name": "game/battle/hp_gauge.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/hp_gauge.json"
+},
+{
+"name": "game/battle/battle_effect.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_overlays.c",
+"matching": true
+},
+{
+"name": "game/map/map_cursor.c",
+"matching": true
+},
+{
+"name": "game/bases/bonus_exp.c",
+"matching": true
+},
+{
+"name": "game/bases/title_plate.c",
+"matching": true
+},
+{
+"name": "game/gfx/movie_caption.c",
+"matching": true
+},
+{
+"name": "game/event/event_arrows.c",
+"matching": true
+},
+{
+"name": "game/widget/actor_widget.c",
+"matching": true
+},
+{
+"name": "game/battle/map_battle_log.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_actor.c",
+"matching": true
+},
+{
+"name": "game/system/game_common.c",
+"matching": true
+},
+{
+"name": "game/unit/army.c",
+"matching": true
+},
+{
+"name": "game/unit/battle_exp.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_scenery.c",
+"matching": true
+},
+{
+"name": "game/model/skeleton.c",
+"matching": true
+},
+{
+"name": "game/menu/map_menu.c",
+"matching": true
+},
+{
+"name": "game/menu/menu_frames.c",
+"matching": true
+},
+{
+"name": "game/menu/item_draw.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_yamamoto.c",
+"matching": true
+},
+{
+"name": "game/script/event_script_calls.c",
+"matching": true
+},
+{
+"name": "game/widget/widget.c",
+"matching": true
+},
+{
+"name": "game/widget/title_window.c",
+"matching": true
+},
+{
+"name": "game/widget/child_window.c",
+"matching": true
+},
+{
+"name": "game/widget/button.c",
+"matching": true
+},
+{
+"name": "game/debug/battle_win.c",
+"matching": true
+},
+{
+"name": "game/debug/anime_control.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_attack_choice.c",
+"matching": true
+},
+{
+"name": "game/debug/tag_win.c",
+"matching": true
+},
+{
+"name": "game/unit/skill_text.c",
+"matching": true
+},
+{
+"name": "game/widget/drop_box.c",
+"matching": true
+},
+{
+"name": "game/menu/prompt.c",
+"matching": true
+},
+{
+"name": "game/map/chapter_files.c",
+"matching": true
+},
+{
+"name": "game/save/stream_write.c",
+"matching": true
+},
+{
+"name": "game/menu/order_menu.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/order_menu.json"
+},
+{
+"name": "game/ai/ai_steal.c",
+"matching": true
+},
+{
+"name": "game/script/vm_chapter_checks.c",
+"matching": true
+},
+{
+"name": "game/system/aram_files.c",
+"matching": true
+},
+{
+"name": "game/save/save_update.c",
+"matching": true
+},
+{
+"name": "game/screen/eurgb60_prompt.c",
+"matching": true
+},
+{
+"name": "game/gfx/video.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/video.json"
+},
+{
+"name": "game/bases/secondhand_shop.c",
+"matching": true
+},
+{
+"name": "game/bases/bases_info.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/bases_info.json"
+},
+{
+"name": "game/unit/unit_model_files.c",
+"matching": true
+},
+{
+"name": "game/menu/unit_list.c",
+"matching": true
+},
+{
+"name": "game/map/unit_action.c",
+"matching": true
+},
+{
+"name": "game/menu/menu.c",
+"matching": true
+},
+{
+"name": "game/debug/sound_test.c",
+"matching": true
+},
+{
+"name": "game/bases/bases_report.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_search.c",
+"matching": true
+},
+{
+"name": "game/event/event_runner.c",
+"matching": true
+},
+{
+"name": "game/screen/game_over.c",
+"matching": true
+},
+{
+"name": "game/gfx/movie.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/movie.json"
+},
+{
+"name": "game/battle/map_battle.c",
+"matching": true
+},
+{
+"name": "game/map/sally.c",
+"matching": true
+},
+{
+"name": "game/map/achievements.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/achievements.json"
+},
+{
+"name": "game/ai/ai_phase.c",
+"matching": true
+},
+{
+"name": "game/text/rom_font.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_danger.c",
+"matching": true
+},
+{
+"name": "game/map/bmap_main.c",
+"matching": true
+},
+{
+"name": "game/bases/support_screen.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/help_line_vtable.json"
+},
+{
+"name": "game/bases/base_skill_list.c",
+"matching": true
+},
+{
+"name": "game/battle/map_battle_windows.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/map_battle_windows.json"
+},
+{
+"name": "game/screen/opening_logo.c",
+"matching": true
+},
+{
+"name": "game/screen/joy_boot.c",
+"matching": true
+},
+{
+"name": "game/screen/tutorial_menu.c",
+"matching": true
+},
+{
+"name": "game/item/staff_effects.c",
+"matching": true
+},
+{
+"name": "game/screen/progressive_prompt.c",
+"matching": true
+},
+{
+"name": "game/map/auxiliary.c",
+"matching": true
+},
+{
+"name": "game/bases/outfit.c",
+"matching": true
+},
+{
+"name": "game/screen/title.c",
+"matching": true
+},
+{
+"name": "game/save/card_jobs.c",
+"matching": true
+},
+{
+"name": "game/map/kouho_selector.c",
+"matching": true
+},
+{
+"name": "game/debug/debug_akiyama.c",
+"matching": true
+},
+{
+"name": "game/map/player_phase.c",
+"matching": true
+},
+{
+"name": "game/text/text_draw.c",
+"matching": true
+},
+{
+"name": "game/system/ident_base.c",
+"matching": true
+},
+{
+"name": "game/unit/unit_stats.c",
+"matching": true
+},
+{
+"name": "game/model/GMaterial.c",
+"matching": true
+},
+{
+"name": "game/menu/command_menu.c",
+"matching": true
+},
+{
+"name": "game/sound/disc_file_queue.c",
+"matching": true
+},
+{
+"name": "game/widget/layout.c",
+"matching": true
+},
+{
+"name": "game/map/dispos.c",
+"matching": true
+},
+{
+"name": "game/ai/ai_heal_item.c",
+"matching": true
+},
+{
+"name": "game/event/talk_log.c",
+"matching": true
+},
+{
+"name": "game/bases/roster.c",
+"matching": true
+},
+{
+"name": "game/battle/battle_terrain.c",
+"matching": true
+},
+{
+"name": "game/map/ctrl_info.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/ctrl_info.json"
+},
+{
+"name": "game/script/event_map_calls.c",
+"matching": true
+},
+{
+"name": "game/menu/report_box.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/report_box.json"
+},
+{
+"name": "game/debug/camera_editor.c",
+"matching": true
+},
+{
+"name": "game/battle/camera_anime.c",
+"matching": true
+},
+{
+"name": "game/bases/editor_text.c",
+"matching": true
+},
+{
+"name": "game/unit/difficulty.c",
+"matching": true
+},
+{
+"name": "game/bases/bases_info_list.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/bases_info_list.json"
+},
+{
+"name": "game/screen/class_change.c",
+"matching": true
+},
+{
+"name": "game/debug/message_test.c",
+"matching": true
+},
+{
+"name": "game/map/bm_state.c",
+"matching": true
+},
+{
+"name": "game/screen/sound_room.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/sound_room.json"
+},
+{
+"name": "game/widget/tex_db.c",
+"matching": true
+},
+{
+"name": "game/widget/list_box.c",
+"matching": true
+},
+{
+"name": "game/bases/forge_lists.c",
+"matching": true
+},
+{
+"name": "game/bases/item_list.c",
+"matching": true
+},
+{
+"name": "game/bases/shop.c",
+"matching": true
+},
+{
+"name": "game/save/file_menu.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/file_menu.json"
+},
+{
+"name": "game/screen/finale.c",
+"matching": true
+},
+{
+"name": "game/bases/forge.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/help_line_vtable.json"
+},
+{
+"name": "game/battle/battle_scene.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/battle_scene.json"
+},
+{
+"name": "game/debug/battle_preview.c",
+"matching": true
+},
+{
+"name": "game/widget/scene_model.c",
+"matching": true
+},
+{
+"name": "game/menu/level_up.c",
+"matching": true
+},
+{
+"name": "game/save/memory_card.c",
+"matching": true
+},
+{
+"name": "game/menu/popup.c",
+"matching": true
+},
+{
+"name": "game/map/mu_effect.c",
+"matching": true,
+"symbol_aliases": "config/GFEP01/symbol_aliases/mu_effect.json"
+},
+{
+"name": "game/model/GActor.c",
+"matching": true
+}
+]

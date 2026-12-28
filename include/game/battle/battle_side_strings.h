@@ -1,0 +1,8 @@
+#ifndef GAME_BATTLE_SIDE_STRINGS_H
+#define GAME_BATTLE_SIDE_STRINGS_H
+
+PORT_C_BEGIN
+extern char lbl_80285230[];
+PORT_C_END
+
+#endif

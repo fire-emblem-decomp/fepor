@@ -1,0 +1,15 @@
+{
+  "tu_literal_import": {
+    "names": [
+      "lbl_803796D0",
+      "lbl_803796D8",
+      "lbl_803796DC",
+      "lbl_803796E4",
+      "lbl_803796E0",
+      "lbl_803796E8"
+    ],
+    "providers": [
+      "build/GFEP01/obj/auto_11_803795B0_sdata2.o"
+    ]
+  }
+}

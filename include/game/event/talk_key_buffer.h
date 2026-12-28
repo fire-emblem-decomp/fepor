@@ -1,0 +1,8 @@
+#ifndef GAME_TALK_KEY_BUFFER_H
+#define GAME_TALK_KEY_BUFFER_H
+
+PORT_C_BEGIN
+extern char lbl_8031CA48[];
+PORT_C_END
+
+#endif

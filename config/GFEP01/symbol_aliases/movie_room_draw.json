@@ -1,0 +1,26 @@
+{
+  "literal_bias_import": {
+    "literals": [
+      "lbl_80379C08",
+      "lbl_80379C0C",
+      "lbl_80379C10",
+      "lbl_80379C14",
+      "lbl_80379C18",
+      "lbl_80379C1C",
+      "lbl_80379C20",
+      "lbl_80379C24",
+      "lbl_80379C28",
+      "lbl_80379C2C",
+      "lbl_80379C30",
+      "lbl_80379C34",
+      "lbl_80379C38",
+      "lbl_80379C3C"
+    ],
+    "literal_provider": "build/GFEP01/obj/auto_11_80379C08_sdata2.o",
+    "biases": [
+      "lbl_80379C40",
+      "lbl_80379C48"
+    ],
+    "bias_provider": "build/GFEP01/obj/auto_11_80379C08_sdata2.o"
+  }
+}

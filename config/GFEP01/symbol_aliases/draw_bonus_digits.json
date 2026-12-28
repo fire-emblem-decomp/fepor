@@ -1,0 +1,16 @@
+{
+  "literal_bias_import": {
+    "literals": [
+      "lbl_803777C0"
+    ],
+    "literal_providers": [
+      "build/GFEP01/obj/auto_11_80377770_sdata2.o"
+    ],
+    "biases": [
+      "lbl_80377760"
+    ],
+    "bias_providers": [
+      "build/GFEP01/src/game/menu/unit_status.o"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+#ifndef _MSL_CSTDDEF_H_
+#define _MSL_CSTDDEF_H_
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#define offsetof(type, member)	((size_t)&(((type*)0)->member))
+
+#ifndef NULL
+#define NULL 0
+#endif
+
+#ifdef _MSC_VER
+/* msvc has its own size_t and ptrdiff_t, and they are 64 bit on x64 */
+#ifdef _WIN64
+  typedef unsigned __int64 size_t;
+  typedef __int64 ptrdiff_t;
+#else
+  typedef unsigned int size_t;
+  typedef int ptrdiff_t;
+#endif
+#else
+typedef unsigned long size_t;
+typedef long ptrdiff_t;
+#endif
+
+#ifndef __cplusplus
+typedef unsigned short wchar_t;
+#endif
+
+#ifdef __cplusplus
+};
+#endif
+
+#endif

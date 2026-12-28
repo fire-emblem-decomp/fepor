@@ -1,0 +1,35 @@
+# rows tools/proto_width_scan.py --check accepts: function, file, kind, reason (tab separated). every row needs a reason.
+# a row is harmless when the definition (or the next prototype it passes the value to) reads only the bits the
+# caller defines on x64. the reasons quote the native instruction that shows it.
+KouhoListAdd	src/game/map/collect_stone_targets.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+KouhoListAdd	src/game/map/talk_visit_unit.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+KouhoListAdd	src/game/map/army_visit_unit.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+KouhoListAdd	src/game/map/stone_visit_tile.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+UnitGetWeaponRank	src/game/unit/unit_create_from_dispos.c	param-width	the definition reads the index only as a byte (clrlwi 24 at every use)
+BattleLogAdd	src/game/debug/battle_win_ok.c	param-width	the definition passes the value to the u8 parameter of BattleLogResolveEvent
+KouhoListAdd	src/game/ai/ai_event_visit_tile.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+KouhoListAdd	src/game/ai/ai_lock_visit_tile.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+BattleUseStaff	src/game/ai/ai_rod_sleep.c	param-width	the definition passes the slot to BattleSideTakeItem, which stores it into a byte
+BattleUseStaff	src/game/ai/ai_rod_silence.c	param-width	the definition passes the slot to BattleSideTakeItem, which stores it into a byte
+WindowFadeProcStart	src/game/menu/window_fade_out.c	param-width	the definition takes the flag as u8 (clrlwi 24), the caller passes a pointer-width value whose low byte is the same
+WindowFadeProcStart	src/game/menu/window_fade_in.c	param-width	the definition takes the flag as u8 (clrlwi 24), the caller passes a pointer-width value whose low byte is the same
+KouhoListAdd	src/game/map/unit_action.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+BattleForecast	src/game/map/command_targets.c	param-width	the host definition narrows MODE to u8 before passing it to BattleStartSkills
+CachePreloadWithFlags	src/game/unit/unit_map_model.c	param-width	the definition passes the flags to CachePreloadImpl, which masks them with 0xFFFF
+UnitTstSkill	src/game/menu/command_menu.c	param-width	the definition takes the skill as u8 (clrlwi 24), the caller passes a wider value whose low byte is the same
+KouhoListAdd	src/game/map/phase_effects.c	param-width	the definition stores each argument into a byte of the position entry (stb), so the host reads only the byte the caller defines
+BattleChangeUserHP	src/game/map/phase_effects.c	param-width	the definition reads the value only as a byte (extsb)
+BGMPlayIn	src/game/map/phase_banner.c	param-width	the definition reads the slot index only as a byte (clrlwi 24, extsb)
+BGMPlayIn	src/game/script/event_script_calls.c	param-width	the definition reads the slot index only as a byte (clrlwi 24, extsb)
+SoundStop	src/game/script/event_script_calls.c	param-width	the definition reads the value only as a halfword (extsh)
+WidgetSortGetBuffer	src/game/widget/sort_widgets.c	param-width	hidden record return: msvc passes the Buf pointer in rcx and n in edx, as the definition reads them (also in proto_value_allow.tsv)
+MapRouteMakeTo	src/game/ai/ai_walk.c	param-width	the definition passes the coordinates to the s8 parameters of MapRouteWrite
+BGMPlayIn	src/game/sound/sound_manager.c	param-width	the definition reads the slot index only as a byte (clrlwi 24, extsb)
+HelpBandDraw	src/game/bases/title_plate.c	param-width	the definition reads width and height only as halfwords (extsh)
+HelpBandDrawFading	src/game/bases/title_plate.c	param-width	the definition reads width and height only as halfwords (extsh)
+LineDraw	src/game/bases/outfit.c	param-width	the definition reads each coordinate only as a halfword (clrlwi 16), so the host reads the halfword the caller defines
+BonusExpArrowDraw	src/game/bases/bonus_exp.c	param-width	the definition reads x only as a halfword (extsh)
+ActorSetColor	src/game/unit/unit_motion.c	param-width	the definition stores the three colour components into bytes (stb)
+StarsDraw	src/game/bases/bases_info_list.c	param-width	the coordinates only reach Gfx2DSetPiece as s16, so the host reads the halfword the caller defines
+TutorialScrollToGroup	src/game/screen/tutorial_menu.c	param-width	the cast call keeps the native s8 argument that stops mwcc from inlining the callee, and the definition only passes GROUP on to TutorialGetFirstRow, TutorialGetLastRow, TutorialScrollUpToGroup and TutorialScrollDownToGroup, which read one byte of it
+CardOpen	src/game/menu/map_menu.c	param-width	the definition reads the low byte of SAME_CARD only (clrlwi)

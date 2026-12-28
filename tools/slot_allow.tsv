@@ -1,0 +1,322 @@
+# table	slot	kind	scan	verdict	reason
+__vt__12Ctor8016A5D8	11	no-slot	unproven	right	the model menu operations are non-virtual members of the host class (append_group, select_unit, the row count and the Convoy row) that the typed callers use directly, cc2 compared the cursor and the Convoy row against the original
+__vt__12Ctor8016A5D8	13	no-slot	unproven	right	the model menu operations are non-virtual members of the host class (append_group, select_unit, the row count and the Convoy row) that the typed callers use directly, cc2 compared the cursor and the Convoy row against the original
+__vt__12Ctor8016A5D8	14	no-slot	unproven	right	the model menu operations are non-virtual members of the host class (append_group, select_unit, the row count and the Convoy row) that the typed callers use directly, cc2 compared the cursor and the Convoy row against the original
+__vt__12Ctor8016A5D8	15	no-slot	unproven	right	the model menu operations are non-virtual members of the host class (append_group, select_unit, the row count and the Convoy row) that the typed callers use directly, cc2 compared the cursor and the Convoy row against the original
+__vt__12Ctor8016A5D8	16	no-slot	unproven	right	the model menu operations are non-virtual members of the host class (append_group, select_unit, the row count and the Convoy row) that the typed callers use directly, cc2 compared the cursor and the Convoy row against the original
+__vt__12Ctor8016A5D8	17	no-slot	unproven	right	the model menu operations are non-virtual members of the host class (append_group, select_unit, the row count and the Convoy row) that the typed callers use directly, cc2 compared the cursor and the Convoy row against the original
+__vt__12Ctor8016A5D8	18	no-slot	unproven	right	the model menu operations are non-virtual members of the host class (append_group, select_unit, the row count and the Convoy row) that the typed callers use directly, cc2 compared the cursor and the Convoy row against the original
+__vt__12Ctor8017B370	6	missing	host-unused	host-unused	the tab arrows class is never built by the host (the item grid tabs use ItemGridTabWindow)
+__vt__12Ctor8017B60C	15	no-slot	unproven	right	the item grid operations (tab panel, row count, selection) are host members (draw_panel, select_index, selected_tab), cl35 compared them with ItemListSelect, ItemListClampSelection and ItemListDraw
+__vt__12Ctor8017B60C	16	no-slot	unproven	right	the item grid operations (tab panel, row count, selection) are host members (draw_panel, select_index, selected_tab), cl35 compared them with ItemListSelect, ItemListClampSelection and ItemListDraw
+__vt__12Ctor8017B60C	17	no-slot	unproven	right	the item grid operations (tab panel, row count, selection) are host members (draw_panel, select_index, selected_tab), cl35 compared them with ItemListSelect, ItemListClampSelection and ItemListDraw
+__vt__12Ctor8017B60C	18	no-slot	unproven	right	the item grid operations (tab panel, row count, selection) are host members (draw_panel, select_index, selected_tab), cl35 compared them with ItemListSelect, ItemListClampSelection and ItemListDraw
+__vt__12Ctor8017B830	4	missing	unproven	right	host V8029DCD8::V4 with style() OUTFIT_PANEL: compared statement by statement with BagOutfitDraw in dw1 (backdrop, F78 portrait, clip, rows with the V9 gap, face at 0.5 scale, the F4B half panel shade)
+__vt__12Ctor8017B830	9	missing	unproven	right	BagOutfitItemsGap is the row gap of the Outfit panel, host row_y adds 0x18 from row 4 for OUTFIT_PANEL
+__vt__12Ctor8017B830	10	extra	unproven	right	style() is a host only virtual that picks the panel kind, native uses one class per kind
+__vt__12Ctor8017B830	11	no-slot	unproven	right	the Outfit item panel is the V8029DCD8 host class with style() OUTFIT_PANEL (dw1 compared BagOutfitDraw)
+__vt__12Ctor8017B830	12	no-slot	unproven	right	the Outfit item panel is the V8029DCD8 host class with style() OUTFIT_PANEL (dw1 compared BagOutfitDraw)
+__vt__12Ctor8017B830	13	no-slot	unproven	right	the Outfit item panel is the V8029DCD8 host class with style() OUTFIT_PANEL (dw1 compared BagOutfitDraw)
+__vt__12Ctor8017B830	14	no-slot	unproven	right	the Outfit item panel is the V8029DCD8 host class with style() OUTFIT_PANEL (dw1 compared BagOutfitDraw)
+__vt__12Ctor80195C0C	4	missing	unproven	right	host V8029DCD8::V4 with style() SHOP_PANEL: compared with BagShopDraw in dw1 (slot filter by F60 and F5C, row advance, face at 0.5 scale, the Armory screens show it)
+__vt__12Ctor80195C0C	5	missing	unproven	right	host V8029DCD8::V5 against BagShopDrawCursor in dw1: the cursor easing, the row position, the glove and the highlight agree
+__vt__12Ctor80195C0C	9	missing	unproven	right	the shop panel has no row gap, host row_y for SHOP_PANEL ignores it
+__vt__12Ctor80195C0C	11	no-slot	unproven	right	the shop item panel is the V8029DCD8 host class with style() SHOP_PANEL (dw1 compared BagShopDraw and BagShopDrawCursor)
+__vt__12Ctor80195C0C	12	no-slot	unproven	right	the shop item panel is the V8029DCD8 host class with style() SHOP_PANEL (dw1 compared BagShopDraw and BagShopDrawCursor)
+__vt__12Ctor80195C0C	13	no-slot	unproven	right	the shop item panel is the V8029DCD8 host class with style() SHOP_PANEL (dw1 compared BagShopDraw and BagShopDrawCursor)
+__vt__12Ctor80195C0C	14	no-slot	unproven	right	the shop item panel is the V8029DCD8 host class with style() SHOP_PANEL (dw1 compared BagShopDraw and BagShopDrawCursor)
+__vt__12Ctor801C189C	12	no-slot	host-unused	right	SkillListDrawSkill compared with Ctor801C189C::draw_item statement by statement: F34|0x13 state, text at X+0x20 and Y+4 with the flag colour, cost at X+0x20 and Y+8, icon IconSheetDraw at X and Y, called by the host V4 row loop where the native V4 calls V12
+__vt__12Ctor801C189C	13	no-slot	host-unused	right	AllSkillsListDrawFrame is V2 then AllSkillsFrameDraw(0, 0, FE-FA, F10-FC, 0xB3, 0x10), the host Ctor801C189C::draw_frame is the same two calls and the host V4 calls it first as the native V4 calls V13
+__vt__12Ctor801C1AC4	9	no-slot	unproven	right	BonusExpGetHelpPlace is the client position of ((FE-FA)>>2, (F10-FC)>>1), the host selection_position() is the same expression and the Bonus EXP controller (educate.c) calls it where the native controller calls V9
+__vt__9V8028E1BC	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+__vt__9V8028E1D0	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+__vt__9V8028EBB8	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+__vt__9V8028ED40	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+__vt__9V8029B814	1	no-slot	unproven	right	PlainWindowFindChildNone is a 0x8 byte stub, the host keeps the base behaviour
+__vt__9V8029B814	6	missing	unproven	right	V8029B814 is abstract on the host, ForgeSelectionWindow supplies V6 (typed step_grid of GridMoveCursor) and ForgeItemWindow its V7
+__vt__9V8029B8E8	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+__vt__9V8029DCD8	11	no-slot	unproven	right	one host class stands for the unit, Outfit and shop item panels: V4, V5 and set_unit branch on style(), the draw and activity slots are row_y, has_slot and the F70 callback (dw1 compared BagOutfitDraw, BagShopDraw and BagShopDrawCursor)
+__vt__9V8029DCD8	12	no-slot	unproven	right	one host class stands for the unit, Outfit and shop item panels: V4, V5 and set_unit branch on style(), the draw and activity slots are row_y, has_slot and the F70 callback (dw1 compared BagOutfitDraw, BagShopDraw and BagShopDrawCursor)
+__vt__9V8029DCD8	13	no-slot	unproven	right	one host class stands for the unit, Outfit and shop item panels: V4, V5 and set_unit branch on style(), the draw and activity slots are row_y, has_slot and the F70 callback (dw1 compared BagOutfitDraw, BagShopDraw and BagShopDrawCursor)
+__vt__9V8029DCD8	14	no-slot	unproven	right	one host class stands for the unit, Outfit and shop item panels: V4, V5 and set_unit branch on style(), the draw and activity slots are row_y, has_slot and the F70 callback (dw1 compared BagOutfitDraw, BagShopDraw and BagShopDrawCursor)
+__vt__9V8029F5E0	2	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	3	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	4	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	5	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	6	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	7	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	8	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	9	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V8029F5E0	10	no-slot	unproven	right	the arrow is one host class: the table slots are the destructor, the NARROW and tile constants of arrow_height and set_position, and draw_arrow is V9 and V10 (dw1 compared ScrollArrowDraw and ScrollArrowDrawTile: counters, texture, size, flip and colour agree)
+__vt__9V802A16C4	9	no-slot	unproven	right	the host calls ForgeColorsGetHelpText directly from ForgeChooseColor
+__vt__9V802A16C4	10	no-slot	unproven	right	the host calls ForgeColorsGetHelpPosition directly from help_position
+lbl_8028EC10	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028EC20	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028EC30	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028EC40	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028EC50	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028EC60	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028EC70	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028EC80	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028EC90	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028ECA0	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028ECB0	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028ECC0	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028ECE0	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028ECF0	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028ED00	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028ED10	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028ED20	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_8028ED30	-	no-class	unproven	right	the visitor objects are hand built records with VISITOR_TABLE (vp1 reviewed every walk, the slot each walk calls is filled)
+lbl_802914D8	2	missing	unproven	right	BagMenuItemHelp returns 0, the host base v2 returns null
+lbl_80291614	2	missing	unproven	right	BagMenuItemHelp returns 0, the host base v2 returns null
+lbl_802916F4	2	missing	unproven	right	BagMenuItemHelp returns 0, the host base v2 returns null
+lbl_80291C40	2	missing	unproven	right	BagMenuItemHelp returns 0, the host base v2 returns null
+lbl_80291E8C	2	missing	unproven	right	BagMenuItemHelp returns 0, the host base v2 returns null
+lbl_80291F6C	2	missing	unproven	right	BagMenuItemHelp returns 0, the host base v2 returns null
+lbl_80291FC0	2	missing	unproven	right	BagMenuItemHelp returns 0, the host base v2 returns null
+CLASS_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+TOOL_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+PREVIEW_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+ANIME_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+BATTLE_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+ANIME_CONTROL_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80298698	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80298A48	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80298A58	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80298A68	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80298A78	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+WEAPON_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+TEXTURE_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+SCENERY_WIN_VTABLE	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+RECT_SCENE_SLOTS	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B49C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B524	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B570	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B5BC	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B608	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B654	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B6A0	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B6EC	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029BAD0	10	extra	unproven	right	draw_panel is a host virtual for the Convoy row panel, native draws it from V4
+lbl_8029BAD0	11	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BAD0	12	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BAD0	13	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BAD0	14	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BAD0	15	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BAD0	16	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BAD0	17	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BAD0	18	no-slot	unproven	right	the recipient list is the Ctor8016A5D8 host class plus draw_panel, which draws the Convoy row and its divider (RosterConvoyDrawFrame, seen in the cc2 recipient screens)
+lbl_8029BBF4	17	no-slot	unproven	right	FrameMenuItemBegin is the item shade hook (state 0x13 and alpha 0x80 or 0x40 by HOLD and FREEZE) that the Item8029C0EC family calls from its v8 (FrameMenuItemDrawCentred, the host calls v17 there), the prompt item draw PromptAnswerDraw never calls slot 17 and sets state 0x13 inline as the host Item8029BBF4::v8 does
+lbl_8029BBF4	18	no-slot	unproven	right	AnswerSetColor is a 0x8 byte stub, the host keeps the base behaviour
+lbl_8029BBF4	19	no-slot	unproven	right	PromptAnswerAddFlags is a 0x10 byte stub, the host keeps the base behaviour
+lbl_8029BBF4	20	no-slot	unproven	right	AnswerClearFlags is a 0x10 byte stub, the host keeps the base behaviour
+lbl_8029BBF4	21	no-slot	unproven	right	second table of the two base class: the slot repeats a primary Item slot, the host Item classes implement it as a v method (rt_map_menu.cpp, rt_menu_model.cpp name PromptAnswerTestFlags)
+lbl_8029BBF4	22	no-slot	unproven	right	second table of the two base class: the slot repeats a primary Item slot, the host Item classes implement it as a v method (rt_map_menu.cpp, rt_menu_model.cpp name PromptAnswerSetText)
+lbl_8029BD14	43	missing	unproven	right	every prompt table returns 0x1C from slot 43 (PromptItemLineHeight, PromptSmallLineHeight and PromptLineHeight each return 0x1C), so the plain prompt value of the host Menu8029BDD0::v43 equals the sized prompt value
+lbl_8029BE8C	17	no-slot	unproven	right	FrameMenuItemBegin is the item shade hook (state 0x13 and alpha 0x80 or 0x40 by HOLD and FREEZE) that the Item8029C0EC family calls from its v8 (FrameMenuItemDrawCentred, the host calls v17 there), the prompt item draw PromptAnswerDraw never calls slot 17 and sets state 0x13 inline as the host Item8029BBF4::v8 does
+lbl_8029BE8C	18	no-slot	unproven	right	AnswerSetColor is a 0x8 byte stub, the host keeps the base behaviour
+lbl_8029BE8C	19	no-slot	unproven	right	PromptAnswerAddFlags is a 0x10 byte stub, the host keeps the base behaviour
+lbl_8029BE8C	20	no-slot	unproven	right	AnswerClearFlags is a 0x10 byte stub, the host keeps the base behaviour
+lbl_8029BE8C	21	no-slot	unproven	right	second table of the two base class: the slot repeats a primary Item slot, the host Item classes implement it as a v method (rt_map_menu.cpp, rt_menu_model.cpp name PromptAnswerTestFlags)
+lbl_8029BE8C	22	no-slot	unproven	right	second table of the two base class: the slot repeats a primary Item slot, the host Item classes implement it as a v method (rt_map_menu.cpp, rt_menu_model.cpp name PromptAnswerSetText)
+lbl_8029BEF0	17	no-slot	unproven	right	FrameMenuItemBegin is the item shade hook (state 0x13 and alpha 0x80 or 0x40 by HOLD and FREEZE) that the Item8029C0EC family calls from its v8 (FrameMenuItemDrawCentred, the host calls v17 there), the prompt item draw PromptAnswerDraw never calls slot 17 and sets state 0x13 inline as the host Item8029BBF4::v8 does
+lbl_8029BEF0	18	no-slot	unproven	right	AnswerSetColor is a 0x8 byte stub, the host keeps the base behaviour
+lbl_8029BEF0	19	no-slot	unproven	right	PromptAnswerAddFlags is a 0x10 byte stub, the host keeps the base behaviour
+lbl_8029BEF0	20	no-slot	unproven	right	AnswerClearFlags is a 0x10 byte stub, the host keeps the base behaviour
+lbl_8029BEF0	21	no-slot	unproven	right	second table of the two base class: the slot repeats a primary Item slot, the host Item classes implement it as a v method (rt_map_menu.cpp, rt_menu_model.cpp name PromptAnswerTestFlags)
+lbl_8029BEF0	22	no-slot	unproven	right	second table of the two base class: the slot repeats a primary Item slot, the host Item classes implement it as a v method (rt_map_menu.cpp, rt_menu_model.cpp name PromptAnswerSetText)
+lbl_8029BFA4	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029C660	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029C674	-	no-class	native-only	right	a typed Slot80339F08Ops function record, not a class (cl35 compared the sound slot ops)
+lbl_8029C6E4	-	no-class	native-only	right	a typed Slot80339F08Ops function record, not a class (cl35 compared the sound slot ops)
+lbl_8029C754	-	no-class	native-only	right	a typed Slot80339F08Ops function record, not a class (cl35 compared the sound slot ops)
+lbl_8029C7C4	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029C834	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029C848	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029C85C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029DB98	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029DD78	8	missing	unproven	right	HelpLineDrawBand (the frame by style) is inlined into the host V8029DD78::V4, compared with HelpLineDraw in dw1 (text step, frame, label draw agree)
+lbl_802A01A0	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_802A2540	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029BC58	43	missing	unproven	right	every prompt table returns 0x1C from slot 43 (PromptItemLineHeight returns 0x1C), the host Menu8029BDD0::v43 returns the same value
+__vt__9V8029F2E8	8	no-slot	unproven	right	slot 8 (ConvoyCountDrawFrame) is the translucent panel behind the convoy capacity line, mv2 played the Outfit convoy screen on the original in Dolphin (mv1_convoy.route) and compared the picture with the port, which has no slot 8: the capacity band differs in 0.04 percent of its pixels and its mean tint by 0.06 of 255, so the original shows no panel there either
+__vt__9V8029F314	8	no-slot	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+__vt__9V8029F56C	10	no-slot	unproven	right	slots 10 to 14 are not virtual calls on the host: its typed window methods call BaseSkillListIsSet to BaseSkillListDrawFrame by name with the window (base_skill_list.c), the same functions the native table holds
+__vt__9V8029F56C	11	no-slot	unproven	right	slots 10 to 14 are not virtual calls on the host: its typed window methods call BaseSkillListIsSet to BaseSkillListDrawFrame by name with the window (base_skill_list.c), the same functions the native table holds
+__vt__9V8029F56C	12	no-slot	unproven	right	slots 10 to 14 are not virtual calls on the host: its typed window methods call BaseSkillListIsSet to BaseSkillListDrawFrame by name with the window (base_skill_list.c), the same functions the native table holds
+__vt__9V8029F56C	13	no-slot	unproven	right	slots 10 to 14 are not virtual calls on the host: its typed window methods call BaseSkillListIsSet to BaseSkillListDrawFrame by name with the window (base_skill_list.c), the same functions the native table holds
+__vt__9V8029F56C	14	no-slot	unproven	right	slots 10 to 14 are not virtual calls on the host: its typed window methods call BaseSkillListIsSet to BaseSkillListDrawFrame by name with the window (base_skill_list.c), the same functions the native table holds
+__vt__9V8029F83C	9	no-slot	unproven	right	slots 9 to 12 are member functions the host calls by name with the typed support window (PartnerListGetHelpPlace, PartnerListIsTalkDue and the draw helpers, support_screen.c), no table dispatch exists on the host
+__vt__9V8029F83C	10	no-slot	unproven	right	slots 9 to 12 are member functions the host calls by name with the typed support window (PartnerListGetHelpPlace, PartnerListIsTalkDue and the draw helpers, support_screen.c), no table dispatch exists on the host
+__vt__9V8029F83C	11	no-slot	unproven	right	slots 9 to 12 are member functions the host calls by name with the typed support window (PartnerListGetHelpPlace, PartnerListIsTalkDue and the draw helpers, support_screen.c), no table dispatch exists on the host
+__vt__9V8029F83C	12	no-slot	unproven	right	slots 9 to 12 are member functions the host calls by name with the typed support window (PartnerListGetHelpPlace, PartnerListIsTalkDue and the draw helpers, support_screen.c), no table dispatch exists on the host
+__vt__9V802A59A8	3	missing	unproven	right	TimedStartupPrompt is the host class of both startup prompts (rt_startup_prompt.cpp): v3 sets the 10 second timeout in ticks of 20 or 16.67 ms and clears the count, as the native v3 (Menu8029BDD0::v3, then f2C = constant / tick) does
+__vt__9V802A59A8	14	missing	unproven	right	TimedStartupPrompt::v14 counts the ticks, runs the base step until the timeout and then closes the help window and calls the chosen item, as the native v14 does
+__vt__9V802A59A8	26	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A59A8	27	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A59A8	28	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A59A8	29	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A59A8	30	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A59A8	31	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A59A8	39	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A59A8	40	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	3	missing	unproven	right	TimedStartupPrompt is the host class of both startup prompts (rt_startup_prompt.cpp): v3 sets the 10 second timeout in ticks of 20 or 16.67 ms and clears the count, as the native v3 (Menu8029BDD0::v3, then f2C = constant / tick) does
+__vt__9V802A5B9C	14	missing	unproven	right	TimedStartupPrompt::v14 counts the ticks, runs the base step until the timeout and then closes the help window and calls the chosen item, as the native v14 does
+__vt__9V802A5B9C	26	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	27	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	28	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	29	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	30	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	31	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	39	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+__vt__9V802A5B9C	40	missing	unproven	right	the native slot returns 0 (ProgressiveMenuSelectSound to ProgressiveMenuCursorSound and EuRgb60MenuSelectSound to EuRgb60MenuCursorSound), the host TimedStartupPrompt and the Menu8029BDD0 base return 0 as well
+lbl_8028D860	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028DE14	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028EF70	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F02C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F060	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F094	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F0C8	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F0FC	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F130	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F164	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F198	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F1CC	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F200	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F234	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F268	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F29C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F2D4	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F30C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F344	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028F378	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8028FB10	-	no-class	unproven	right	the scroll bar objects are hand built C records whose table is the typed native one (scroll_bar_vtbl.h, sound_room_bar_vtbl.h), every slot runs the native function
+lbl_8029691C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_802969A8	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_802969FC	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80296B24	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80298C74	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80298E44	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_802990A4	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_802990F0	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029913C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80299188	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+RECT_COLOR_SLOTS	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029955C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+RECT_FACES_SLOTS	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+RECT_TEXT_SLOTS	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80299598	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+RECT_SPRITE_SLOTS	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_80299A90	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299AE4	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299B38	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299B8C	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299BE0	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299C34	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299C88	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299CDC	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_80299D30	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029B15C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B180	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B1A4	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B258	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B27C	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B2F4	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B318	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B3BC	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B3E0	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B404	-	no-class	native-only	native-only	no host class and no constructor the host reaches, the table belongs to code the port does not run
+lbl_8029B760	8	missing	unproven	right	the stat help text is read by ForgeItemWindow::help() (forge.c calls it directly), which does the lookup of ForgeStatGetHelpText in lbl_8029B74C
+lbl_8029E270	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029E2C0	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029E4F4	8	missing	unproven	right	Item8029BF54::v8 is the item draw of BasesInfoDraw with the highlighted() hook: Item8029E4F4 returns AVAILABLE != 0, which picks the 0x13 colour as the native f4 flag does
+lbl_8029E544	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029EEAC	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029EEFC	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029EF4C	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029EF9C	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_8029F878	-	no-class	unproven	right	the table is only stored in the process record (BasesYellProc W.VTABLE, support_screen.c), no code reads a slot through it
+SOUND_ROOM_BAR_TABLE	-	no-class	unproven	right	the scroll bar objects are hand built C records whose table is the typed native one (scroll_bar_vtbl.h, sound_room_bar_vtbl.h), every slot runs the native function
+lbl_802A45D8	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_802A462C	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_802A4680	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_802A46D4	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_802A4728	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_802A477C	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_802A47D0	8	missing	host-unused	host-unused	the class is never built by the host (nothing the host runs names it)
+lbl_802A1FAC	8	extra	unproven	right	the native slot is the left aligned draw (FrameMenuItemDraw), the host override calls port_item_draw_left, dc1 compared the picture with the original
+lbl_802A1FFC	8	extra	unproven	right	the native slot is the left aligned draw (FrameMenuItemDraw), the host override calls port_item_draw_left, dc1 compared the picture with the original
+lbl_8028FBA4	8	missing	host-unused	host-unused	the host class has a draw method more than the table, so the slots line up one off. path, sheet size, rows and tile size are overridden in icon_sheet_host.inc with the values of the table (hc1)
+lbl_8028FBA4	13	missing	host-unused	host-unused	the host class has a draw method more than the table, so the slots line up one off. path, sheet size, rows and tile size are overridden in icon_sheet_host.inc with the values of the table (hc1)
+lbl_8028FBEC	8	missing	host-unused	host-unused	the host class has a draw method more than the table, so the slots line up one off. only the path is overridden, as in the table (hc1)
+lbl_8028FBEC	9	extra	host-unused	host-unused	the host class has a draw method more than the table, so the slots line up one off. only the path is overridden, as in the table (hc1)
+SCENE_WIDGET_VTABLE	17	empty-override	unproven	right	the original returns the frames left of a move (F9C), no host caller asks for it (hc1)
+lbl_80297F98	1	no-slot	unproven	right	the destructor is ~List800E0A14, and slot 10 (WidgetListFindAll) is only called on a layout, which has it as v10 (hc1)
+lbl_80297F98	10	no-slot	unproven	right	the destructor is ~List800E0A14, and slot 10 (WidgetListFindAll) is only called on a layout, which has it as v10 (hc1)
+lbl_80298040	5	extra	unproven	right	the host override adds the shift of graphics.widescreen_hud and calls the base (hc1)
+lbl_80298098	13	missing	host-unused	host-unused	TitleWindowDrag drags a previewer window with the mouse pointer of the debug menus, no host caller of slot 13 reaches this class (hc1)
+lbl_802981B0	1	no-slot	unproven	right	v10 is WidgetListFindAll for the layout's callers. slots 1 and 13 to 17 are the destructor and functions the typed callers call by name (LayoutUpdate, LayoutPlace, LayoutAfterDraw, LayoutDraw) or an empty one (hc1)
+lbl_802981B0	10	extra	unproven	right	v10 is WidgetListFindAll for the layout's callers. slots 1 and 13 to 17 are the destructor and functions the typed callers call by name (LayoutUpdate, LayoutPlace, LayoutAfterDraw, LayoutDraw) or an empty one (hc1)
+lbl_802981B0	13	no-slot	unproven	right	v10 is WidgetListFindAll for the layout's callers. slots 1 and 13 to 17 are the destructor and functions the typed callers call by name (LayoutUpdate, LayoutPlace, LayoutAfterDraw, LayoutDraw) or an empty one (hc1)
+lbl_802981B0	14	no-slot	unproven	right	v10 is WidgetListFindAll for the layout's callers. slots 1 and 13 to 17 are the destructor and functions the typed callers call by name (LayoutUpdate, LayoutPlace, LayoutAfterDraw, LayoutDraw) or an empty one (hc1)
+lbl_802981B0	15	no-slot	unproven	right	v10 is WidgetListFindAll for the layout's callers. slots 1 and 13 to 17 are the destructor and functions the typed callers call by name (LayoutUpdate, LayoutPlace, LayoutAfterDraw, LayoutDraw) or an empty one (hc1)
+lbl_802981B0	16	no-slot	unproven	right	v10 is WidgetListFindAll for the layout's callers. slots 1 and 13 to 17 are the destructor and functions the typed callers call by name (LayoutUpdate, LayoutPlace, LayoutAfterDraw, LayoutDraw) or an empty one (hc1)
+lbl_80298260	18	no-slot	unproven	right	SceneCameraShakeUpdate is called by name from SceneCameraApply (hc1)
+lbl_8029B8A8	9	extra	unproven	right	named host methods stand for the slots: draw_frame is LearnableListDrawFrame, draw_item is LearnableListDrawSkill with the filter LearnableListCanPick, visible_rows is LearnableListGetRowCount, selection_position is SkillListCursorPosition (hc1 compared them)
+lbl_8029B8A8	12	no-slot	unproven	right	named host methods stand for the slots: draw_frame is LearnableListDrawFrame, draw_item is LearnableListDrawSkill with the filter LearnableListCanPick, visible_rows is LearnableListGetRowCount, selection_position is SkillListCursorPosition (hc1 compared them)
+lbl_8029B8A8	13	no-slot	unproven	right	named host methods stand for the slots: draw_frame is LearnableListDrawFrame, draw_item is LearnableListDrawSkill with the filter LearnableListCanPick, visible_rows is LearnableListGetRowCount, selection_position is SkillListCursorPosition (hc1 compared them)
+lbl_8029BA7C	9	extra	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BA7C	11	no-slot	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BA7C	13	no-slot	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BA7C	14	no-slot	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BA7C	15	no-slot	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BA7C	16	no-slot	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BA7C	17	no-slot	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BA7C	18	no-slot	unproven	right	named host methods stand for the slots: visible_rows, column_width, eligible, draw_rows, draw_panel and draw_cursor (hc1 compared them)
+lbl_8029BB24	9	extra	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	10	extra	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	11	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	12	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	13	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	14	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	15	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	16	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	17	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029BB24	18	no-slot	unproven	right	named host methods stand for the slots: visible_rows is RosterOutfitGetRowCount, draw_panel is RosterOutfitDrawFrame, draw_rows and draw_cursor the rest (hc1 compared them)
+lbl_8029C218	8	no-slot	unproven	right	width and height of the bar, read from the members in WindowScrollBar::V4 (hc1)
+lbl_8029C218	9	no-slot	unproven	right	width and height of the bar, read from the members in WindowScrollBar::V4 (hc1)
+lbl_8029C3C0	7	missing	unproven	right	named host methods stand for the slots: draw_item is ShopGridDrawItem, draw_panel is ShopGridDrawFrame, draw_selected_row is ShopGridDrawRowPanel, one tab only (hc1 compared them)
+lbl_8029C3C0	10	missing	unproven	right	named host methods stand for the slots: draw_item is ShopGridDrawItem, draw_panel is ShopGridDrawFrame, draw_selected_row is ShopGridDrawRowPanel, one tab only (hc1 compared them)
+lbl_8029C3C0	12	missing	unproven	right	named host methods stand for the slots: draw_item is ShopGridDrawItem, draw_panel is ShopGridDrawFrame, draw_selected_row is ShopGridDrawRowPanel, one tab only (hc1 compared them)
+lbl_8029C3C0	15	no-slot	unproven	right	named host methods stand for the slots: draw_item is ShopGridDrawItem, draw_panel is ShopGridDrawFrame, draw_selected_row is ShopGridDrawRowPanel, one tab only (hc1 compared them)
+lbl_8029C3C0	16	no-slot	unproven	right	named host methods stand for the slots: draw_item is ShopGridDrawItem, draw_panel is ShopGridDrawFrame, draw_selected_row is ShopGridDrawRowPanel, one tab only (hc1 compared them)
+lbl_8029C3C0	17	no-slot	unproven	right	named host methods stand for the slots: draw_item is ShopGridDrawItem, draw_panel is ShopGridDrawFrame, draw_selected_row is ShopGridDrawRowPanel, one tab only (hc1 compared them)
+lbl_8029C3C0	18	no-slot	unproven	right	named host methods stand for the slots: draw_item is ShopGridDrawItem, draw_panel is ShopGridDrawFrame, draw_selected_row is ShopGridDrawRowPanel, one tab only (hc1 compared them)
+lbl_8029C448	7	missing	unproven	right	named host methods stand for the slots: draw_item is SecondhandGridDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C448	9	extra	unproven	right	named host methods stand for the slots: draw_item is SecondhandGridDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C448	11	missing	unproven	right	named host methods stand for the slots: draw_item is SecondhandGridDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C448	15	no-slot	unproven	right	named host methods stand for the slots: draw_item is SecondhandGridDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C448	16	no-slot	unproven	right	named host methods stand for the slots: draw_item is SecondhandGridDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C448	17	no-slot	unproven	right	named host methods stand for the slots: draw_item is SecondhandGridDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C448	18	no-slot	unproven	right	named host methods stand for the slots: draw_item is SecondhandGridDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	7	missing	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	9	missing	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	11	missing	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	13	extra	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	14	extra	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	15	no-slot	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	16	no-slot	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	17	no-slot	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C49C	18	no-slot	unproven	right	named host methods stand for the slots: draw_item is ItemListDrawItem, draw_panel is ItemListDrawFrame, draw_selected_row is ItemListDrawRowPanel, select_tab and selected_tab the tab row (hc1 compared them)
+lbl_8029C56C	8	missing	host-unused	host-unused	the host class has a draw method more than the table, so the slots line up one off. draw_tab is ItemTabIconDraw, the path is the item icon sheet (hc1)
+lbl_8029C56C	9	extra	host-unused	host-unused	the host class has a draw method more than the table, so the slots line up one off. draw_tab is ItemTabIconDraw, the path is the item icon sheet (hc1)
+lbl_8029C56C	16	missing	host-unused	host-unused	the host class has a draw method more than the table, so the slots line up one off. draw_tab is ItemTabIconDraw, the path is the item icon sheet (hc1)
+lbl_8029F2BC	8	no-slot	unproven	right	ItemOwnerDrawFrame is the first two calls of TradeDetailWindow::V4 (hc1)
+lbl_802A0694	4	missing	host-unused	host-unused	V8029DCD8 draws the three item panels by style(), SHOP_PANEL is this table (bd1 and hc1 compared BagShopDraw and BagShopDrawCursor)
+lbl_802A0694	5	missing	host-unused	host-unused	V8029DCD8 draws the three item panels by style(), SHOP_PANEL is this table (bd1 and hc1 compared BagShopDraw and BagShopDrawCursor)
+lbl_802A0694	9	missing	host-unused	host-unused	V8029DCD8 draws the three item panels by style(), SHOP_PANEL is this table (bd1 and hc1 compared BagShopDraw and BagShopDrawCursor)
+lbl_802A0694	11	no-slot	host-unused	host-unused	V8029DCD8 draws the three item panels by style(), SHOP_PANEL is this table (bd1 and hc1 compared BagShopDraw and BagShopDrawCursor)
+lbl_802A0694	12	no-slot	host-unused	host-unused	V8029DCD8 draws the three item panels by style(), SHOP_PANEL is this table (bd1 and hc1 compared BagShopDraw and BagShopDrawCursor)
+lbl_802A0694	13	no-slot	host-unused	host-unused	V8029DCD8 draws the three item panels by style(), SHOP_PANEL is this table (bd1 and hc1 compared BagShopDraw and BagShopDrawCursor)
+lbl_802A0694	14	no-slot	host-unused	host-unused	V8029DCD8 draws the three item panels by style(), SHOP_PANEL is this table (bd1 and hc1 compared BagShopDraw and BagShopDrawCursor)

@@ -1,0 +1,8 @@
+#ifndef GAME_LANGUAGE_NAMES_H
+#define GAME_LANGUAGE_NAMES_H
+
+PORT_C_BEGIN
+extern char *lbl_8028D1FC[];
+PORT_C_END
+
+#endif

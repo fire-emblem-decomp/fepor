@@ -1,0 +1,9 @@
+#include "m2c/m2c_prelude.h"
+#include "game/proto/menu_command_functions.h"
+#include "game/system/proc_record.h"
+
+// command 0x202 does nothing any more
+PORT_C_ENTRY u8 ProcCmdUnused202(Proc802B0BB8 *PROC) {
+  PROC->PC++;
+  return 1;
+}

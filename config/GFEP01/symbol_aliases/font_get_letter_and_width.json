@@ -1,0 +1,16 @@
+[
+  {
+    "name": "lbl_80378488",
+    "section": ".sdata2",
+    "offset": 0,
+    "bytes": "3f4ccccd",
+    "retain": true
+  },
+  {
+    "name": "lbl_80378490",
+    "section": ".sdata2",
+    "offset": 8,
+    "bytes": "4330000080000000",
+    "retain": true
+  }
+]

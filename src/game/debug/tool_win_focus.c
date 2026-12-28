@@ -1,0 +1,13 @@
+#include "m2c/m2c_prelude.h"
+#ifndef __MWERKS__
+#pragma cplusplus on
+#endif
+#include "game/debug/tool_window_lists.h"
+#include "game/proto/debug_functions.h"
+#include "game/proto/widget_functions.h"
+
+// gives a window of the battle preview the focus
+void ToolWinFocus(void *OBJECT) {
+  Menu800D7AA0 *WINDOW = (Menu800D7AA0 *)OBJECT;
+  ChildWindowTakeFocus(WINDOW->WINDOW);
+}

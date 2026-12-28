@@ -1,0 +1,8 @@
+#ifndef GAME_UNIT_STATUS_POOL_H
+#define GAME_UNIT_STATUS_POOL_H
+
+PORT_C_BEGIN
+extern char lbl_802756EC[];
+PORT_C_END
+
+#endif

@@ -1,0 +1,7 @@
+#ifndef GAME_BATTLE_SCENE_POINTER_H
+#define GAME_BATTLE_SCENE_POINTER_H
+
+PORT_C_BEGIN
+extern struct MenuMgr80375B28 *lbl_80375B28;
+PORT_C_END
+#endif
